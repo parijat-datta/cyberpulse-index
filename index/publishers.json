@@ -1,0 +1,4620 @@
+{
+ "ms": [
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
+   "CVE-2026-155257"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
+   "CVE-2026-155256"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255",
+   "CVE-2026-155255"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252",
+   "CVE-2026-155252"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251",
+   "CVE-2026-155251"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250",
+   "CVE-2026-155250"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248",
+   "CVE-2026-155248"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247",
+   "CVE-2026-155247"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
+   "CVE-2026-155244"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242",
+   "CVE-2026-155242"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
+   "CVE-2026-153241"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237",
+   "CVE-2026-153237"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
+   "CVE-2026-141908"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858",
+   "CVE-2026-141858"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-141842: Incorrect authorization in FileSystem in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842",
+   "CVE-2026-141842"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-141823: Use after free in Accessibility in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823",
+   "CVE-2026-141823"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
+   "CVE-2026-141800"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-141762: Incorrect authorization in Input in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762",
+   "CVE-2026-141762"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751",
+   "CVE-2026-141751"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702",
+   "CVE-2026-141702"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+   "CVE-2026-96321"
+  ],
+  [
+   "2026-12-22T16:00:00+00:00",
+   "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+   "CVE-2026-105537"
+  ],
+  [
+   "2026-12-22T08:30:02+00:00",
+   "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
+   "CVE-2026-141906"
+  ],
+  [
+   "2026-12-22T08:29:53+00:00",
+   "Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900",
+   "CVE-2026-141900"
+  ],
+  [
+   "2026-12-22T08:29:46+00:00",
+   "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
+   "CVE-2026-141891"
+  ],
+  [
+   "2026-12-22T08:29:39+00:00",
+   "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
+   "CVE-2026-141889"
+  ],
+  [
+   "2026-12-22T08:29:33+00:00",
+   "Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884",
+   "CVE-2026-141884"
+  ],
+  [
+   "2026-12-22T08:29:27+00:00",
+   "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
+   "CVE-2026-141882"
+  ],
+  [
+   "2026-12-22T08:29:21+00:00",
+   "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
+   "CVE-2026-141881"
+  ],
+  [
+   "2026-12-22T08:29:16+00:00",
+   "Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
+   "CVE-2026-141879"
+  ],
+  [
+   "2026-12-22T08:29:10+00:00",
+   "Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
+   "CVE-2026-141872"
+  ],
+  [
+   "2026-12-22T08:29:04+00:00",
+   "Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859",
+   "CVE-2026-141859"
+  ],
+  [
+   "2026-12-22T08:28:58+00:00",
+   "Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849",
+   "CVE-2026-141849"
+  ],
+  [
+   "2026-12-22T08:28:52+00:00",
+   "Chromium CVE-2026-141843: Use after free in PDF in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843",
+   "CVE-2026-141843"
+  ],
+  [
+   "2026-12-22T08:28:46+00:00",
+   "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
+   "CVE-2026-141782"
+  ],
+  [
+   "2026-12-22T08:28:39+00:00",
+   "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
+   "CVE-2026-141774"
+  ],
+  [
+   "2026-12-22T08:28:32+00:00",
+   "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
+   "CVE-2026-141766"
+  ],
+  [
+   "2026-12-22T08:28:25+00:00",
+   "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
+   "CVE-2026-141760"
+  ],
+  [
+   "2026-12-22T08:28:19+00:00",
+   "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
+   "CVE-2026-141726"
+  ],
+  [
+   "2026-12-22T08:28:12+00:00",
+   "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
+   "CVE-2026-141714"
+  ],
+  [
+   "2026-12-22T08:28:06+00:00",
+   "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
+   "CVE-2026-141701"
+  ],
+  [
+   "2026-12-22T08:28:00+00:00",
+   "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
+   "CVE-2026-141687"
+  ],
+  [
+   "2026-12-22T08:27:53+00:00",
+   "Chromium CVE-2026-134401: Improper input validation in Variations in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+   "CVE-2026-134401"
+  ],
+  [
+   "2026-12-19T05:53:15+00:00",
+   "Chromium CVE-2026-153311: Information leak in Paint in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153311",
+   "CVE-2026-153311"
+  ],
+  [
+   "2026-12-19T05:53:11+00:00",
+   "Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233",
+   "CVE-2026-153233"
+  ],
+  [
+   "2026-12-19T05:53:06+00:00",
+   "Chromium CVE-2026-153128: Use after free in SidePanel in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153128",
+   "CVE-2026-153128"
+  ],
+  [
+   "2026-12-19T05:44:18+00:00",
+   "Chromium CVE-2026-148081: Incorrect authorization in Paint in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148081",
+   "CVE-2026-148081"
+  ],
+  [
+   "2026-12-19T05:44:11+00:00",
+   "Chromium CVE-2026-148009: Incorrect authorization in Paint in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148009",
+   "CVE-2026-148009"
+  ],
+  [
+   "2026-12-19T05:44:05+00:00",
+   "Chromium CVE-2026-147986: Information leak in Paint in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147986",
+   "CVE-2026-147986"
+  ],
+  [
+   "2026-12-19T05:43:59+00:00",
+   "Chromium CVE-2026-147895: Use after free in Loader in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147895",
+   "CVE-2026-147895"
+  ],
+  [
+   "2026-12-19T05:43:51+00:00",
+   "Chromium CVE-2026-147884: Out of bounds read in ANGLE in Google Chrome on on Windows",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147884",
+   "CVE-2026-147884"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153331: Out of bounds write in V8 in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153331",
+   "CVE-2026-153331"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153330: UI misrepresentation in Autofill in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153330",
+   "CVE-2026-153330"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153329: Improper state validation in FileSystem in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153329",
+   "CVE-2026-153329"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153328: Use after free in Omnibox in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153328",
+   "CVE-2026-153328"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153327: Concurrent execution using shared resource with improper synchronization in WebCodecs in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153327",
+   "CVE-2026-153327"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153326: Use after free in SidePanel in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153326",
+   "CVE-2026-153326"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153325: Use after free in CSS in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153325",
+   "CVE-2026-153325"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153323: Use after free in Fieldset in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153323",
+   "CVE-2026-153323"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153322: Use after free in Bluetooth in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153322",
+   "CVE-2026-153322"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153321: Use after free in Workers in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153321",
+   "CVE-2026-153321"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153320: Use after free in Layout in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153320",
+   "CVE-2026-153320"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153319: Missing authorization in Navigation in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153319",
+   "CVE-2026-153319"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153318: Use after free in OptimizationGuide in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153318",
+   "CVE-2026-153318"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153317: Uninitialized resource in Skia in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153317",
+   "CVE-2026-153317"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153316: Use after free in PageInfo in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153316",
+   "CVE-2026-153316"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153315: Use after free in Paint in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153315",
+   "CVE-2026-153315"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153314: Use after free in MediaCapture in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153314",
+   "CVE-2026-153314"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153313: Incorrect authorization in Media in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153313",
+   "CVE-2026-153313"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153312: Information leak in Loader in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153312",
+   "CVE-2026-153312"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153310: Incorrect authorization in Cache in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153310",
+   "CVE-2026-153310"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153309: UI misrepresentation in Payments in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153309",
+   "CVE-2026-153309"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153308: Buffer overflow in ThreadPool in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153308",
+   "CVE-2026-153308"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153307: Incorrect authorization in Paint in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153307",
+   "CVE-2026-153307"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153306: Use after free in Loader in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153306",
+   "CVE-2026-153306"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153305: Out of bounds read in Skia in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153305",
+   "CVE-2026-153305"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153303: Use after free in MediaStream in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153303",
+   "CVE-2026-153303"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153302: Incorrect authorization in SiteIsolation in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153302",
+   "CVE-2026-153302"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153301: Type confusion in V8 in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153301",
+   "CVE-2026-153301"
+  ],
+  [
+   "2026-12-18T16:00:00+00:00",
+   "Chromium CVE-2026-153300: Use after free in AppManifest in Google Chrome",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153300",
+   "CVE-2026-153300"
+  ]
+ ],
+ "cs": [
+  [
+   "2026-12-21T21:31:42+00:00",
+   "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerabilities+in+nginx+Affecting+Cisco+Products%3A+November+2026%26vs_k%3D1",
+   "CVE-2026-113425 CVE-2026-121810 CVE-2026-123007 CVE-2026-123633 CVE-2026-123634"
+  ],
+  [
+   "2026-12-17T19:43:20+00:00",
+   "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1",
+   "CVE-2026-131525 CVE-2026-131526 CVE-2026-131527 CVE-2026-131529"
+  ],
+  [
+   "2026-12-16T16:44:54+00:00",
+   "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerability+in+Oracle+OpenJDK+%28Java4Shell%29+Affecting+Cisco+Products%3A+November+2026%26vs_k%3D1",
+   "CVE-2026-114938"
+  ],
+  [
+   "2026-12-16T16:00:53+00:00",
+   "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+December+16%2C+2026%2C+Security+Advisories%26vs_k%3D1",
+   "CVE-2026-131524 CVE-2026-131525 CVE-2026-131526 CVE-2026-131527 CVE-2026-131529"
+  ],
+  [
+   "2026-12-16T16:00:00+00:00",
+   "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1",
+   "CVE-2026-131524"
+  ],
+  [
+   "2026-12-10T22:30:25+00:00",
+   "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+IOS+and+IOS+XE+Software+SNMPv3+Configuration+Restriction+Vulnerability%26vs_k%3D1",
+   "CVE-2025-20151"
+  ],
+  [
+   "2026-12-09T18:24:24+00:00",
+   "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerabilities+in+Node.js+and+Brotli+Affecting+Cisco+Products%3A+October+2026%26vs_k%3D1",
+   "CVE-2026-105482 CVE-2026-105483 CVE-2026-106069 CVE-2026-111497"
+  ],
+  [
+   "2026-12-09T16:00:00+00:00",
+   "Cisco Secure Email Gateway Code Injection Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1",
+   "CVE-2026-131530"
+  ],
+  [
+   "2026-12-04T21:28:40+00:00",
+   "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Informational+for+Emergency+Distrust+of+eMudhra+Root+and+Intermediate+Certificate+Authorities%26vs_k%3D1",
+   ""
+  ],
+  [
+   "2026-12-04T17:26:50+00:00",
+   "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DClamAV+Vulnerabilities+Affecting+Cisco+Products%3A+November+2026%26vs_k%3D1",
+   "CVE-2026-76411 CVE-2026-76414 CVE-2026-76415 CVE-2026-76416 CVE-2026-76417 CVE-2026-76421 CVE-2026-76422 CVE-2026-76430 CVE-2026-76515 CVE-2026-76516"
+  ],
+  [
+   "2026-12-03T13:30:20+00:00",
+   "Cisco Finesse Server-Side Request Forgery Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Finesse+Server-Side+Request+Forgery+Vulnerability%26vs_k%3D1",
+   "CVE-2026-20362"
+  ],
+  [
+   "2026-12-01T16:11:16+00:00",
+   "Vulnerability in PHP Affecting Cisco Products: November 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerability+in+PHP+Affecting+Cisco+Products%3A+November+2026%26vs_k%3D1",
+   "CVE-2026-126714"
+  ],
+  [
+   "2026-11-25T18:29:45+00:00",
+   "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+UCS+and+UCS-Based+Appliances+UEFI+Shell+Secure+Boot+Bypass+Vulnerability%26vs_k%3D1",
+   "CVE-2026-20293"
+  ],
+  [
+   "2026-11-23T15:51:28+00:00",
+   "Cisco Expressway Series Remote Code Execution Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Expressway+Series+Remote+Code+Execution+Vulnerability%26vs_k%3D1",
+   "CVE-2026-76466"
+  ],
+  [
+   "2026-11-13T17:38:56+00:00",
+   "Cisco BroadWorks Out-of-Band Blind XML External Entity Injection Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+BroadWorks+Out-of-Band+Blind+XML+External+Entity+Injection+Vulnerability%26vs_k%3D1",
+   "CVE-2026-20320"
+  ],
+  [
+   "2026-11-10T22:37:41+00:00",
+   "Cisco Identity Services Engine Authorization Bypass Vulnerabilities",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-auth-bypass-1-MxcTNgwx?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Identity+Services+Engine+Authorization+Bypass+Vulnerabilities%26vs_k%3D1",
+   "CVE-2026-20183 CVE-2026-20285 CVE-2026-20286"
+  ],
+  [
+   "2026-11-09T17:55:54+00:00",
+   "Cisco Meraki Security Hardening Release: October 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Meraki+Security+Hardening+Release%3A+October+2026%26vs_k%3D1",
+   "CVE-2026-76463 CVE-2026-76464 CVE-2026-76467 CVE-2026-76468 CVE-2026-76469 CVE-2026-76470 CVE-2026-76472"
+  ],
+  [
+   "2026-11-06T14:21:13+00:00",
+   "Vulnerabilities in PHP Affecting Cisco Products: October 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-php-october26-Jj384Daq?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerabilities+in+PHP+Affecting+Cisco+Products%3A+October+2026%26vs_k%3D1",
+   "CVE-2026-109618 CVE-2026-109619"
+  ],
+  [
+   "2026-11-04T19:56:22+00:00",
+   "Cisco Identity Services Engine Authorization Bypass Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-cert-mE9BD5GO?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Identity+Services+Engine+Authorization+Bypass+Vulnerability%26vs_k%3D1",
+   "CVE-2026-20241"
+  ],
+  [
+   "2026-11-04T16:01:02+00:00",
+   "Cisco Advance Notification for Publication of November 4, 2026, Security Advisories",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-I8z3n6lK?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+November+4%2C+2026%2C+Security+Advisories%26vs_k%3D1",
+   "CVE-2026-20241 CVE-2026-76419 CVE-2026-76506"
+  ],
+  [
+   "2026-11-04T16:00:00+00:00",
+   "Cisco Unified Communications Manager Cross-Site Scripting Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-xss-5mQn2U5z?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Unified+Communications+Manager+Cross-Site+Scripting+Vulnerability%26vs_k%3D1",
+   "CVE-2026-76419"
+  ],
+  [
+   "2026-11-04T16:00:00+00:00",
+   "Cisco UCS Central Software Remote Code Execution Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucs-rce-LzHSFRDQ?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+UCS+Central+Software+Remote+Code+Execution+Vulnerability%26vs_k%3D1",
+   "CVE-2026-76506"
+  ],
+  [
+   "2026-11-03T17:05:12+00:00",
+   "Cisco Secure Email Gateway SQL Injection Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+SQL+Injection+Vulnerability%26vs_k%3D1",
+   "CVE-2026-76461"
+  ],
+  [
+   "2026-10-28T21:54:35+00:00",
+   "Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Catalyst+SD-WAN+Controller+Authentication+Bypass+Vulnerability%26vs_k%3D1",
+   "CVE-2026-20127"
+  ],
+  [
+   "2026-10-28T19:15:00+00:00",
+   "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software Remote Access SSL VPN Tunnel Denial of Service Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-tunnel-dos-s6mgkb75?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+Remote+Access+SSL+VPN+Tunnel+Denial+of+Service+Vulnerability%26vs_k%3D1",
+   "CVE-2026-76418"
+  ],
+  [
+   "2026-10-27T14:46:44+00:00",
+   "Cisco Unified Communications Products Security Hardening Release: October 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-voice-hardening-twgbH9e3?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Unified+Communications+Products+Security+Hardening+Release%3A+October+2026%26vs_k%3D1",
+   "CVE-2026-76473 CVE-2026-76474 CVE-2026-76475 CVE-2026-76476 CVE-2026-76477 CVE-2026-76478 CVE-2026-76479 CVE-2026-76481"
+  ],
+  [
+   "2026-10-27T14:45:16+00:00",
+   "Cisco Expressway Series Security Hardening Release: October 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-exwy-hardening-FhcqBVcs?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Expressway+Series+Security+Hardening+Release%3A+October+2026%26vs_k%3D1",
+   "CVE-2026-76490 CVE-2026-76491 CVE-2026-76492 CVE-2026-76493 CVE-2026-76494 CVE-2026-76495 CVE-2026-76496 CVE-2026-76497"
+  ],
+  [
+   "2026-10-22T19:03:31+00:00",
+   "Multiple Cisco Products Snort 3 SMTP MIME Denial of Service Vulnerability",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-mime-vulns-bkXjcKkt?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DMultiple+Cisco+Products+Snort+3+SMTP+MIME+Denial+of+Service+Vulnerability%26vs_k%3D1",
+   "CVE-2026-20011"
+  ],
+  [
+   "2026-10-22T19:03:30+00:00",
+   "Multiple Cisco Products Snort 3 Security Hardening Release: October 2026",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-snort3-ybgmhTQe?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DMultiple+Cisco+Products+Snort+3+Security+Hardening+Release%3A+October+2026%26vs_k%3D1",
+   "CVE-2026-20043 CVE-2026-20236 CVE-2026-20291 CVE-2026-20356"
+  ],
+  [
+   "2026-10-22T19:03:28+00:00",
+   "Multiple Cisco Products Snort 3 Denial of Service Vulnerabilities",
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-misc-dos-6mB22qAK?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DMultiple+Cisco+Products+Snort+3+Denial+of+Service+Vulnerabilities%26vs_k%3D1",
+   "CVE-2026-20019 CVE-2026-20179 CVE-2026-20197 CVE-2026-76489"
+  ]
+ ],
+ "ft": [
+  [
+   "2026-12-14T07:00:00+00:00",
+   "SSHole password authentication bypass (CVE-2026-123158)",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-297",
+   "CVE-2026-123158"
+  ],
+  [
+   "2026-12-10T07:00:00+00:00",
+   "Out-of-bound write",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-281",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Weak password recovery mechanism for forgotten password",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-296",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Unauthenticated resource exhaustion in GUI",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-282",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Stored XSS in administrative interface",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-285",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-287",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Path confusion vulnerability in GUI",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-280",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Out of Bound Write in capwap",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-289",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "OS command injection in SNMP Trap",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-284",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Multiple Improper Access Control vulnerabilities inside API endpoints",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-283",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Missing release of memory after effective lifetime in iked",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-291",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Incorrect comparison in clusterd",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-293",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Improper limitation of a pathname to a restricted directory in clusterd",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-295",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Improper input validation in Windows Agent Templates",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-286",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Improper authentication in OFTP",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-294",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Denial of service in the SSLVPN",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-288",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Concurrent execution using shared resource with improper synchronization in httpd",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-292",
+   ""
+  ],
+  [
+   "2026-12-09T07:00:00+00:00",
+   "Authentication bypass in administrative interface",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-290",
+   ""
+  ],
+  [
+   "2026-11-20T07:00:00+00:00",
+   "NGINX vulnerabilities",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-279",
+   "CVE-2026-113425 CVE-2026-118899 CVE-2026-120967 CVE-2026-120993 CVE-2026-121810 CVE-2026-123007 CVE-2026-123633 CVE-2026-123634 CVE-2026-123640 CVE-2026-125283"
+  ],
+  [
+   "2026-11-18T07:00:00+00:00",
+   "Java4Shell Vulnerability - CVE-2026-114938",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-278",
+   "CVE-2026-114938"
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Unauthenticated adjacent command execution via HA",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-273",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "SSLVPN Improper Certificate Validation",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-193",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Numeric truncation error",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-268",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Improper neutralization of special elements used in an SQL command",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-221",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Improper neutralization of special elements used in an OS command",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-246",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Improper neutralization of special elements used in a template engine i",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-225",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Improper control of generation of code in GUI",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-227",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Improper control of generation of code",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-230",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Improper certificate validation in RADIUS protocol",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-247",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Improper authentication in releasecontrol",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-212",
+   ""
+  ]
+ ],
+ "pa": [
+  [
+   "2026-12-23T00:00:00+00:00",
+   "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "CVE-2026-111497"
+  ],
+  [
+   "2026-12-23T00:00:00+00:00",
+   "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "CVE-2026-109618 CVE-2026-109619"
+  ],
+  [
+   "2026-12-19T00:20:00+00:00",
+   "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "CVE-2026-0340"
+  ],
+  [
+   "2026-12-19T00:20:00+00:00",
+   "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "CVE-2026-0339"
+  ],
+  [
+   "2026-12-19T00:20:00+00:00",
+   "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "CVE-2026-0332"
+  ],
+  [
+   "2026-12-18T23:35:00+00:00",
+   "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   ""
+  ],
+  [
+   "2026-12-15T22:45:00+00:00",
+   "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0337",
+   "CVE-2026-0337"
+  ],
+  [
+   "2026-12-14T04:45:00+00:00",
+   "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "CVE-2026-0343"
+  ],
+  [
+   "2026-12-14T04:45:00+00:00",
+   "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "CVE-2026-0342"
+  ],
+  [
+   "2026-12-09T22:20:00+00:00",
+   "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   ""
+  ],
+  [
+   "2026-12-09T22:20:00+00:00",
+   "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0341",
+   "CVE-2026-0341"
+  ],
+  [
+   "2026-12-09T22:20:00+00:00",
+   "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "CVE-2026-0336"
+  ],
+  [
+   "2026-12-09T22:20:00+00:00",
+   "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "CVE-2026-0335"
+  ],
+  [
+   "2026-12-09T22:20:00+00:00",
+   "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "CVE-2026-0334"
+  ],
+  [
+   "2026-12-09T22:20:00+00:00",
+   "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "CVE-2026-0333"
+  ],
+  [
+   "2026-12-09T10:20:00+00:00",
+   "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0338",
+   "CVE-2026-0338"
+  ],
+  [
+   "2026-12-01T22:30:00+00:00",
+   "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "https://security.paloaltonetworks.com/CVE-2026-114938",
+   "CVE-2026-114938"
+  ],
+  [
+   "2026-11-24T23:10:00+00:00",
+   "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+   "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+   ""
+  ],
+  [
+   "2026-11-24T23:10:00+00:00",
+   "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "https://security.paloaltonetworks.com/CVE-2026-123633",
+   "CVE-2026-123007 CVE-2026-123633"
+  ],
+  [
+   "2026-11-24T19:00:00+00:00",
+   "PAN-SA-2026-0005 Informational Bulletin: Precautionary Fixes for Non-Exploitable OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "https://security.paloaltonetworks.com/PAN-SA-2026-0005",
+   ""
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0331 PAN-OS: Sensitive Information Disclosure Vulnerability (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0331",
+   "CVE-2026-0331"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "CVE-2026-0330"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0329",
+   "CVE-2026-0329"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "CVE-2026-0328"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "CVE-2026-0325"
+  ]
+ ],
+ "uk": [
+  [
+   "2026-12-16T12:00:00+00:00",
+   "Supporting the UK through the migration to post-quantum cryptography",
+   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+   ""
+  ],
+  [
+   "2026-12-09T12:00:00+00:00",
+   "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+   "CVE-2026-142748"
+  ],
+  [
+   "2026-12-08T12:00:00+00:00",
+   "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+   "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+   ""
+  ],
+  [
+   "2026-12-03T12:00:00+00:00",
+   "Cryptographic agility: part of your PQC migration",
+   "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+   ""
+  ],
+  [
+   "2026-12-02T12:00:00+00:00",
+   "Outsourced IT? Make Cyber Essentials easier",
+   "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+   ""
+  ],
+  [
+   "2026-12-02T12:00:00+00:00",
+   "NCSC advises urgent action on migration to post-quantum cryptography",
+   "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   ""
+  ],
+  [
+   "2026-12-01T12:00:00+00:00",
+   "NCSC statement on recent post-quantum cryptography research",
+   "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+   ""
+  ],
+  [
+   "2026-12-01T12:00:00+00:00",
+   "A major step change in AI's offensive cyber capability demands a response",
+   "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   ""
+  ],
+  [
+   "2026-11-24T12:00:00+00:00",
+   "Introducing CORNERSTONE: delivering external services for the NCSC",
+   "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+   ""
+  ],
+  [
+   "2026-11-24T12:00:00+00:00",
+   "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+   "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+   ""
+  ],
+  [
+   "2026-11-17T12:00:00+00:00",
+   "Why threat hunting should matter to every board",
+   "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board",
+   ""
+  ],
+  [
+   "2026-11-11T12:00:00+00:00",
+   "NCSC scheme will help critical organisations test their cyber defences",
+   "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
+   ""
+  ],
+  [
+   "2026-11-03T12:00:00+00:00",
+   "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+   "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+   ""
+  ],
+  [
+   "2026-11-03T12:00:00+00:00",
+   "Artificial intelligence and cyber intrusion",
+   "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+   ""
+  ],
+  [
+   "2026-10-27T12:00:00+00:00",
+   "From industry concern to practical action: the value of working with regulators",
+   "https://www.ncsc.gov.uk/blogs/industry-concern-practical-action-value-working-regulators",
+   ""
+  ],
+  [
+   "2026-10-21T12:00:00+00:00",
+   "Critical security issue affecting PHP",
+   "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
+   "CVE-2026-109618 CVE-2026-109619"
+  ],
+  [
+   "2026-10-20T12:00:00+00:00",
+   "Introducing a new AI chapter in the NCSC research problem book",
+   "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book",
+   ""
+  ],
+  [
+   "2026-10-15T12:00:00+00:00",
+   "Using TLS to protect data",
+   "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
+   ""
+  ],
+  [
+   "2026-10-15T12:00:00+00:00",
+   "Post-quantum updates to our TLS guidance",
+   "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
+   ""
+  ],
+  [
+   "2026-10-12T12:00:00+00:00",
+   "Help the NCSC understand how organisations approach external attack surface risk",
+   "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
+   ""
+  ]
+ ],
+ "zdi": [
+  [
+   "2026-12-18T06:00:00+00:00",
+   "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+   "CVE-2026-138348"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+   "CVE-2026-149561"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+   "CVE-2026-149560"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+   "CVE-2026-149559"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+   "CVE-2026-121878"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+   "CVE-2026-132553"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+   "CVE-2026-132552"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+   "CVE-2026-132551"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+   "CVE-2026-76430"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
+   "CVE-2026-126960"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
+   ""
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
+   "CVE-2026-135195"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
+   "CVE-2026-135196"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
+   "CVE-2026-135197"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
+   "CVE-2026-135198"
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
+   ""
+  ],
+  [
+   "2026-12-17T06:00:00+00:00",
+   "ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
+   "CVE-2026-121879"
+  ],
+  [
+   "2026-12-15T06:00:00+00:00",
+   "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+   "CVE-2026-127507"
+  ],
+  [
+   "2026-12-11T06:00:00+00:00",
+   "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
+   "CVE-2026-149744"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
+   "CVE-2026-149741"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
+   "CVE-2026-149734"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
+   "CVE-2026-149733"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+   "CVE-2026-149731"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
+   "CVE-2026-149730"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1261/",
+   "CVE-2026-149729"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1260/",
+   "CVE-2026-149728"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1259/",
+   "CVE-2026-149727"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1258: (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1258/",
+   "CVE-2026-149726"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1257/",
+   "CVE-2026-149725"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1256: Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1256/",
+   "CVE-2026-149724"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
+   "CVE-2026-149722"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1254: (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1254/",
+   "CVE-2026-149721"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
+   "CVE-2026-149720"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
+   "CVE-2026-149719"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1251: e2fsprogs tune2fs EXT4 File System Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1251/",
+   "CVE-2026-149743"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+   "CVE-2026-136817"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
+   "CVE-2026-140208"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
+   "CVE-2026-140198"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
+   "CVE-2026-140195"
+  ],
+  [
+   "2026-12-10T06:00:00+00:00",
+   "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+   "CVE-2026-140192"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
+   "CVE-2026-140188"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1244/",
+   "CVE-2026-140185"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
+   "CVE-2026-140178"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1242/",
+   "CVE-2026-140172"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1241: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1241/",
+   "CVE-2026-140169"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1240/",
+   "CVE-2026-140167"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1239/",
+   "CVE-2026-140164"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1238/",
+   "CVE-2026-140161"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1237: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
+   "CVE-2026-140158"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1236: Adobe Acrobat Reader DC AGM Matrix Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1236/",
+   "CVE-2026-140157"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1235/",
+   "CVE-2026-140154"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1234/",
+   "CVE-2026-140151"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1233/",
+   "CVE-2026-140149"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1232: Adobe Acrobat Reader DC JPEG Image Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1232/",
+   "CVE-2026-140146"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1231: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
+   "CVE-2026-140143"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1230: Adobe Acrobat Reader DC ACE Color Profile Handling Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1230/",
+   "CVE-2026-140141"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1229: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1229/",
+   "CVE-2026-140140"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1228/",
+   "CVE-2026-140137"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1227: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
+   "CVE-2026-140061"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1226/",
+   "CVE-2026-138022"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1225/",
+   "CVE-2026-138020"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1224/",
+   "CVE-2026-138018"
+  ],
+  [
+   "2026-12-09T06:00:00+00:00",
+   "ZDI-26-1223: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1223/",
+   "CVE-2026-126959"
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+   "CVE-2026-135317"
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1221: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+   "CVE-2026-121680"
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1220: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1220/",
+   "CVE-2026-121680"
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1219: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
+   "CVE-2026-57478 CVE-2026-57479"
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1218: (0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1217: (0Day) DLR-RM Stable Baselines3 load_from_pkl Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1216: (0Day) DLR-RM Stable Baselines3 VecNormalize Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1215: (0Day) DLR-RM Stable Baselines3 json_to_data Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1214: (0Day) Microsoft Windows LNK File Handling NTLM Response Information Disclosure Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1214/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1213: (0Day) Microsoft Qlib Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1213/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1212: (0Day) Microsoft Qlib qrun Template Injection Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1212/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1211: (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1211/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1210: (0Day) Microsoft WinDbg Untrusted Pointer Dereference Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
+   ""
+  ],
+  [
+   "2026-12-08T06:00:00+00:00",
+   "ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1209/",
+   "CVE-2026-123913"
+  ],
+  [
+   "2026-12-07T06:00:00+00:00",
+   "ZDI-26-1208: MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1208/",
+   "CVE-2026-134004"
+  ],
+  [
+   "2026-12-07T06:00:00+00:00",
+   "ZDI-26-1207: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1207/",
+   "CVE-2026-134003"
+  ],
+  [
+   "2026-12-07T06:00:00+00:00",
+   "ZDI-26-1206: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability",
+   "https://www.zerodayinitiative.com/advisories/ZDI-26-1206/",
+   "CVE-2026-134002"
+  ]
+ ],
+ "isc": [
+  [
+   "2026-12-23T02:00:02+00:00",
+   "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+   "https://isc.sans.edu/diary/rss/33652",
+   ""
+  ],
+  [
+   "2026-12-22T06:48:16+00:00",
+   "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+   "https://isc.sans.edu/diary/rss/33648",
+   ""
+  ],
+  [
+   "2026-12-22T02:00:02+00:00",
+   "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "https://isc.sans.edu/diary/rss/33646",
+   ""
+  ],
+  [
+   "2026-12-21T12:07:47+00:00",
+   "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+   "https://isc.sans.edu/diary/rss/33644",
+   ""
+  ],
+  [
+   "2026-12-21T02:05:17+00:00",
+   "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+   "https://isc.sans.edu/diary/rss/33642",
+   ""
+  ],
+  [
+   "2026-12-18T03:05:10+00:00",
+   "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+   "https://isc.sans.edu/diary/rss/33640",
+   ""
+  ],
+  [
+   "2026-12-18T01:04:20+00:00",
+   "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+   "https://isc.sans.edu/diary/rss/33636",
+   ""
+  ],
+  [
+   "2026-12-17T11:41:08+00:00",
+   "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+   "https://isc.sans.edu/diary/rss/33596",
+   ""
+  ],
+  [
+   "2026-12-17T02:55:12+00:00",
+   "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+   "https://isc.sans.edu/diary/rss/33634",
+   ""
+  ],
+  [
+   "2026-12-16T15:38:20+00:00",
+   "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+   "https://isc.sans.edu/diary/rss/33632",
+   ""
+  ]
+ ],
+ "dfir": [
+  [
+   "2026-12-14T14:44:06+00:00",
+   "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+   "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+   "CVE-2020-1472 CVE-2025-54309"
+  ]
+ ],
+ "shadow2": [
+  [
+   "2026-11-25T12:00:00+00:00",
+   "Agentic AI Attack Frameworks in the Wild: What Our Scans and Honeypots Show",
+   "https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show/",
+   ""
+  ],
+  [
+   "2026-11-13T12:00:00+00:00",
+   "CastleRAT Historical Bot Infection Special Report (Stolen Credentials)",
+   "https://www.shadowserver.org/news/castlerat-historical-bot-infection-special-report-stolen-credentials/",
+   ""
+  ],
+  [
+   "2026-11-11T12:00:00+00:00",
+   "Shadowserver Selected to NATO’s Defence Capacity Building “Bedrock Pool”",
+   "https://www.shadowserver.org/news/shadowserver-selected-to-natos-defence-capacity-building-bedrock-pool/",
+   ""
+  ]
+ ],
+ "ten": [
+  [
+   "2026-12-21T20:07:00+00:00",
+   "Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6",
+   "https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks",
+   ""
+  ],
+  [
+   "2026-12-17T19:59:23+00:00",
+   "CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability",
+   "https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web",
+   "CVE-2026-131524"
+  ],
+  [
+   "2026-12-17T17:30:00+00:00",
+   "Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards",
+   "https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners",
+   ""
+  ],
+  [
+   "2026-12-17T14:00:00+00:00",
+   "Your data, your models, your terms: Tenable’s commitment to AI sovereignty",
+   "https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty",
+   ""
+  ],
+  [
+   "2026-12-16T14:00:00+00:00",
+   "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
+   "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
+   ""
+  ],
+  [
+   "2026-12-16T10:10:14+00:00",
+   "Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database",
+   "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution",
+   "CVE-2026-127507"
+  ],
+  [
+   "2026-12-15T21:48:28+00:00",
+   "Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs",
+   "https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves",
+   ""
+  ],
+  [
+   "2026-12-14T23:40:00+00:00",
+   "White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",
+   "https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management",
+   ""
+  ],
+  [
+   "2026-12-11T14:00:00+00:00",
+   "How critical infrastructure organizations can withstand, contain, and recover from AI-based threats",
+   "https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:31+00:00",
+   "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+   "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched",
+   "CVE-2026-105519 CVE-2026-142748"
+  ]
+ ],
+ "cisa": [
+  [
+   "2026-12-22T12:00:00+00:00",
+   "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "CVE-2026-138442 CVE-2026-145459"
+  ],
+  [
+   "2026-12-18T12:00:00+00:00",
+   "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "CVE-2026-146857 CVE-2026-146859 CVE-2026-146868 CVE-2026-146879 CVE-2026-146888 CVE-2026-152070 CVE-2026-152079 CVE-2026-155111 CVE-2026-155112 CVE-2026-155117"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Tycon Systems TPDIN-SC48-20",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "CVE-2026-149932 CVE-2026-149933 CVE-2026-149934 CVE-2026-149935 CVE-2026-149936 CVE-2026-149937"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Tozed Kangwei ZLT X300 5G CPE Router",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "CVE-2026-147761"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Tenda Technology Co. HG15",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "CVE-2026-134905 CVE-2026-146410"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Oxford Instruments Imaris Viewer",
+   "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "CVE-2026-155310 CVE-2026-155311"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "OFFIS DCMTK",
+   "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "CVE-2026-125131 CVE-2026-44031"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Netis Systems MW5360",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "CVE-2026-144285"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Lantronix Inc. EDS5000",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "CVE-2026-147700"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "LPD-MAX LPD-503",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "CVE-2026-123793"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Inductive Automation Ignition",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "CVE-2026-146833"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "DPS Telecom NetGuardian832-G5",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "CVE-2026-134590 CVE-2026-134906 CVE-2026-134911 CVE-2026-140328 CVE-2026-140438 CVE-2026-140439 CVE-2026-141678 CVE-2026-144494 CVE-2026-144495 CVE-2026-146742 CVE-2026-146745 CVE-2026-146852 CVE-2026-147462 CVE-2026-147468 CVE-2026-147469 CVE-2026-149190"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Crebri Technologies ERP",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "CVE-2026-147536"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "CVE-2026-133146 CVE-2026-151754 CVE-2026-154269"
+  ],
+  [
+   "2026-12-16T12:00:00+00:00",
+   "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "CVE-2022-0342 CVE-2022-26771 CVE-2022-32793 CVE-2023-45648 CVE-2024-25608 CVE-2024-3157 CVE-2024-37152 CVE-2024-38474 CVE-2025-29927 CVE-2025-4123 CVE-2025-4388 CVE-2025-4576 CVE-2025-46337 CVE-2025-54249 CVE-2026-120017 CVE-2026-131524 CVE-2026-142383 CVE-2026-145705 CVE-2026-41225 CVE-2026-58072 CVE-2026-58073 CVE-2026-86934"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens debsbom",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "CVE-2026-137897"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens WIBU CodeMeter Runtime",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "CVE-2026-81572 CVE-2026-81573 CVE-2026-81574 CVE-2026-81575 CVE-2026-81576"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens Tecnomatix Plant Simulation",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "CVE-2026-121004 CVE-2026-121005"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SIMATIC S7-1500",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+   "CVE-2026-136161 CVE-2026-136162"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SIMATIC S7 PLCs Web Server",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+   "CVE-2026-64978 CVE-2026-64979"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SIMATIC S7 PLCs Web Server",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "CVE-2026-133110 CVE-2026-135681 CVE-2026-136204"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SICAM FCM Configurator",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+   "CVE-2026-121879"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens Private Mendix Platform",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+   "CVE-2026-114938"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens Polarion",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "CVE-2026-103861 CVE-2026-103862 CVE-2026-33859 CVE-2026-33860 CVE-2026-33861"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens Building X Access for Android/iOS",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+   "CVE-2026-101194 CVE-2026-101199"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Schneider Electric PowerLogic Engineering Suite",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "CVE-2026-132613"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "CVE-2026-127148"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Schneider Electric Google Brotli Decoder",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "CVE-2026-111497"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "CVE-2026-123903 CVE-2026-142119"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Advance Care IP Nurse Call System",
+   "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+   "CVE-2026-146700"
+  ]
+ ],
+ "ps": [
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Tycon Systems TPDIN-SC48-20",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "CVE-2026-149932 CVE-2026-149933 CVE-2026-149934 CVE-2026-149935 CVE-2026-149936 CVE-2026-149937"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Tozed Kangwei ZLT X300 5G CPE Router",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "CVE-2026-147761"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Tenda Technology Co. HG15",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "CVE-2026-134905 CVE-2026-146410"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Netis Systems MW5360",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "CVE-2026-144285"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Lantronix Inc. EDS5000",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "CVE-2026-147700"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "LPD-MAX LPD-503",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "CVE-2026-123793"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Inductive Automation Ignition",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "CVE-2026-146833"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "DPS Telecom NetGuardian832-G5",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "CVE-2026-134590 CVE-2026-134906 CVE-2026-134911 CVE-2026-140328 CVE-2026-140438 CVE-2026-140439 CVE-2026-141678 CVE-2026-144494 CVE-2026-144495 CVE-2026-146742 CVE-2026-146745 CVE-2026-146852 CVE-2026-147462 CVE-2026-147468 CVE-2026-147469 CVE-2026-149190"
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "Crebri Technologies ERP",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "CVE-2026-147536"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens debsbom",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "CVE-2026-137897"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens WIBU CodeMeter Runtime",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "CVE-2026-81572 CVE-2026-81573 CVE-2026-81574 CVE-2026-81575 CVE-2026-81576"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens Tecnomatix Plant Simulation",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "CVE-2026-121004 CVE-2026-121005"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SIMATIC S7-1500",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+   "CVE-2026-136161 CVE-2026-136162"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SIMATIC S7 PLCs Web Server",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+   "CVE-2026-64978 CVE-2026-64979"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SIMATIC S7 PLCs Web Server",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "CVE-2026-133110 CVE-2026-135681 CVE-2026-136204"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SICAM FCM Configurator",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+   "CVE-2026-121879"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+   "CVE-2026-98432"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens SCALANCE LPE9403 and LPE9423",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+   "CVE-2026-101197 CVE-2026-101198"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens Private Mendix Platform",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+   "CVE-2026-114938"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens Polarion",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "CVE-2026-103861 CVE-2026-103862 CVE-2026-33859 CVE-2026-33860 CVE-2026-33861"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens COMOS",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "CVE-2026-2648 CVE-2026-4455 CVE-2026-6305 CVE-2026-6306 CVE-2026-6361"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Siemens Building X Access for Android/iOS",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+   "CVE-2026-101194 CVE-2026-101199"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Schneider Electric PowerLogic Engineering Suite",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "CVE-2026-132613"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "CVE-2026-127148"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Schneider Electric Google Brotli Decoder",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "CVE-2026-111497"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "Mitsubishi Electric GX Works3",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+   "CVE-2026-128787"
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "CISA Malcolm",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+   "CVE-2026-140285 CVE-2026-140286 CVE-2026-140287 CVE-2026-140288 CVE-2026-140296 CVE-2026-140305 CVE-2026-140308 CVE-2026-140309 CVE-2026-140310 CVE-2026-140311"
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "Dynon SkyView HDX EFIS",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+   "CVE-2026-126927 CVE-2026-126928 CVE-2026-126929 CVE-2026-126930"
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "CyberPower Systems PowerPanel Business Edition (PPBE)",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+   "CVE-2026-120992 CVE-2026-123004"
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+   "CVE-2026-129747 CVE-2026-134908"
+  ]
+ ],
+ "fr": [
+  [
+   "2026-12-22T00:00:00+00:00",
+   "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+   ""
+  ],
+  [
+   "2026-12-22T00:00:00+00:00",
+   "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+   ""
+  ],
+  [
+   "2026-12-22T00:00:00+00:00",
+   "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+   ""
+  ],
+  [
+   "2026-12-22T00:00:00+00:00",
+   "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+   ""
+  ],
+  [
+   "2026-12-18T00:00:00+00:00",
+   "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+   ""
+  ],
+  [
+   "2026-12-18T00:00:00+00:00",
+   "Vulnérabilité dans Node.js (18 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+   ""
+  ],
+  [
+   "2026-12-17T00:00:00+00:00",
+   "Vulnérabilité dans Keycloak (17 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+   ""
+  ],
+  [
+   "2026-12-17T00:00:00+00:00",
+   "Vulnérabilité dans Drupal (17 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+   ""
+  ],
+  [
+   "2026-12-17T00:00:00+00:00",
+   "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+   ""
+  ],
+  [
+   "2026-12-17T00:00:00+00:00",
+   "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+   ""
+  ],
+  [
+   "2026-12-16T00:00:00+00:00",
+   "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+   ""
+  ],
+  [
+   "2026-12-16T00:00:00+00:00",
+   "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+   ""
+  ],
+  [
+   "2026-12-15T00:00:00+00:00",
+   "Vulnérabilité dans GitLab (15 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+   ""
+  ],
+  [
+   "2026-12-14T00:00:00+00:00",
+   "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Vulnérabilité dans Traefik (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+   "CVE-2026-105519"
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+   ""
+  ],
+  [
+   "2026-12-11T00:00:00+00:00",
+   "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+   ""
+  ],
+  [
+   "2026-12-10T00:00:00+00:00",
+   "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+   "CVE-2026-131530"
+  ]
+ ],
+ "fr2": [
+  [
+   "2026-12-18T00:00:00+00:00",
+   "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+   "CVE-2026-152654"
+  ],
+  [
+   "2026-12-17T00:00:00+00:00",
+   "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+   "CVE-2026-131524"
+  ],
+  [
+   "2026-12-10T00:00:00+00:00",
+   "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+   "CVE-2026-131530"
+  ],
+  [
+   "2026-12-09T00:00:00+00:00",
+   "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+   "CVE-2026-142748"
+  ],
+  [
+   "2026-12-09T00:00:00+00:00",
+   "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+   "CVE-2026-147577"
+  ],
+  [
+   "2026-12-07T00:00:00+00:00",
+   "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+   "CVE-2026-145693"
+  ],
+  [
+   "2026-12-02T00:00:00+00:00",
+   "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+   ""
+  ],
+  [
+   "2026-11-18T00:00:00+00:00",
+   "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+   "CVE-2026-114938"
+  ],
+  [
+   "2026-11-18T00:00:00+00:00",
+   "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+   "CVE-2026-123007 CVE-2026-123633"
+  ],
+  [
+   "2026-11-05T00:00:00+00:00",
+   "[MàJ] Vulnérabilité dans OpenSSH (05 novembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-015/",
+   "CVE-2026-123158"
+  ],
+  [
+   "2026-10-21T00:00:00+00:00",
+   "[Màj] Multiples vulnérabilités dans PHP (21 octobre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+   "CVE-2026-115560"
+  ],
+  [
+   "2026-10-14T00:00:00+00:00",
+   "[MàJ] Multiples vulnérabilités dans Ivanti Connect Secure (ICS) (14 octobre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-013/",
+   "CVE-2026-111357 CVE-2026-118527"
+  ],
+  [
+   "2026-10-12T00:00:00+00:00",
+   "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+   ""
+  ],
+  [
+   "2026-09-28T00:00:00+00:00",
+   "Multiples vulnérabilités dans Citrix NetScaler ADC et Gateway (28 septembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-011/",
+   "CVE-2026-88779"
+  ]
+ ],
+ "de": [
+  [
+   "2026-12-22T13:30:47+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+   ""
+  ],
+  [
+   "2026-12-22T13:10:47+00:00",
+   "[NEU] [mittel] HCL Commerce: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5491",
+   ""
+  ],
+  [
+   "2026-12-22T12:55:53+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+   ""
+  ],
+  [
+   "2026-12-22T12:45:49+00:00",
+   "[UPDATE] [mittel] libxml2: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4814",
+   ""
+  ],
+  [
+   "2026-12-22T12:45:47+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403",
+   ""
+  ],
+  [
+   "2026-12-22T12:40:59+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2536",
+   ""
+  ],
+  [
+   "2026-12-22T12:40:59+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2527",
+   ""
+  ],
+  [
+   "2026-12-22T12:36:04+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3042",
+   ""
+  ],
+  [
+   "2026-12-22T12:36:03+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2832",
+   ""
+  ],
+  [
+   "2026-12-22T12:36:03+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2730",
+   ""
+  ],
+  [
+   "2026-12-22T12:35:53+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3321",
+   ""
+  ],
+  [
+   "2026-12-22T12:35:52+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2970",
+   ""
+  ],
+  [
+   "2026-12-22T12:35:52+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3075",
+   ""
+  ],
+  [
+   "2026-12-22T12:31:17+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+   ""
+  ],
+  [
+   "2026-12-22T12:31:14+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4873",
+   ""
+  ],
+  [
+   "2026-12-22T12:31:12+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695",
+   ""
+  ],
+  [
+   "2026-12-22T12:31:11+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4573",
+   ""
+  ],
+  [
+   "2026-12-22T12:31:09+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
+   ""
+  ],
+  [
+   "2026-12-22T12:31:05+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3579",
+   ""
+  ],
+  [
+   "2026-12-22T12:30:55+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
+   ""
+  ],
+  [
+   "2026-12-22T12:30:55+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+   ""
+  ],
+  [
+   "2026-12-22T12:30:54+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3743",
+   ""
+  ],
+  [
+   "2026-12-22T12:30:53+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3438",
+   ""
+  ],
+  [
+   "2026-12-22T12:30:52+00:00",
+   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444",
+   ""
+  ],
+  [
+   "2026-12-22T12:20:46+00:00",
+   "[UPDATE] [mittel] MediaWiki: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5337",
+   ""
+  ],
+  [
+   "2026-12-22T12:10:48+00:00",
+   "[UPDATE] [mittel] Golang Go: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5115",
+   ""
+  ],
+  [
+   "2026-12-22T12:10:48+00:00",
+   "[UPDATE] [hoch] Mozilla Firefox, Mozilla Firefox ESR und Mozilla Thunderbird: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5094",
+   ""
+  ],
+  [
+   "2026-12-22T12:10:47+00:00",
+   "[UPDATE] [mittel] Mozilla Firefox, Firefox ESR und Thunderbird: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4781",
+   ""
+  ],
+  [
+   "2026-12-22T12:10:47+00:00",
+   "[UPDATE] [mittel] Golang Go: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3841",
+   ""
+  ],
+  [
+   "2026-12-22T12:10:47+00:00",
+   "[UPDATE] [hoch] Mozilla Firefox und Thunderbird: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4515",
+   ""
+  ]
+ ],
+ "nl3": [
+  [
+   "2026-12-19T14:56:24+00:00",
+   "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+   "CVE-2026-146868 CVE-2026-146888 CVE-2026-155120 CVE-2026-155121"
+  ],
+  [
+   "2026-12-18T13:11:17+00:00",
+   "NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593",
+   "CVE-2026-127227"
+  ],
+  [
+   "2026-12-18T10:36:59+00:00",
+   "NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592",
+   ""
+  ],
+  [
+   "2026-12-18T10:31:53+00:00",
+   "NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591",
+   "CVE-2026-152654"
+  ],
+  [
+   "2026-12-18T09:03:47+00:00",
+   "NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590",
+   "CVE-2026-149556 CVE-2026-149557 CVE-2026-149558 CVE-2026-149567"
+  ],
+  [
+   "2026-12-18T08:08:29+00:00",
+   "NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589",
+   "CVE-2026-133146"
+  ],
+  [
+   "2026-12-17T15:08:50+00:00",
+   "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
+   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150185 CVE-2026-150630 CVE-2026-150691 CVE-2026-150739 CVE-2026-151070 CVE-2026-151113"
+  ],
+  [
+   "2026-12-17T14:12:53+00:00",
+   "NCSC-2026-0585 [1.02] [H/H] Kwetsbaarheden verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+   "CVE-2026-131524 CVE-2026-131525 CVE-2026-131526 CVE-2026-131527 CVE-2026-131529"
+  ],
+  [
+   "2026-12-17T14:03:03+00:00",
+   "NCSC-2026-0550 [1.01] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+   "CVE-2026-142748 CVE-2026-145705"
+  ],
+  [
+   "2026-12-17T13:01:13+00:00",
+   "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
+   "CVE-2026-151754"
+  ],
+  [
+   "2026-12-17T07:14:48+00:00",
+   "NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586",
+   "CVE-2026-127430 CVE-2026-127434 CVE-2026-127436 CVE-2026-127438 CVE-2026-127448 CVE-2026-127451 CVE-2026-127454 CVE-2026-127457 CVE-2026-127463 CVE-2026-127468 CVE-2026-127470"
+  ],
+  [
+   "2026-12-16T15:39:18+00:00",
+   "NCSC-2026-0569 [1.01] [M/H] Kwetsbaarheden verholpen in Apple MacOS",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0569",
+   ""
+  ],
+  [
+   "2026-12-16T15:31:07+00:00",
+   "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0584",
+   ""
+  ],
+  [
+   "2026-12-16T14:57:04+00:00",
+   "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+   "CVE-2026-114938 CVE-2026-127580 CVE-2026-127581"
+  ],
+  [
+   "2026-12-16T14:55:31+00:00",
+   "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+   "CVE-2026-110879 CVE-2026-127505 CVE-2026-127513 CVE-2026-127514 CVE-2026-58062"
+  ],
+  [
+   "2026-12-16T14:16:28+00:00",
+   "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+   "CVE-2026-127413 CVE-2026-127421 CVE-2026-127425 CVE-2026-127426 CVE-2026-127427 CVE-2026-127572 CVE-2026-127573"
+  ],
+  [
+   "2026-12-16T14:13:46+00:00",
+   "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+   "CVE-2026-114938 CVE-2026-127556 CVE-2026-47890 CVE-2026-65905 CVE-2026-6637"
+  ],
+  [
+   "2026-12-16T14:08:07+00:00",
+   "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+   "CVE-2026-114938 CVE-2026-133949"
+  ],
+  [
+   "2026-12-16T14:04:03+00:00",
+   "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+   "CVE-2026-127510"
+  ],
+  [
+   "2026-12-16T14:02:59+00:00",
+   "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+   "CVE-2026-111497"
+  ],
+  [
+   "2026-12-16T14:02:37+00:00",
+   "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+   "CVE-2026-114922 CVE-2026-114936 CVE-2026-115045 CVE-2026-127471 CVE-2026-127484"
+  ],
+  [
+   "2026-12-16T13:59:59+00:00",
+   "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+   "CVE-2026-127520 CVE-2026-127521 CVE-2026-127523 CVE-2026-127525 CVE-2026-127529 CVE-2026-127533 CVE-2026-127534 CVE-2026-127536 CVE-2026-127540 CVE-2026-127543"
+  ],
+  [
+   "2026-12-16T13:57:22+00:00",
+   "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+   "CVE-2026-101356 CVE-2026-101590 CVE-2026-111497 CVE-2026-114820 CVE-2026-119618 CVE-2026-129483 CVE-2026-28808 CVE-2026-33186 CVE-2026-44973 CVE-2026-53914 CVE-2026-63073 CVE-2026-75595 CVE-2026-78662 CVE-2026-91403 CVE-2026-98432"
+  ],
+  [
+   "2026-12-16T13:57:01+00:00",
+   "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
+   "CVE-2026-127582 CVE-2026-127583"
+  ],
+  [
+   "2026-12-16T13:55:45+00:00",
+   "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+   "CVE-2026-114938 CVE-2026-127517 CVE-2026-127518 CVE-2026-91403"
+  ]
+ ],
+ "se": [
+  [
+   "2026-12-22T13:05:00+00:00",
+   "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
+   "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html",
+   ""
+  ],
+  [
+   "2026-12-18T10:15:00+00:00",
+   "NCSC – CERT-SE veckobrev v.51",
+   "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html",
+   "CVE-2026-131524"
+  ],
+  [
+   "2026-12-17T09:50:00+00:00",
+   "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
+   "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html",
+   "CVE-2026-131524"
+  ],
+  [
+   "2026-12-16T15:20:00+00:00",
+   "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
+   "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html",
+   ""
+  ],
+  [
+   "2026-12-11T14:15:00+00:00",
+   "Allvarlig sårbarhet i Microsoft IIS",
+   "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-microsoft-iis.html",
+   ""
+  ],
+  [
+   "2026-12-11T13:30:00+00:00",
+   "NCSC – CERT-SE veckobrev v.50",
+   "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html",
+   ""
+  ],
+  [
+   "2026-12-11T13:00:00+00:00",
+   "Allvarlig sårbarhet i PAN-OS och Panorama",
+   "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-pan-os-och-panorama.html",
+   ""
+  ],
+  [
+   "2026-12-11T12:10:00+00:00",
+   "Kritisk sårbarhet i FortiManager och FortiAnalyzer",
+   "https://www.cert.se/2026/12/kritisk-sarbarhet-i-fortimanager-och-fortianalyzer.html",
+   ""
+  ],
+  [
+   "2026-12-10T12:45:00+00:00",
+   "Kritisk sårbarhet i F5 BIG-IP APM",
+   "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html",
+   "CVE-2026-145717"
+  ],
+  [
+   "2026-12-10T12:15:00+00:00",
+   "Sårbarhet i Cisco AsyncOS",
+   "https://www.cert.se/2026/12/sarbarhet-i-cisco-asyncos.html",
+   "CVE-2026-131530"
+  ]
+ ],
+ "fi3": [
+  [
+   "2026-12-10T13:02:25+00:00",
+   "Microsoft .NET Frameworkin kriittistä NemesIIS-haavoittuvuutta käytetään hyökkäyksissä, tietomurtoja myös Suomessa",
+   "https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/microsoft-net-frameworkin-kriittista-nemesiis-haavoittuvuutta-kaytetaan-hyokkayksissa-tietomurtoja-myos-suomessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-10-01T09:16:25+00:00",
+   "Citrix NetScaler ADC- ja Gateway-tuotteissa kriittisiä haavoittuvuuksia, useita tietomurtoja Suomessa",
+   "https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/citrix-netscaler-adc-ja-gateway-tuotteissa-kriittisia-haavoittuvuuksia-useita-tietomurtoja-suomessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ]
+ ],
+ "fi5": [
+  [
+   "2026-12-17T17:37:12+00:00",
+   "Useita kriittisiä haavoittuvuuksia PHP:ssa",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-48?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-12-17T08:01:44+00:00",
+   "Cisco Secure Firewall ASA- ja FTD-tuotteissa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-47?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   "CVE-2026-131524"
+  ],
+  [
+   "2026-12-11T06:30:06+00:00",
+   "Microsoft IIS -verkkopalvelimessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/microsoft-iis-verkkopalvelimessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   "CVE-2026-142748"
+  ],
+  [
+   "2026-12-10T10:40:11+00:00",
+   "Cisco Secure Email Gateway -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-secure-email-gateway-tuotteessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-12-10T08:32:37+00:00",
+   "F5 BIG-IP APM -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/f5-big-ip-apm-tuotteessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   "CVE-2026-145717"
+  ],
+  [
+   "2026-12-09T06:32:57+00:00",
+   "Kriittinen haavoittuvuus Microsoft .NET Frameworkissa",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-microsoft-net-frameworkissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   "CVE-2026-142748"
+  ],
+  [
+   "2026-12-08T07:46:09+00:00",
+   "TeamViewer-tuotteissa kriittinen haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/teamviewer-tuotteissa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-12-01T10:42:45+00:00",
+   "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/shibboleth-opensaml-kirjastossa-kriittinen-tunnistautumisen-ohittava-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-11-23T08:29:30+00:00",
+   "GL.iNetin pilvipalveluun kohdistunut toimitusketjuhyökkäys, altistanut käyttäjien laitteet haitalliselle koodille",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/glinetin-pilvipalveluun-kohdistunut-toimitusketjuhyokkays-altistanut-kayttajien-laitteet-haitalliselle-koodille?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-11-18T16:52:32+00:00",
+   "Kriittinen haavoittuvuus NGINX-tuotteiden HTTP/2-toteutuksissa",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-nginx-tuotteiden-http2-toteutuksissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-11-18T08:45:54+00:00",
+   "Kriittisiä haavoittuvuuksia OpenJDK:ssa",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-openjdkssa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-10-21T07:06:08+00:00",
+   "Kriittisiä haavoittuvuuksia PHP:ssa",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-phpssa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-10-14T18:26:22+00:00",
+   "Cisco Secure Email Gateway -tuotteessa kriittinen hyväksikäytetty haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-secure-email-gateway-tuotteessa-kriittinen-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-10-13T18:37:18+00:00",
+   "Ivanti Connect Secure -tuotteissa hyväksikäytetty haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/ivanti-connect-secure-tuotteissa-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   "CVE-2026-104935"
+  ],
+  [
+   "2026-10-09T05:03:34+00:00",
+   "Citrix Netscaler ADC ja Gateway -tuotteessa kriittinen haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/citrix-netscaler-adc-ja-gateway-tuotteessa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-10-08T12:53:14+00:00",
+   "Atlassian-tuotteissa kriittinen hyväksikäytetty tiedostojenlukuhaavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/atlassian-tuotteissa-kriittinen-hyvaksikaytetty-tiedostojenlukuhaavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-10-02T05:03:35+00:00",
+   "FortiMail -tuotteissa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/fortimail-tuotteissa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-09-30T14:01:45+00:00",
+   "Cisco Catalyst SD-WAN Manager -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-catalyst-sd-wan-manager-tuotteessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ],
+  [
+   "2026-09-27T17:21:12+00:00",
+   "Citrix Netscaler ADC & Gateway -tuotteissa useita kriittisiä haavoittuvuuksia",
+   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/citrix-netscaler-adc-gateway-tuotteissa-useita-kriittisia-haavoittuvuuksia?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   ""
+  ]
+ ],
+ "at2": [
+  [
+   "2026-12-10T22:01:17+00:00",
+   "Weitere kritische Sicherheitslücke in Microsoft Internet Information Services (IIS) - aktiv ausgenutzt - Updates verfügbar",
+   "https://www.cert.at/de/warnungen/2026/12/weitere-kritische-sicherheitslucke-in-microsoft-internet-information-services-iis-aktiv-ausgenutzt-updates-verfugbar",
+   "CVE-2026-105519"
+  ],
+  [
+   "2026-12-10T08:23:00+00:00",
+   "Kritische Sicherheitslücke in F5 BIG-IP APM - aktiv ausgenutzt - Hotfixes verfügbar",
+   "https://www.cert.at/de/warnungen/2026/12/kritische-sicherheitslucke-in-f5-big-ip-apm-aktiv-ausgenutzt-hotfixes-verfugbar",
+   "CVE-2026-145717"
+  ],
+  [
+   "2026-12-09T09:06:21+00:00",
+   "Kritische Sicherheitslücke in Microsoft IIS/ASP.NET (NemesIIS) - aktiv ausgenutzt - Updates verfügbar",
+   "https://www.cert.at/de/warnungen/2026/12/kritische-schwachstellen-in-iis",
+   "CVE-2026-142748"
+  ],
+  [
+   "2026-11-19T15:53:12+00:00",
+   "Kritische Sicherheitslücken in PHP - Updates verfügbar",
+   "https://www.cert.at/de/warnungen/2026/11/kritische-sicherheitslucken-in-php-updates-verfugbar2",
+   "CVE-2026-115560 CVE-2026-126714 CVE-2026-129182 CVE-2026-129289 CVE-2026-129474 CVE-2026-129481 CVE-2026-129496"
+  ],
+  [
+   "2026-11-18T15:15:42+00:00",
+   "Kritische Sicherheitslücken in NGINX Plus und NGINX Open Source - Updates verfügbar",
+   "https://www.cert.at/de/warnungen/2026/11/kritische-sicherheitslucken-in-nginx-plus-und-nginx-open-source-updates-verfugbar",
+   "CVE-2026-113425 CVE-2026-121810 CVE-2026-123007 CVE-2026-123633"
+  ],
+  [
+   "2026-11-18T14:06:11+00:00",
+   "Kritische Sicherheitslücke in Java (Java4Shell) - Updates verfügbar - CVE-2026-114938",
+   "https://www.cert.at/de/warnungen/2026/11/kritische-sicherheitslucke-in-java-java4shell-updates-verfugbar-cve-2026-114938",
+   "CVE-2026-114938"
+  ],
+  [
+   "2026-10-21T13:49:06+00:00",
+   "Kritische Sicherheitslücken in PHP - Updates verfügbar",
+   "https://www.cert.at/de/warnungen/2026/10/kritische-sicherheitslucken-in-php-updates-verfugbar",
+   "CVE-2026-109618 CVE-2026-109619"
+  ],
+  [
+   "2026-10-15T09:21:42+00:00",
+   "Kritische Sicherheitslücke in Cisco Secure Email Gateway - aktiv ausgenutzt - Updates verfügbar - CVE-2026-76519",
+   "https://www.cert.at/de/warnungen/2026/10/kritische-sicherheitslucke-in-cisco-secure-email-gateway-aktiv-ausgenutzt-updates-verfugbar-cve-2026-76519",
+   "CVE-2026-76519"
+  ],
+  [
+   "2026-10-09T08:54:39+00:00",
+   "Weitere kritische Sicherheitslücke in Citrix NetScaler ADC und NetScaler Gateway - Updates verfügbar",
+   "https://www.cert.at/de/warnungen/2026/10/weitere-kritische-sicherheitslucke-in-citrix-netscaler-adc-und-netscaler-gateway-updates-verfugbar",
+   "CVE-2026-107406 CVE-2026-88771 CVE-2026-88778 CVE-2026-88779"
+  ],
+  [
+   "2026-09-27T15:56:07+00:00",
+   "Kritische Sicherheitslücken in Citrix NetScaler ADC und NetScaler Gateway - aktiv ausgenutzt - Updates verfügbar",
+   "https://www.cert.at/de/warnungen/2026/9/kritische-sicherheitslucken-in-citrix-netscaler-adc-und-netscaler-gateway-aktiv-ausgenutzt-updates-verfugbar",
+   "CVE-2026-88771 CVE-2026-88772 CVE-2026-88773 CVE-2026-88774 CVE-2026-88775 CVE-2026-88776 CVE-2026-88777 CVE-2026-88778"
+  ],
+  [
+   "2026-09-24T12:04:47+00:00",
+   "Aktive Ausnutzung: Kritische Sicherheitslücke in F5 BIG-IP APM (CVE-2026-94127)",
+   "https://www.cert.at/de/warnungen/2026/9/f5-big-ip-apm-rce",
+   "CVE-2026-94127"
+  ]
+ ],
+ "jp": [
+  [
+   "2026-12-22T06:58:00+00:00",
+   "Security Alert: Alert Regarding Multiple Vulnerabilities (CVE-2026-139968, CVE-2026-144980, CVE-2026-150519, and CVE-2026-154040) in Movable Type",
+   "https://www.jpcert.or.jp/english/at/2026/at260042.html",
+   "CVE-2026-139968 CVE-2026-144980 CVE-2026-150519 CVE-2026-154040"
+  ],
+  [
+   "2026-12-09T03:11:00+00:00",
+   "Security Alert: Microsoft Releases December 2026 Security Updates",
+   "https://www.jpcert.or.jp/english/at/2026/at260037.html",
+   ""
+  ],
+  [
+   "2026-12-09T03:11:00+00:00",
+   "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-204)",
+   "https://www.jpcert.or.jp/english/at/2026/at260038.html",
+   ""
+  ],
+  [
+   "2026-12-01T04:20:00+00:00",
+   "Security Alert: [Updated] Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
+   "https://www.jpcert.or.jp/english/at/2026/at260036.html",
+   "CVE-2026-125615"
+  ],
+  [
+   "2026-11-11T02:21:00+00:00",
+   "Security Alert: Microsoft Releases November 2026 Security Updates",
+   "https://www.jpcert.or.jp/english/at/2026/at260035.html",
+   ""
+  ],
+  [
+   "2026-10-14T02:25:00+00:00",
+   "Security Alert: Microsoft Releases October 2026 Security Updates",
+   "https://www.jpcert.or.jp/english/at/2026/at260031.html",
+   ""
+  ]
+ ],
+ "jvn": [
+  [
+   "2026-12-23T05:00:00+00:00",
+   "GROWI vulnerable to information disclosure",
+   "https://jvn.jp/en/jp/JVN29322985/",
+   ""
+  ],
+  [
+   "2026-12-23T04:00:00+00:00",
+   "KEYENCE Safety Device Configurator vulnerable to improper restriction of XML external entity reference",
+   "https://jvn.jp/en/vu/JVNVU92853521/",
+   ""
+  ],
+  [
+   "2026-12-23T03:00:15+00:00",
+   "EC-CUBE 3 series vulnerable to authentication bypass using an alternate path or channel",
+   "https://jvn.jp/en/jp/JVN03446866/",
+   ""
+  ],
+  [
+   "2026-12-23T03:00:00+00:00",
+   "Multiple vulnerabilities in WordPress plugin \"Ninja Forms\"",
+   "https://jvn.jp/en/jp/JVN15964389/",
+   ""
+  ],
+  [
+   "2026-12-22T09:00:00+00:00",
+   "Multiple vulnerabilities in Movable Type",
+   "https://jvn.jp/en/jp/JVN87281170/",
+   ""
+  ],
+  [
+   "2026-12-22T03:00:00+00:00",
+   "WordPress plugin \"Yoast SEO Free\" vulnerable to missing authorization",
+   "https://jvn.jp/en/jp/JVN76673568/",
+   ""
+  ],
+  [
+   "2026-12-21T03:30:00+00:00",
+   "mackerel-agent vulnerable to improper access restriction",
+   "https://jvn.jp/en/vu/JVNVU96673373/",
+   ""
+  ],
+  [
+   "2026-12-21T01:00:00+00:00",
+   "Out-of-bounds read vulnerability in Cente MQTTc",
+   "https://jvn.jp/en/vu/JVNVU99894117/",
+   ""
+  ],
+  [
+   "2026-12-18T01:00:00+00:00",
+   "SoftBank Air Terminal 6 vulnerable to OS command injection",
+   "https://jvn.jp/en/jp/JVN64740097/",
+   ""
+  ],
+  [
+   "2026-12-17T03:00:15+00:00",
+   "Multiple vulnerabilities in Yamaha wireless LAN access points",
+   "https://jvn.jp/en/jp/JVN33903110/",
+   ""
+  ],
+  [
+   "2026-12-17T03:00:00+00:00",
+   "Multiple vulnerabilities in GroupSession",
+   "https://jvn.jp/en/jp/JVN10589590/",
+   ""
+  ],
+  [
+   "2026-12-16T07:00:00+00:00",
+   "Hinemos vulnerable to improper authentication",
+   "https://jvn.jp/en/jp/JVN11272932/",
+   ""
+  ],
+  [
+   "2026-12-16T03:00:15+00:00",
+   "Berri AI LiteLLM vulnerable to improper access control",
+   "https://jvn.jp/en/jp/JVN57289356/",
+   ""
+  ],
+  [
+   "2026-12-16T03:00:00+00:00",
+   "Multiple NEC Personal Computers Tablets shipped with a known private test key for Android Verified Boot",
+   "https://jvn.jp/en/jp/JVN11335265/",
+   ""
+  ],
+  [
+   "2026-12-14T03:00:15+00:00",
+   "Cybozu Remote Service vulnerable to missing authentication for critical functionality",
+   "https://jvn.jp/en/jp/JVN73724633/",
+   ""
+  ],
+  [
+   "2026-12-14T03:00:00+00:00",
+   "Multiple vulnerabilities in kessainavi EC-CUBE kessai module",
+   "https://jvn.jp/en/jp/JVN40700717/",
+   ""
+  ],
+  [
+   "2026-12-11T04:00:00+00:00",
+   "Toshiba Tec MFPs (multifunction printers) vulnerable to insecure default settings",
+   "https://jvn.jp/en/vu/JVNVU95465400/",
+   ""
+  ],
+  [
+   "2026-12-11T03:00:00+00:00",
+   "GROWI vulnerable to missing authorization",
+   "https://jvn.jp/en/jp/JVN08613919/",
+   ""
+  ],
+  [
+   "2026-12-10T04:00:15+00:00",
+   "KEYENCE KV STUDIO and KV REPLAY VIEWER vulnerable to use-after-free",
+   "https://jvn.jp/en/vu/JVNVU90818181/",
+   ""
+  ],
+  [
+   "2026-12-10T04:00:00+00:00",
+   "Multiple vulnerabilities in KEYENCE VT STUDIO",
+   "https://jvn.jp/en/vu/JVNVU96566295/",
+   ""
+  ]
+ ],
+ "hk2": [
+  [
+   "2026-12-23T02:00:00+00:00",
+   "Microsoft Edge Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261223",
+   ""
+  ],
+  [
+   "2026-12-23T01:00:00+00:00",
+   "IBM WebSphere Products Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261223",
+   ""
+  ],
+  [
+   "2026-12-22T03:00:00+00:00",
+   "Apple Products Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222",
+   "CVE-2026-145459"
+  ],
+  [
+   "2026-12-21T03:00:00+00:00",
+   "SonicWall SMA1000 Series Products Security Restriction Bypass Vulnerability",
+   "https://www.hkcert.org/security-bulletin/sonicwall-sma1000-series-products-security-restriction-bypass-vulnerability_20261221",
+   "CVE-2026-152654"
+  ],
+  [
+   "2026-12-21T03:00:00+00:00",
+   "ChromeOS Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261221",
+   ""
+  ],
+  [
+   "2026-12-21T02:30:00+00:00",
+   "Ruckus Products Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/ruckus-products-multiple-vulnerabilities_20261221",
+   ""
+  ],
+  [
+   "2026-12-21T02:00:00+00:00",
+   "Microsoft Edge Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261221",
+   ""
+  ],
+  [
+   "2026-12-18T01:00:00+00:00",
+   "VMWare Products Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218",
+   ""
+  ],
+  [
+   "2026-12-18T01:00:00+00:00",
+   "PHP Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261218",
+   ""
+  ],
+  [
+   "2026-12-18T01:00:00+00:00",
+   "Node.js Remote Code Execution Vulnerability",
+   "https://www.hkcert.org/security-bulletin/node-js-remote-code-execution-vulnerability_20261218",
+   ""
+  ],
+  [
+   "2026-12-18T01:00:00+00:00",
+   "Google Chrome Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218",
+   ""
+  ],
+  [
+   "2026-12-17T03:00:00+00:00",
+   "ONLYOFFICE Workspace Remote Code Execution Vulnerability",
+   "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217",
+   "CVE-2026-142119"
+  ],
+  [
+   "2026-12-17T03:00:00+00:00",
+   "IBM WebSphere Products Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261217",
+   ""
+  ],
+  [
+   "2026-12-17T03:00:00+00:00",
+   "GitLab Remote Code Execution Vulnerability",
+   "https://www.hkcert.org/security-bulletin/gitlab-remote-code-execution-vulnerability_20261217",
+   ""
+  ],
+  [
+   "2026-12-17T03:00:00+00:00",
+   "F5 BIG-IP Remote Code Execution Vulnerability",
+   "https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261217",
+   "CVE-2026-142119"
+  ],
+  [
+   "2026-12-17T03:00:00+00:00",
+   "Cisco Products Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217",
+   "CVE-2026-142119"
+  ],
+  [
+   "2026-12-16T16:00:00+00:00",
+   "Mozilla Firefox Denial of Service Vulnerability",
+   "https://www.hkcert.org/security-bulletin/mozilla-firefox-denial-of-service-vulnerability_20261217",
+   ""
+  ],
+  [
+   "2026-12-16T16:00:00+00:00",
+   "Drupal Information Disclosure Vulnerability",
+   "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217",
+   "CVE-2026-154269"
+  ],
+  [
+   "2026-12-16T03:00:00+00:00",
+   "Google Chrome Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261216",
+   ""
+  ],
+  [
+   "2026-12-16T03:00:00+00:00",
+   "Apple Products Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261216",
+   ""
+  ]
+ ],
+ "fortout": [
+  [
+   "2026-12-15T07:00:00+00:00",
+   "Microsoft IIS Remote Code Execution",
+   "https://fortiguard.fortinet.com/outbreak-alert/microsoft-iis-rce",
+   "CVE-2026-105519"
+  ],
+  [
+   "2026-12-11T07:00:00+00:00",
+   "NemesIIS",
+   "https://fortiguard.fortinet.com/outbreak-alert/nemesiis",
+   "CVE-2026-142748"
+  ],
+  [
+   "2026-12-01T07:00:00+00:00",
+   "React2Shell Remote Code Execution",
+   "https://fortiguard.fortinet.com/outbreak-alert/react2shell-rce",
+   ""
+  ],
+  [
+   "2026-11-19T07:00:00+00:00",
+   "PHP2Shell Remote Code Execution Vulnerabilities",
+   "https://fortiguard.fortinet.com/outbreak-alert/php2shell",
+   ""
+  ],
+  [
+   "2026-11-18T07:00:00+00:00",
+   "Refrigeration Control Systems Attack",
+   "https://fortiguard.fortinet.com/outbreak-alert/refrigeration-control-systems-attack",
+   ""
+  ],
+  [
+   "2026-10-27T07:00:00+00:00",
+   "Node2Shell Remote Code Execution",
+   "https://fortiguard.fortinet.com/outbreak-alert/node2shell",
+   "CVE-2026-111497"
+  ],
+  [
+   "2026-10-19T07:00:00+00:00",
+   "Atlassian Arbitrary File Access Vulnerability",
+   "https://fortiguard.fortinet.com/outbreak-alert/atlassian-arbitrary-file-access",
+   "CVE-2026-21589"
+  ]
+ ],
+ "u42": [
+  [
+   "2026-12-22T23:00:48+00:00",
+   "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+   ""
+  ],
+  [
+   "2026-12-21T22:15:05+00:00",
+   "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+   ""
+  ],
+  [
+   "2026-12-18T15:00:21+00:00",
+   "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+   ""
+  ],
+  [
+   "2026-12-16T23:00:45+00:00",
+   "The Future of OAuth Threats",
+   "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   ""
+  ],
+  [
+   "2026-12-15T15:00:08+00:00",
+   "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+   ""
+  ],
+  [
+   "2026-12-14T23:00:26+00:00",
+   "Booba Project: A New Extortion Group Targeting Healthcare",
+   "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+   ""
+  ],
+  [
+   "2026-12-11T18:38:29+00:00",
+   "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+   "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+   "CVE-2026-105519 CVE-2026-142748 CVE-2026-145705"
+  ],
+  [
+   "2026-12-09T17:40:58+00:00",
+   "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+   "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+   ""
+  ],
+  [
+   "2026-12-07T23:00:42+00:00",
+   "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+   ""
+  ],
+  [
+   "2026-12-03T23:00:13+00:00",
+   "The Risk of Consumer-to-Corporate Re-Sent Emails",
+   "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+   ""
+  ],
+  [
+   "2026-12-02T23:00:38+00:00",
+   "Perspectives on the Cryptographic Threat Horizon",
+   "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+   ""
+  ],
+  [
+   "2026-12-02T15:00:42+00:00",
+   "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   ""
+  ],
+  [
+   "2026-12-01T23:00:43+00:00",
+   "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+   "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+   ""
+  ],
+  [
+   "2026-12-01T21:45:59+00:00",
+   "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+   ""
+  ],
+  [
+   "2026-11-30T22:00:04+00:00",
+   "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+   ""
+  ]
+ ],
+ "apple": [
+  [
+   "2026-12-21T12:00:00+00:00",
+   "watchOS 27.3.1",
+   "https://support.apple.com/en-us/150290",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "watchOS 26.6.2",
+   "https://support.apple.com/en-us/150291",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "visionOS 27.3.1",
+   "https://support.apple.com/en-us/150292",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "tvOS 27.3.1",
+   "https://support.apple.com/en-us/150289",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "macOS Tahoe 26.7.5",
+   "https://support.apple.com/en-us/150286",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "macOS Sonoma 14.8.10",
+   "https://support.apple.com/en-us/150288",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "macOS Sequoia 15.8.5",
+   "https://support.apple.com/en-us/150287",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "macOS Golden Gate 27.3.1",
+   "https://support.apple.com/en-us/150285",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "iPadOS 26.7.5",
+   "https://support.apple.com/en-us/150282",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "iPadOS 17.7.12",
+   "https://support.apple.com/en-us/150284",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "iOS 27.3.1 and iPadOS 27.3.1",
+   "https://support.apple.com/en-us/150281",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "iOS 18.7.13 and iPadOS 18.7.13",
+   "https://support.apple.com/en-us/150283",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "Safari 27.3.1",
+   "https://support.apple.com/en-us/150293",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "HomeView Software Version 27.3.1",
+   "https://support.apple.com/en-us/150294",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "HomePod Software Version 27.3.1",
+   "https://support.apple.com/en-us/150298",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "watchOS 27.3",
+   "https://support.apple.com/en-us/150147",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "visionOS 27.3",
+   "https://support.apple.com/en-us/150148",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "tvOS 27.3",
+   "https://support.apple.com/en-us/150146",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "macOS Tahoe 26.7.4",
+   "https://support.apple.com/en-us/150144",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "macOS Sequoia 15.8.4",
+   "https://support.apple.com/en-us/150145",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "macOS Golden Gate 27.3",
+   "https://support.apple.com/en-us/150143",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "iPadOS 26.7.4",
+   "https://support.apple.com/en-us/150142",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "iOS 27.3 and iPadOS 27.3",
+   "https://support.apple.com/en-us/150141",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "Xcode 27.3",
+   "https://support.apple.com/en-us/150150",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "Safari 27.3",
+   "https://support.apple.com/en-us/150149",
+   ""
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "HomeView Software Version 27.3",
+   "https://support.apple.com/en-us/150186",
+   ""
+  ],
+  [
+   "2026-11-13T12:00:00+00:00",
+   "tvOS 27.2.1",
+   "https://support.apple.com/en-us/149721",
+   ""
+  ],
+  [
+   "2026-11-12T12:00:00+00:00",
+   "HomeView Software Version 27.2",
+   "https://support.apple.com/en-us/149851",
+   ""
+  ],
+  [
+   "2026-11-09T12:00:00+00:00",
+   "watchOS 27.2.1",
+   "https://support.apple.com/en-us/149722",
+   ""
+  ],
+  [
+   "2026-11-09T12:00:00+00:00",
+   "watchOS 26.6.1",
+   "https://support.apple.com/en-us/149723",
+   ""
+  ]
+ ],
+ "adobe2": [
+  [
+   "2026-09-22T12:00:00+00:00",
+   "APSB26-157 : Security update available for Adobe Premiere Pro",
+   "https://helpx.adobe.com/security/products/premiere_pro/apsb26-157.html",
+   ""
+  ],
+  [
+   "2026-09-22T12:00:00+00:00",
+   "APSB26-155 : Security update available for Adobe Substance 3D Modeler",
+   "https://helpx.adobe.com/security/products/substance3d-modeler/apsb26-155.html",
+   ""
+  ],
+  [
+   "2026-09-22T12:00:00+00:00",
+   "APSB26-151 : Security update available for Adobe Experience Manager Forms JEE",
+   "https://helpx.adobe.com/security/products/aem-forms/apsb26-151.html",
+   ""
+  ],
+  [
+   "2026-09-22T12:00:00+00:00",
+   "APSB26-150 : Security update available for Adobe Connect",
+   "https://helpx.adobe.com/security/products/connect/apsb26-150.html",
+   ""
+  ],
+  [
+   "2026-09-22T12:00:00+00:00",
+   "APSB26-148 : Security update available for Adobe Bridge",
+   "https://helpx.adobe.com/security/products/bridge/apsb26-148.html",
+   ""
+  ],
+  [
+   "2026-09-22T12:00:00+00:00",
+   "APSB26-147 : Security update available for Adobe Content Credentials",
+   "https://helpx.adobe.com/security/products/content-authenticity-sdk/apsb26-147.html",
+   ""
+  ],
+  [
+   "2026-09-22T12:00:00+00:00",
+   "APSB26-145 : Security update available for Adobe InDesign",
+   "https://helpx.adobe.com/security/products/indesign/apsb26-145.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-98 : Security update available for Adobe Experience Manager",
+   "https://helpx.adobe.com/security/products/experience-manager/apsb26-98.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-142 : Security update available for Adobe Campaign Classic",
+   "https://helpx.adobe.com/security/products/campaign/apsb26-142.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-141 : Security update available for Adobe Acrobat and Reader",
+   "https://helpx.adobe.com/security/products/acrobat/apsb26-141.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-138 : Security update available for Adobe Commerce",
+   "https://helpx.adobe.com/security/products/magento/apsb26-138.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-136 : Security update available for Adobe Photoshop Mobile",
+   "https://helpx.adobe.com/security/products/photoshop/apsb26-136.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-132 : Security update available for Adobe Animate",
+   "https://helpx.adobe.com/security/products/animate/apsb26-132.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-131 : Security update available for Adobe Illustrator",
+   "https://helpx.adobe.com/security/products/illustrator/apsb26-131.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-130 : Security update available for Adobe Photoshop",
+   "https://helpx.adobe.com/security/products/photoshop/apsb26-130.html",
+   ""
+  ],
+  [
+   "2026-09-08T12:00:00+00:00",
+   "APSB26-119 : Security update available for Adobe ColdFusion",
+   "https://helpx.adobe.com/security/products/coldfusion/apsb26-119.html",
+   ""
+  ],
+  [
+   "2026-09-07T12:00:00+00:00",
+   "APSB26-146 : Security update available for Adobe Commerce",
+   "https://helpx.adobe.com/security/products/magento/apsb26-146.html",
+   ""
+  ],
+  [
+   "2026-08-25T12:00:00+00:00",
+   "APSB26-134 : Security update available for Adobe Campaign Classic",
+   "https://helpx.adobe.com/security/products/campaign/apsb26-134.html",
+   ""
+  ],
+  [
+   "2026-08-25T12:00:00+00:00",
+   "APSB26-129 : Security update available for Adobe Substance 3D Painter",
+   "https://helpx.adobe.com/security/products/substance3d_painter/apsb26-129.html",
+   ""
+  ],
+  [
+   "2026-08-25T12:00:00+00:00",
+   "APSB26-125 : Security update available for Adobe XD",
+   "https://helpx.adobe.com/security/products/xd/apsb26-125.html",
+   ""
+  ],
+  [
+   "2026-08-25T12:00:00+00:00",
+   "APSB26-124 : Security update available for Adobe Illustrator",
+   "https://helpx.adobe.com/security/products/illustrator/apsb26-124.html",
+   ""
+  ],
+  [
+   "2026-08-25T12:00:00+00:00",
+   "APSB26-121 : Security update available for Adobe Substance 3D Sampler",
+   "https://helpx.adobe.com/security/products/substance3d-sampler/apsb26-121.html",
+   ""
+  ],
+  [
+   "2026-08-25T12:00:00+00:00",
+   "APSB26-115 : Security update available for Adobe Substance 3D Designer",
+   "https://helpx.adobe.com/security/products/substance3d_designer/apsb26-115.html",
+   ""
+  ],
+  [
+   "2026-08-25T12:00:00+00:00",
+   "APSB26-110 : Security update available for Content Credentials SDK",
+   "https://helpx.adobe.com/security/products/content-authenticity-sdk/apsb26-110.html",
+   ""
+  ],
+  [
+   "2026-08-11T12:00:00+00:00",
+   "APSB26-94 : Security update available for Adobe Lightroom Classic",
+   "https://helpx.adobe.com/security/products/lightroom/apsb26-94.html",
+   ""
+  ],
+  [
+   "2026-08-11T12:00:00+00:00",
+   "APSB26-92 : Security update available for Adobe Commerce",
+   "https://helpx.adobe.com/security/products/magento/apsb26-92.html",
+   ""
+  ],
+  [
+   "2026-08-11T12:00:00+00:00",
+   "APSB26-90 : Security update available for Adobe ColdFusion",
+   "https://helpx.adobe.com/security/products/coldfusion/apsb26-90.html",
+   ""
+  ],
+  [
+   "2026-08-11T12:00:00+00:00",
+   "APSB26-123 : Security update available for Adobe Campaign Classic",
+   "https://helpx.adobe.com/security/products/campaign/apsb26-123.html",
+   ""
+  ],
+  [
+   "2026-08-11T12:00:00+00:00",
+   "APSB26-111 : Security update available for Content Credentials SDK",
+   "https://helpx.adobe.com/security/products/content-authenticity-sdk/apsb26-111.html",
+   ""
+  ],
+  [
+   "2026-08-03T12:00:00+00:00",
+   "APSB26-120 : Security update available for Adobe Campaign Classic",
+   "https://helpx.adobe.com/security/products/campaign/apsb26-120.html",
+   ""
+  ]
+ ],
+ "misp": [
+  [
+   "2026-12-18T00:00:00+00:00",
+   "MISP v3.0.1 released: security fixes and new features",
+   "https://www.misp-project.org/2026/12/18/misp.3.0.1.released.html/",
+   ""
+  ],
+  [
+   "2026-12-18T00:00:00+00:00",
+   "Explore relationships across MISP galaxies at misp-galaxy.org",
+   "https://www.misp-project.org/2026/12/18/misp-galaxy.html/",
+   ""
+  ],
+  [
+   "2026-12-17T00:00:00+00:00",
+   "Testing TAXII 2.1 sharing end to end with MISP 3.0",
+   "https://www.misp-project.org/2026/12/17/taxii-misp-3.0.html/",
+   ""
+  ],
+  [
+   "2026-12-16T00:00:00+00:00",
+   "Analyst Profiles: MISP's opinion is yours to set",
+   "https://www.misp-project.org/2026/12/16/analyst-profiles.html/",
+   ""
+  ],
+  [
+   "2026-12-15T00:00:00+00:00",
+   "Follow the lead: investigating across all your sources with the Pivot Explorer",
+   "https://www.misp-project.org/2026/12/15/pivot-explorer.html/",
+   ""
+  ],
+  [
+   "2026-12-10T00:00:00+00:00",
+   "MISP v3.0 released: a new MISP, built with the community",
+   "https://www.misp-project.org/2026/12/10/misp.3.0.0.released.html/",
+   ""
+  ],
+  [
+   "2026-12-04T00:00:00+00:00",
+   "Checking indicators and analysing threat events with zsazsa",
+   "https://www.misp-project.org/2026/12/04/zsazsa-checking-indicators-and-analysing-threat-events.html/",
+   ""
+  ],
+  [
+   "2026-11-26T00:00:00+00:00",
+   "From one IOC to a repeatable investigation with MispQL",
+   "https://www.misp-project.org/2026/11/26/mispql.html/",
+   ""
+  ],
+  [
+   "2026-11-16T00:00:00+00:00",
+   "MISP-STIX 2026.11.12 released: MISP Extensions for STIX 2.1",
+   "https://www.misp-project.org/2026/11/16/misp-stix.2026.11.12.released.html/",
+   ""
+  ],
+  [
+   "2026-10-25T00:00:00+00:00",
+   "MISP Modules v3.1.1: 33 New Expansion Modules and More Ways to Turn Threat Intelligence into Action",
+   "https://www.misp-project.org/2026/10/25/misp-modules.3.1.1.released.html/",
+   ""
+  ],
+  [
+   "2026-10-16T00:00:00+00:00",
+   "MISP v3.0 Early Access: a first look at what's new",
+   "https://www.misp-project.org/2026/10/16/misp.3.0-early-access.html/",
+   ""
+  ],
+  [
+   "2026-10-14T00:00:00+00:00",
+   "MISP Modules v3.0.12 Released - richer threat intelligence enrichment, improved interoperability with MISP objects, new enrichment capabilities, and increased reliability across existing modules.",
+   "https://www.misp-project.org/2026/10/14/misp-modules.3.0.12.released.html/",
+   ""
+  ],
+  [
+   "2026-10-09T00:00:00+00:00",
+   "MISP 2.5.50 Released - Security hardening, Overmind improvements, and streamlined workflows",
+   "https://www.misp-project.org/2026/10/09/misp.2.5.50.released.html/",
+   ""
+  ],
+  [
+   "2026-10-01T00:00:00+00:00",
+   "MISP 2.5.48 - Many security fixes, XLSX export feature, misp-modules tags removal and many bugs fixed",
+   "https://www.misp-project.org/2026/10/01/misp.2.5.48.released.html/",
+   ""
+  ]
+ ],
+ "opencti": [
+  [
+   "2026-12-16T13:51:31+00:00",
+   "Secure by design: deploying remote OpenCTI connectors",
+   "https://filigran.io/blog/secure-by-design-deploying-remote-opencti-connectors",
+   ""
+  ],
+  [
+   "2026-12-10T14:23:00+00:00",
+   "Threat intelligence is worth what it changes",
+   "https://filigran.io/blog/threat-intelligence-is-worth-what-it-changes",
+   ""
+  ],
+  [
+   "2026-12-07T16:16:58+00:00",
+   "How to plan and prove your post-quantum cryptography migration",
+   "https://filigran.io/blog/how-to-plan-and-prove-your-post-quantum-cryptography-migration",
+   ""
+  ],
+  [
+   "2026-12-03T21:23:36+00:00",
+   "Tracing the Binance heist with the OpenCTI investigation graph",
+   "https://filigran.io/blog/tracing-the-binance-heist-with-the-opencti-investigation-graph",
+   ""
+  ],
+  [
+   "2026-11-30T22:31:08+00:00",
+   "CISA BOD 26-04: Prioritize vulnerability patching with SSVC",
+   "https://filigran.io/blog/cisa-bod-26-04-prioritize-vulnerability-patching-with-ssvc",
+   ""
+  ],
+  [
+   "2026-11-24T14:37:13+00:00",
+   "OpenCTI custom fields: Tailor your data without breaking STIX",
+   "https://filigran.io/blog/opencti-custom-fields-tailor-your-data-without-breaking-stix",
+   ""
+  ],
+  [
+   "2026-11-17T11:58:07+00:00",
+   "OpenCTI integrations pass 400, breaking down intel silos",
+   "https://filigran.io/blog/opencti-integrations-pass-400-breaking-down-intel-silos",
+   ""
+  ],
+  [
+   "2026-11-11T14:38:49+00:00",
+   "From noise to knowledge: how OpenCTI sightings turn detections into defense",
+   "https://filigran.io/blog/from-noise-to-knowledge-how-opencti-sightings-turn-detections-into-defense",
+   ""
+  ],
+  [
+   "2026-11-02T13:30:00+00:00",
+   "Using OpenCTI to operationalize Google Threat Intelligence",
+   "https://filigran.io/blog/using-opencti-to-operationalize-google-threat-intelligence",
+   ""
+  ],
+  [
+   "2026-10-27T12:47:44+00:00",
+   "Knowing when not to act: how security agents earn autonomy",
+   "https://filigran.io/blog/agentic-ctem-ai-agent-autonomy",
+   ""
+  ],
+  [
+   "2026-10-21T22:27:28+00:00",
+   "PHP2Shell puts attack surface visibility to the test",
+   "https://filigran.io/blog/php2shell-puts-attack-surface-visibility-to-the-test",
+   ""
+  ],
+  [
+   "2026-10-13T13:45:00+00:00",
+   "Saved filters in OpenCTI: build once, share with your team",
+   "https://filigran.io/blog/saved-filters-in-opencti-build-once-share-with-your-team",
+   ""
+  ],
+  [
+   "2026-10-08T19:41:02+00:00",
+   "XTM Platform Q3 2026 updates: OpenCTI, OpenAEV, XTM One, and XTM Hub",
+   "https://filigran.io/blog/xtm-platform-q3-2026-updates-opencti-openaev-xtm-one-and-xtm-hub",
+   ""
+  ],
+  [
+   "2026-10-06T15:53:05+00:00",
+   "Stop defending alone: shared intelligence beats siloed security",
+   "https://filigran.io/blog/stop-defending-alone-shared-intelligence-beats-siloed-security",
+   ""
+  ],
+  [
+   "2026-10-01T18:15:22+00:00",
+   "The hidden cost of security tool sprawl",
+   "https://filigran.io/blog/the-hidden-cost-of-security-tool-sprawl",
+   ""
+  ],
+  [
+   "2026-09-24T12:00:00+00:00",
+   "Women in cyber threat intelligence: No typical path",
+   "https://filigran.io/blog/women-in-cyber-threat-intelligence-no-typical-path",
+   ""
+  ]
+ ],
+ "cir": [
+  [
+   "2026-12-23T06:15:11.396000+00:00",
+   "CVE-2026-158154 — infosave2007 Amnezia VPN Web Panel Backup Import Endpoint VpnServer.php applyBackupData os command injection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158154",
+   "CVE-2026-158154"
+  ],
+  [
+   "2026-12-23T06:04:28.026000+00:00",
+   "CVE-2026-158501 — Snappy-java: snappy-java: out-of-bounds write in bitshuffle.unshuffle(bytebuffer)",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158501",
+   "CVE-2026-158501"
+  ],
+  [
+   "2026-12-23T06:00:13.699000+00:00",
+   "CVE-2026-158151 — Netcore POWER 8L Get WAN Type CGI Action get_wan_type.cgi nc_uiname2if null pointer dereference",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158151",
+   "CVE-2026-158151"
+  ],
+  [
+   "2026-12-23T06:00:12.235000+00:00",
+   "CVE-2026-97220 — MStore API 4.18.3 - 4.22.0 - Unauthenticated Booking Ticket Disclosure via Request-Supplied Identity",
+   "https://vulnerability.circl.lu/vuln/cve-2026-97220",
+   "CVE-2026-97220"
+  ],
+  [
+   "2026-12-23T06:00:12.059000+00:00",
+   "CVE-2026-97218 — MStore API 3.5.2 - 4.22.0 - Unauthenticated Booking PII Disclosure via IDOR",
+   "https://vulnerability.circl.lu/vuln/cve-2026-97218",
+   "CVE-2026-97218"
+  ],
+  [
+   "2026-12-23T06:00:11.877000+00:00",
+   "CVE-2026-97217 — MStore API 4.18.3 - 4.22.0 - Unauthenticated Arbitrary Booking Cancellation and Deletion",
+   "https://vulnerability.circl.lu/vuln/cve-2026-97217",
+   "CVE-2026-97217"
+  ],
+  [
+   "2026-12-23T06:00:11.707000+00:00",
+   "CVE-2026-96529 — Optimole 4.0.0 - 4.2.14 - Unauthenticated Stored CSS Injection via Page Profiler",
+   "https://vulnerability.circl.lu/vuln/cve-2026-96529",
+   "CVE-2026-96529"
+  ],
+  [
+   "2026-12-23T06:00:11.535000+00:00",
+   "CVE-2026-86613 — Download Manager (Free & Pro) - Unauthenticated Protected File Download via Cross-Package CAPTCHA Validation",
+   "https://vulnerability.circl.lu/vuln/cve-2026-86613",
+   "CVE-2026-86613"
+  ],
+  [
+   "2026-12-23T06:00:11.356000+00:00",
+   "CVE-2026-78476 — RepairBuddy 4.1223 - 4.1224 - Subscriber+ Uploads Directory File Deletion via crs_final_download",
+   "https://vulnerability.circl.lu/vuln/cve-2026-78476",
+   "CVE-2026-78476"
+  ],
+  [
+   "2026-12-23T06:00:11.147000+00:00",
+   "CVE-2026-78473 — RepairBuddy 4.1223 - 4.1224 - Subscriber+ Arbitrary Post Content Disclosure and Uploads Directory File Creation",
+   "https://vulnerability.circl.lu/vuln/cve-2026-78473",
+   "CVE-2026-78473"
+  ]
+ ],
+ "red": [
+  [
+   "2026-12-23T01:39:35+00:00",
+   "RHSA-2026:121963: Important: nodejs:26 security, bug fix, and enhancement update",
+   "https://access.redhat.com/errata/RHSA-2026:121963",
+   ""
+  ],
+  [
+   "2026-12-23T01:39:30+00:00",
+   "RHSA-2026:121970: Important: nodejs:24 security update",
+   "https://access.redhat.com/errata/RHSA-2026:121970",
+   ""
+  ],
+  [
+   "2026-12-23T00:06:25+00:00",
+   "RHSA-2026:121966: Important: nodejs:24 security update",
+   "https://access.redhat.com/errata/RHSA-2026:121966",
+   ""
+  ],
+  [
+   "2026-12-22T23:28:19+00:00",
+   "RHSA-2026:121965: Important: nodejs:22 security update",
+   "https://access.redhat.com/errata/RHSA-2026:121965",
+   ""
+  ],
+  [
+   "2026-12-22T22:55:03+00:00",
+   "RHSA-2026:121964: Important: nodejs:26 security, bug fix, and enhancement update",
+   "https://access.redhat.com/errata/RHSA-2026:121964",
+   ""
+  ],
+  [
+   "2026-12-22T20:25:12+00:00",
+   "RHSA-2026:121816: Important: gstreamer security update",
+   "https://access.redhat.com/errata/RHSA-2026:121816",
+   ""
+  ],
+  [
+   "2026-12-22T20:03:20+00:00",
+   "RHSA-2026:121649: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121649",
+   ""
+  ],
+  [
+   "2026-12-22T19:59:02+00:00",
+   "RHSA-2026:121895: Important: gstreamer1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:121895",
+   ""
+  ],
+  [
+   "2026-12-22T19:34:02+00:00",
+   "RHSA-2026:121668: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121668",
+   ""
+  ],
+  [
+   "2026-12-22T19:25:08+00:00",
+   "RHSA-2026:121645: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121645",
+   ""
+  ],
+  [
+   "2026-12-22T18:51:53+00:00",
+   "RHSA-2026:121624: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121624",
+   ""
+  ],
+  [
+   "2026-12-22T18:46:31+00:00",
+   "RHSA-2026:121704: Important: kernel-rt security update",
+   "https://access.redhat.com/errata/RHSA-2026:121704",
+   ""
+  ],
+  [
+   "2026-12-22T18:44:19+00:00",
+   "RHSA-2026:121663: Important: kernel-rt security update",
+   "https://access.redhat.com/errata/RHSA-2026:121663",
+   ""
+  ],
+  [
+   "2026-12-22T18:44:08+00:00",
+   "RHSA-2026:121646: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121646",
+   ""
+  ],
+  [
+   "2026-12-22T18:40:43+00:00",
+   "RHSA-2026:121647: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121647",
+   ""
+  ],
+  [
+   "2026-12-22T18:34:44+00:00",
+   "RHSA-2026:121643: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121643",
+   ""
+  ],
+  [
+   "2026-12-22T18:16:13+00:00",
+   "RHSA-2026:121644: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121644",
+   ""
+  ],
+  [
+   "2026-12-22T18:06:38+00:00",
+   "RHSA-2026:121642: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121642",
+   ""
+  ],
+  [
+   "2026-12-22T18:03:28+00:00",
+   "RHSA-2026:121626: Important: dbus security update",
+   "https://access.redhat.com/errata/RHSA-2026:121626",
+   ""
+  ],
+  [
+   "2026-12-22T18:01:26+00:00",
+   "RHSA-2026:121681: Important: Streams for Apache Kafka 3.2.2 release and security update (console)",
+   "https://access.redhat.com/errata/RHSA-2026:121681",
+   ""
+  ],
+  [
+   "2026-12-22T17:45:55+00:00",
+   "RHSA-2026:121604: Important: shadow-utils security update",
+   "https://access.redhat.com/errata/RHSA-2026:121604",
+   ""
+  ],
+  [
+   "2026-12-22T17:09:02+00:00",
+   "RHSA-2026:121553: Important: nss security and bug fix update",
+   "https://access.redhat.com/errata/RHSA-2026:121553",
+   ""
+  ],
+  [
+   "2026-12-22T17:06:33+00:00",
+   "RHSA-2026:121584: Important: ImageMagick security update",
+   "https://access.redhat.com/errata/RHSA-2026:121584",
+   ""
+  ],
+  [
+   "2026-12-22T16:36:06+00:00",
+   "RHSA-2026:121554: Important: nss security and bug fix update",
+   "https://access.redhat.com/errata/RHSA-2026:121554",
+   ""
+  ],
+  [
+   "2026-12-22T16:30:51+00:00",
+   "RHSA-2026:121578: Important: rust-sequoia-sqv security update",
+   "https://access.redhat.com/errata/RHSA-2026:121578",
+   ""
+  ],
+  [
+   "2026-12-22T16:26:41+00:00",
+   "RHSA-2026:121541: Important: nss security and bug fix update",
+   "https://access.redhat.com/errata/RHSA-2026:121541",
+   ""
+  ],
+  [
+   "2026-12-22T15:53:57+00:00",
+   "RHSA-2026:121563: Important: awscli2 security update",
+   "https://access.redhat.com/errata/RHSA-2026:121563",
+   ""
+  ],
+  [
+   "2026-12-22T15:38:24+00:00",
+   "RHSA-2026:121540: Important: nss security and bug fix update",
+   "https://access.redhat.com/errata/RHSA-2026:121540",
+   ""
+  ],
+  [
+   "2026-12-22T15:25:34+00:00",
+   "RHSA-2026:121539: Important: nss security and bug fix update",
+   "https://access.redhat.com/errata/RHSA-2026:121539",
+   ""
+  ],
+  [
+   "2026-12-22T15:18:55+00:00",
+   "RHSA-2026:121543: Important: updated Red Hat JBoss Data Grid 8.6 on RHEL 9 container images",
+   "https://access.redhat.com/errata/RHSA-2026:121543",
+   ""
+  ]
+ ],
+ "usn": [
+  [
+   "2026-12-22T14:44:19+00:00",
+   "USN-9892-1: Linux kernel (NVIDIA BaseOS) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9892-1",
+   ""
+  ],
+  [
+   "2026-12-22T13:47:29+00:00",
+   "USN-9890-1: libcaca vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9890-1",
+   ""
+  ],
+  [
+   "2026-12-22T11:09:11+00:00",
+   "USN-9888-2: PHP vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9888-2",
+   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150387 CVE-2026-150630 CVE-2026-150728 CVE-2026-151055 CVE-2026-151056 CVE-2026-151070 CVE-2026-151083 CVE-2026-151112 CVE-2026-151113"
+  ],
+  [
+   "2026-12-22T09:48:05+00:00",
+   "USN-9889-1: Error.pm vulnerability",
+   "https://ubuntu.com/security/notices/USN-9889-1",
+   ""
+  ],
+  [
+   "2026-12-21T15:49:33+00:00",
+   "USN-9847-2: Linux kernel (Raspberry Pi) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9847-2",
+   "CVE-2022-0480 CVE-2022-50300 CVE-2025-38676 CVE-2026-53266 CVE-2026-64320"
+  ],
+  [
+   "2026-12-21T14:53:19+00:00",
+   "USN-9782-2: jq vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9782-2",
+   "CVE-2025-9403 CVE-2026-40612 CVE-2026-43894 CVE-2026-47770 CVE-2026-54679"
+  ],
+  [
+   "2026-12-21T13:49:55+00:00",
+   "USN-9888-1: PHP vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9888-1",
+   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150387 CVE-2026-150630 CVE-2026-150690 CVE-2026-150691 CVE-2026-150728 CVE-2026-150739 CVE-2026-151055 CVE-2026-151056 CVE-2026-151070 CVE-2026-151083 CVE-2026-151112 CVE-2026-151113"
+  ],
+  [
+   "2026-12-18T19:56:39+00:00",
+   "USN-9887-1: Kerberos vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9887-1",
+   "CVE-2026-131918 CVE-2026-137717 CVE-2026-138338 CVE-2026-144713 CVE-2026-144714 CVE-2026-144716"
+  ],
+  [
+   "2026-12-18T02:25:54+00:00",
+   "USN-9886-1: curl vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9886-1",
+   "CVE-2026-111480 CVE-2026-111481 CVE-2026-111482 CVE-2026-111878 CVE-2026-111950 CVE-2026-111951 CVE-2026-111952 CVE-2026-111954 CVE-2026-124333 CVE-2026-124334 CVE-2026-125700 CVE-2026-8926"
+  ],
+  [
+   "2026-12-18T02:19:33+00:00",
+   "USN-9885-1: Samba vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9885-1",
+   "CVE-2016-2124 CVE-2018-14628 CVE-2019-14902 CVE-2019-14907 CVE-2020-25722 CVE-2021-3670 CVE-2021-3671 CVE-2021-43566 CVE-2022-1615 CVE-2022-2127 CVE-2022-32742 CVE-2022-32744 CVE-2023-0922 CVE-2023-4091 CVE-2023-4154 CVE-2023-42669 CVE-2026-6949"
+  ]
+ ],
+ "deb": [
+  [
+   "2026-12-22T12:00:00+00:00",
+   "DSA-6730-1 lemonldap-ng - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00653.html",
+   "CVE-2026-129497 CVE-2026-129498 CVE-2026-129499 CVE-2026-135672 CVE-2026-135680 CVE-2026-156971 CVE-2026-156972 CVE-2026-156973 CVE-2026-156974 CVE-2026-156975 CVE-2026-156976 CVE-2026-156977 CVE-2026-156978 CVE-2026-156979 CVE-2026-156980 CVE-2026-156981 CVE-2026-156982 CVE-2026-156983 CVE-2026-95811"
+  ],
+  [
+   "2026-12-22T12:00:00+00:00",
+   "DSA-6729-1 mediawiki - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00652.html",
+   ""
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "DSA-6728-1 webkit2gtk - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00651.html",
+   "CVE-2026-112702 CVE-2026-113949 CVE-2026-132500 CVE-2026-146739 CVE-2026-154236"
+  ],
+  [
+   "2026-12-21T12:00:00+00:00",
+   "DSA-6727-1 sudo - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00650.html",
+   "CVE-2026-149763 CVE-2026-150135 CVE-2026-155025 CVE-2026-155918"
+  ],
+  [
+   "2026-12-20T12:00:00+00:00",
+   "DSA-6726-1 davical - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00649.html",
+   ""
+  ],
+  [
+   "2026-12-20T12:00:00+00:00",
+   "DSA-6725-1 fastnetmon - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00648.html",
+   ""
+  ],
+  [
+   "2026-12-20T12:00:00+00:00",
+   "DSA-6724-1 symfony - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00647.html",
+   ""
+  ],
+  [
+   "2026-12-20T12:00:00+00:00",
+   "DSA-6723-1 chromium - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00646.html",
+   ""
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "DSA-6722-1 dropbear - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00645.html",
+   ""
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "DSA-6721-1 libtomcrypt - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00644.html",
+   ""
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "DSA-6720-1 php8.4 - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00643.html",
+   ""
+  ],
+  [
+   "2026-12-17T12:00:00+00:00",
+   "DSA-6719-1 samba - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00642.html",
+   "CVE-2026-120375 CVE-2026-125632 CVE-2026-125636 CVE-2026-135112 CVE-2026-135113 CVE-2026-135115 CVE-2026-142144 CVE-2026-142145 CVE-2026-142146 CVE-2026-142147 CVE-2026-142149 CVE-2026-151236 CVE-2026-154252 CVE-2026-154253 CVE-2026-154254"
+  ],
+  [
+   "2026-12-16T12:00:00+00:00",
+   "DSA-6718-1 ark - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00641.html",
+   ""
+  ],
+  [
+   "2026-12-16T12:00:00+00:00",
+   "DSA-6717-1 puppetserver - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00640.html",
+   ""
+  ],
+  [
+   "2026-12-16T12:00:00+00:00",
+   "DSA-6716-1 linux - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00639.html",
+   ""
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "DSA-6715-1 wpa - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00638.html",
+   ""
+  ],
+  [
+   "2026-12-15T12:00:00+00:00",
+   "DSA-6714-1 shadow - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00637.html",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "DSA-6713-1 gst-plugins-bad1.0 - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00636.html",
+   ""
+  ],
+  [
+   "2026-12-14T12:00:00+00:00",
+   "DSA-6712-1 network-manager-sstp - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00635.html",
+   ""
+  ],
+  [
+   "2026-12-13T12:00:00+00:00",
+   "DSA-6711-1 jcodings - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00634.html",
+   ""
+  ],
+  [
+   "2026-12-13T12:00:00+00:00",
+   "DSA-6710-1 openvpn - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00633.html",
+   ""
+  ],
+  [
+   "2026-12-13T12:00:00+00:00",
+   "DSA-6709-1 gst-plugins-good1.0 - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00632.html",
+   ""
+  ],
+  [
+   "2026-12-13T12:00:00+00:00",
+   "DSA-6708-1 gst-plugins-base1.0 - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00631.html",
+   ""
+  ],
+  [
+   "2026-12-12T12:00:00+00:00",
+   "DSA-6707-1 unbound - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00630.html",
+   ""
+  ],
+  [
+   "2026-12-11T12:00:00+00:00",
+   "DSA-6706-1 libheif - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00629.html",
+   ""
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "DSA-6705-1 chromium - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00628.html",
+   ""
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "DSA-6704-1 nsd - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00627.html",
+   ""
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "DSA-6703-1 emacs - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00626.html",
+   ""
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "DSA-6702-1 tryton-server - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00625.html",
+   ""
+  ],
+  [
+   "2026-12-10T12:00:00+00:00",
+   "DSA-6701-1 samba - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00624.html",
+   "CVE-2026-110538 CVE-2026-120378 CVE-2026-120972 CVE-2026-126983"
+  ]
+ ],
+ "aws": [
+  [
+   "2026-12-22T20:08:42+00:00",
+   "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/",
+   "CVE-2026-158040"
+  ],
+  [
+   "2026-12-21T19:35:43+00:00",
+   "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
+   "CVE-2026-155803"
+  ],
+  [
+   "2026-12-18T22:22:05+00:00",
+   "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+   "CVE-2026-144287"
+  ],
+  [
+   "2026-12-18T22:21:56+00:00",
+   "Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
+   "CVE-2025-11618 CVE-2026-154233 CVE-2026-154234 CVE-2026-154235"
+  ],
+  [
+   "2026-12-18T22:21:48+00:00",
+   "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+   "CVE-2026-155687 CVE-2026-155688"
+  ],
+  [
+   "2026-12-18T22:21:35+00:00",
+   "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
+   "CVE-2026-155221 CVE-2026-155222"
+  ],
+  [
+   "2026-12-17T22:42:51+00:00",
+   "PHP Foundation Security Releases – December 17, 2026",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
+   ""
+  ],
+  [
+   "2026-12-17T22:42:42+00:00",
+   "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+   "CVE-2026-154223"
+  ],
+  [
+   "2026-12-17T22:42:32+00:00",
+   "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+   ""
+  ],
+  [
+   "2026-12-17T22:42:23+00:00",
+   "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+   "CVE-2026-150292 CVE-2026-150370"
+  ],
+  [
+   "2026-12-17T22:42:06+00:00",
+   "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
+   "CVE-2026-152764"
+  ],
+  [
+   "2026-12-17T22:41:55+00:00",
+   "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+   "CVE-2026-151627 CVE-2026-151628"
+  ],
+  [
+   "2026-12-17T22:41:44+00:00",
+   "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
+   "CVE-2026-127506 CVE-2026-127507 CVE-2026-127508"
+  ],
+  [
+   "2026-12-17T19:55:24+00:00",
+   "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+   "CVE-2026-149929"
+  ],
+  [
+   "2026-12-16T23:39:14+00:00",
+   "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
+   "CVE-2026-149930"
+  ],
+  [
+   "2026-12-16T23:36:10+00:00",
+   "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
+   "CVE-2026-151802"
+  ],
+  [
+   "2026-12-16T19:17:15+00:00",
+   "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/",
+   "CVE-2026-152905"
+  ],
+  [
+   "2026-12-15T21:25:43+00:00",
+   "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
+   "CVE-2026-151629"
+  ],
+  [
+   "2026-12-15T21:25:30+00:00",
+   "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
+   "CVE-2026-151630"
+  ],
+  [
+   "2026-12-15T21:25:13+00:00",
+   "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
+   ""
+  ],
+  [
+   "2026-12-15T21:24:53+00:00",
+   "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
+   "CVE-2026-151562 CVE-2026-152803 CVE-2026-152804"
+  ],
+  [
+   "2026-12-14T22:00:47+00:00",
+   "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
+   "CVE-2026-150126 CVE-2026-150290 CVE-2026-150291"
+  ],
+  [
+   "2026-12-14T17:54:16+00:00",
+   "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+   "CVE-2026-150272"
+  ],
+  [
+   "2026-12-11T21:56:36+00:00",
+   "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+   "CVE-2026-150127"
+  ],
+  [
+   "2026-12-11T21:56:26+00:00",
+   "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
+   "CVE-2026-149916"
+  ],
+  [
+   "2026-12-11T17:53:38+00:00",
+   "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/",
+   "CVE-2026-105519 CVE-2026-142748 CVE-2026-145705"
+  ]
+ ],
+ "iv": [
+  [
+   "2026-12-08T22:13:41+00:00",
+   "December 2026 Patch Tuesday",
+   "https://www.ivanti.com/blog/december-2026-patch-tuesday",
+   "CVE-2026-135312 CVE-2026-139934 CVE-2026-145693 CVE-2026-20961 CVE-2026-42897"
+  ],
+  [
+   "2026-11-26T13:00:07+00:00",
+   "Quick Relief for QR Code Security",
+   "https://www.ivanti.com/blog/qr-code-security",
+   ""
+  ],
+  [
+   "2026-11-10T21:46:16+00:00",
+   "November 2026 Patch Tuesday",
+   "https://www.ivanti.com/blog/november-2026-patch-tuesday",
+   "CVE-2026-109618 CVE-2026-109619 CVE-2026-111497 CVE-2026-123158 CVE-2026-124194 CVE-2026-125350"
+  ],
+  [
+   "2026-10-13T21:50:19+00:00",
+   "October 2026 Patch Tuesday",
+   "https://www.ivanti.com/blog/october-2026-patch-tuesday",
+   "CVE-2026-102255 CVE-2026-103849 CVE-2026-104286 CVE-2026-104935 CVE-2026-105899 CVE-2026-106622 CVE-2026-106624 CVE-2026-108398 CVE-2026-109705 CVE-2026-70571 CVE-2026-75650 CVE-2026-88779 CVE-2026-92909 CVE-2026-96951"
+  ]
+ ]
+}
