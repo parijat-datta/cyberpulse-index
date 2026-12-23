@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0325",
-   "CVE-2026-0325"
+   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "CVE-2026-0328"
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
-   "https://security.paloaltonetworks.com/CVE-2026-0324",
-   "CVE-2026-0324"
+   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "CVE-2026-0325"
   ]
  ],
  "uk": [
@@ -1761,6 +1761,12 @@
  ],
  "cisa": [
   [
+   "2026-12-23T12:00:00+00:00",
+   "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "CVE-2026-125615 CVE-2026-144980 CVE-2026-156441 CVE-2026-156442"
+  ],
+  [
    "2026-12-22T12:00:00+00:00",
    "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -1891,12 +1897,6 @@
    "Siemens SICAM FCM Configurator",
    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
    "CVE-2026-121879"
-  ],
-  [
-   "2026-12-15T12:00:00+00:00",
-   "Siemens Private Mendix Platform",
-   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-   "CVE-2026-114938"
   ],
   [
    "2026-12-15T12:00:00+00:00",
@@ -2125,6 +2125,18 @@
  ],
  "fr": [
   [
+   "2026-12-23T00:00:00+00:00",
+   "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+   ""
+  ],
+  [
+   "2026-12-23T00:00:00+00:00",
+   "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+   ""
+  ],
+  [
    "2026-12-22T00:00:00+00:00",
    "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
@@ -2291,18 +2303,6 @@
    "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
    ""
-  ],
-  [
-   "2026-12-11T00:00:00+00:00",
-   "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
-   ""
-  ],
-  [
-   "2026-12-10T00:00:00+00:00",
-   "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-   "CVE-2026-131530"
   ]
  ],
  "fr2": [
@@ -3941,67 +3941,127 @@
  ],
  "cir": [
   [
-   "2026-12-23T13:31:11.378000+00:00",
-   "CVE-2026-12890 — Quadratic Regular Expression Denial of Service (ReDoS) in nltk/nltk",
-   "https://vulnerability.circl.lu/vuln/cve-2026-12890",
-   "CVE-2026-12890"
+   "2026-12-23T19:30:12.085000+00:00",
+   "CVE-2026-158559 — DefaultFuction Sales-and-Inventory-System inv_edit1.php sql injection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158559",
+   "CVE-2026-158559"
   ],
   [
-   "2026-12-23T09:40:35.234000+00:00",
-   "CVE-2026-158666 — WordPress Cool Timeline plugin < 5.0.3 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158666",
-   "CVE-2026-158666"
+   "2026-12-23T19:28:41.339000+00:00",
+   "CVE-2026-156971 — Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Per…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156971",
+   "CVE-2026-156971"
   ],
   [
-   "2026-12-23T09:08:22.479000+00:00",
-   "CVE-2026-157154 — WordPress Simply Static plugin < 3.9.7.1 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157154",
-   "CVE-2026-157154"
+   "2026-12-23T19:26:34.703000+00:00",
+   "CVE-2026-48730 — GLPI Inventory Plugin Has Reflected XSS",
+   "https://vulnerability.circl.lu/vuln/cve-2026-48730",
+   "CVE-2026-48730"
   ],
   [
-   "2026-12-23T09:07:17.512000+00:00",
-   "CVE-2026-158659 — WordPress Testimonial Slider plugin < 3.0.6 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158659",
-   "CVE-2026-158659"
+   "2026-12-23T19:25:32.806000+00:00",
+   "CVE-2026-135680 — Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-135680",
+   "CVE-2026-135680"
   ],
   [
-   "2026-12-23T09:07:16.405000+00:00",
-   "CVE-2026-158658 — WordPress Team plugin < 6.0.8 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158658",
-   "CVE-2026-158658"
+   "2026-12-23T19:22:40.652000+00:00",
+   "CVE-2026-135672 — Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-135672",
+   "CVE-2026-135672"
   ],
   [
-   "2026-12-23T09:06:10.098000+00:00",
-   "CVE-2026-156999 — WordPress WP Travel Engine plugin < 1.5.8 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156999",
-   "CVE-2026-156999"
+   "2026-12-22T20:03:56.324000+00:00",
+   "CVE-2026-158190 — Exploit-intelligence/exploit-intelligence-operator-controller-rhel9: exploit-iq-operator: potential privilege escalatio…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158190",
+   "CVE-2026-158190"
   ],
   [
-   "2026-12-23T09:06:04.331000+00:00",
-   "CVE-2026-158656 — WordPress Funnel Builder by FunnelKit plugin < 3.20.0.2 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158656",
-   "CVE-2026-158656"
+   "2026-12-21T18:44:46.408000+00:00",
+   "CVE-2026-155759 — AngularJS XSS via SCE resource URL wildcard userinfo bypass",
+   "https://vulnerability.circl.lu/vuln/cve-2026-155759",
+   "CVE-2026-155759"
   ],
   [
-   "2026-12-23T09:06:03.753000+00:00",
-   "CVE-2026-152526 — WordPress Magazine Blocks plugin < 1.8.14 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152526",
-   "CVE-2026-152526"
+   "2026-12-17T11:33:49.992000+00:00",
+   "CVE-2026-18410 — Qemu-kvm: ccid: guest-triggerable assertion abort via rapid commands",
+   "https://vulnerability.circl.lu/vuln/cve-2026-18410",
+   "CVE-2026-18410"
   ],
   [
-   "2026-12-23T07:55:41.161000+00:00",
-   "CVE-2026-158520 — WordPress Sky Addons for Elementor plugin < 4.4.0 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158520",
-   "CVE-2026-158520"
+   "2026-12-17T11:33:49.677000+00:00",
+   "CVE-2026-16457 — Qemu-kvm: virtio: malformed packed descriptor livelocks device at 100% host cpu",
+   "https://vulnerability.circl.lu/vuln/cve-2026-16457",
+   "CVE-2026-16457"
   ],
   [
-   "2026-12-23T07:40:34.504000+00:00",
-   "CVE-2026-158518 — WordPress Testimonial Slider plugin < 3.0.6 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158518",
-   "CVE-2026-158518"
+   "2026-12-15T18:51:15.581000+00:00",
+   "CVE-2026-61405 — Qemu-kvm: uefi-vars host memory exhaustion via unaccounted variable policy entries",
+   "https://vulnerability.circl.lu/vuln/cve-2026-61405",
+   "CVE-2026-61405"
   ]
  ],
  "red": [
+  [
+   "2026-12-23T16:14:58+00:00",
+   "RHSA-2026:122207: Important: kpatch-patch-5_14_0-741_27_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122207",
+   ""
+  ],
+  [
+   "2026-12-23T16:10:58+00:00",
+   "RHSA-2026:122204: Important: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122204",
+   ""
+  ],
+  [
+   "2026-12-23T16:09:03+00:00",
+   "RHSA-2026:122205: Important: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122205",
+   ""
+  ],
+  [
+   "2026-12-23T16:04:13+00:00",
+   "RHSA-2026:122208: Important: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122208",
+   ""
+  ],
+  [
+   "2026-12-23T16:00:08+00:00",
+   "RHSA-2026:122202: Important: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122202",
+   ""
+  ],
+  [
+   "2026-12-23T15:50:45+00:00",
+   "RHSA-2026:122199: Important: kpatch-patch-6_12_0-264_20_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122199",
+   ""
+  ],
+  [
+   "2026-12-23T15:50:20+00:00",
+   "RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122201",
+   ""
+  ],
+  [
+   "2026-12-23T15:47:29+00:00",
+   "RHSA-2026:122203: Important: kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122203",
+   ""
+  ],
+  [
+   "2026-12-23T15:46:05+00:00",
+   "RHSA-2026:122206: Important: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update",
+   "https://access.redhat.com/errata/RHSA-2026:122206",
+   ""
+  ],
+  [
+   "2026-12-23T15:02:27+00:00",
+   "RHSA-2026:122195: Important: Red Hat Build Of Apicurio Registry OpenShift images",
+   "https://access.redhat.com/errata/RHSA-2026:122195",
+   ""
+  ],
   [
    "2026-12-23T07:59:59+00:00",
    "RHSA-2026:122069: Important: kernel security update",
@@ -4121,131 +4181,77 @@
    "RHSA-2026:121626: Important: dbus security update",
    "https://access.redhat.com/errata/RHSA-2026:121626",
    ""
-  ],
-  [
-   "2026-12-22T18:01:26+00:00",
-   "RHSA-2026:121681: Important: Streams for Apache Kafka 3.2.2 release and security update (console)",
-   "https://access.redhat.com/errata/RHSA-2026:121681",
-   ""
-  ],
-  [
-   "2026-12-22T17:45:55+00:00",
-   "RHSA-2026:121604: Important: shadow-utils security update",
-   "https://access.redhat.com/errata/RHSA-2026:121604",
-   ""
-  ],
-  [
-   "2026-12-22T17:09:02+00:00",
-   "RHSA-2026:121553: Important: nss security and bug fix update",
-   "https://access.redhat.com/errata/RHSA-2026:121553",
-   ""
-  ],
-  [
-   "2026-12-22T17:06:33+00:00",
-   "RHSA-2026:121584: Important: ImageMagick security update",
-   "https://access.redhat.com/errata/RHSA-2026:121584",
-   ""
-  ],
-  [
-   "2026-12-22T16:36:06+00:00",
-   "RHSA-2026:121554: Important: nss security and bug fix update",
-   "https://access.redhat.com/errata/RHSA-2026:121554",
-   ""
-  ],
-  [
-   "2026-12-22T16:30:51+00:00",
-   "RHSA-2026:121578: Important: rust-sequoia-sqv security update",
-   "https://access.redhat.com/errata/RHSA-2026:121578",
-   ""
-  ],
-  [
-   "2026-12-22T16:26:41+00:00",
-   "RHSA-2026:121541: Important: nss security and bug fix update",
-   "https://access.redhat.com/errata/RHSA-2026:121541",
-   ""
-  ],
-  [
-   "2026-12-22T15:53:57+00:00",
-   "RHSA-2026:121563: Important: awscli2 security update",
-   "https://access.redhat.com/errata/RHSA-2026:121563",
-   ""
-  ],
-  [
-   "2026-12-22T15:38:24+00:00",
-   "RHSA-2026:121540: Important: nss security and bug fix update",
-   "https://access.redhat.com/errata/RHSA-2026:121540",
-   ""
-  ],
-  [
-   "2026-12-22T15:25:34+00:00",
-   "RHSA-2026:121539: Important: nss security and bug fix update",
-   "https://access.redhat.com/errata/RHSA-2026:121539",
-   ""
   ]
  ],
  "usn": [
   [
-   "2026-12-22T14:44:19+00:00",
-   "USN-9892-1: Linux kernel (NVIDIA BaseOS) vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9892-1",
+   "2026-12-23T19:55:16+00:00",
+   "USN-9905-1: Linux kernel (Xilinx) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9905-1",
+   "CVE-2023-20585 CVE-2025-10263"
+  ],
+  [
+   "2026-12-23T18:09:56+00:00",
+   "USN-9922-1: Linux kernel (NVIDIA Tegra) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9922-1",
    ""
   ],
   [
-   "2026-12-22T13:47:29+00:00",
-   "USN-9890-1: libcaca vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9890-1",
-   ""
+   "2026-12-23T18:08:03+00:00",
+   "USN-9921-1: Linux kernel vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9921-1",
+   "CVE-2022-49349 CVE-2025-39743 CVE-2026-68121"
   ],
   [
-   "2026-12-22T11:09:11+00:00",
-   "USN-9888-2: PHP vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9888-2",
-   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150387 CVE-2026-150630 CVE-2026-150728 CVE-2026-151055 CVE-2026-151056 CVE-2026-151070 CVE-2026-151083 CVE-2026-151112 CVE-2026-151113"
+   "2026-12-23T18:07:49+00:00",
+   "USN-9920-1: Linux kernel vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9920-1",
+   "CVE-2022-49349 CVE-2026-139281 CVE-2026-68121 CVE-2026-99362"
   ],
   [
-   "2026-12-22T09:48:05+00:00",
-   "USN-9889-1: Error.pm vulnerability",
-   "https://ubuntu.com/security/notices/USN-9889-1",
-   ""
+   "2026-12-23T18:07:07+00:00",
+   "USN-9919-1: Linux kernel (Azure) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9919-1",
+   "CVE-2025-39743 CVE-2026-100081 CVE-2026-139281 CVE-2026-68121 CVE-2026-74350 CVE-2026-99362"
   ],
   [
-   "2026-12-21T15:49:33+00:00",
-   "USN-9847-2: Linux kernel (Raspberry Pi) vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9847-2",
-   "CVE-2022-0480 CVE-2022-50300 CVE-2025-38676 CVE-2026-53266 CVE-2026-64320"
+   "2026-12-23T18:06:29+00:00",
+   "USN-9918-1: Linux kernel (AWS FIPS) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9918-1",
+   "CVE-2023-53305 CVE-2025-39743 CVE-2026-100041 CVE-2026-100081 CVE-2026-139281 CVE-2026-146224 CVE-2026-146225 CVE-2026-146227 CVE-2026-68121 CVE-2026-74350 CVE-2026-99362"
   ],
   [
-   "2026-12-21T14:53:19+00:00",
-   "USN-9782-2: jq vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9782-2",
-   "CVE-2025-9403 CVE-2026-40612 CVE-2026-43894 CVE-2026-47770 CVE-2026-54679"
+   "2026-12-23T18:06:17+00:00",
+   "USN-9917-1: Linux kernel vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9917-1",
+   "CVE-2025-39743 CVE-2026-100041 CVE-2026-100081 CVE-2026-139281 CVE-2026-146224 CVE-2026-146225 CVE-2026-146227 CVE-2026-68121 CVE-2026-74350 CVE-2026-99362"
   ],
   [
-   "2026-12-21T13:49:55+00:00",
-   "USN-9888-1: PHP vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9888-1",
-   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150387 CVE-2026-150630 CVE-2026-150690 CVE-2026-150691 CVE-2026-150728 CVE-2026-150739 CVE-2026-151055 CVE-2026-151056 CVE-2026-151070 CVE-2026-151083 CVE-2026-151112 CVE-2026-151113"
+   "2026-12-23T16:11:09+00:00",
+   "USN-9912-1: Linux kernel (Xilinx ZynqMP) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9912-1",
+   "CVE-2022-1205 CVE-2023-4133"
   ],
   [
-   "2026-12-18T19:56:39+00:00",
-   "USN-9887-1: Kerberos vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9887-1",
-   "CVE-2026-131918 CVE-2026-137717 CVE-2026-138338 CVE-2026-144713 CVE-2026-144714 CVE-2026-144716"
+   "2026-12-23T16:10:37+00:00",
+   "USN-9915-1: Linux kernel vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9915-1",
+   "CVE-2022-1205 CVE-2025-38604 CVE-2025-38697 CVE-2026-100081 CVE-2026-139281 CVE-2026-68121 CVE-2026-99362"
   ],
   [
-   "2026-12-18T02:25:54+00:00",
-   "USN-9886-1: curl vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9886-1",
-   "CVE-2026-111480 CVE-2026-111481 CVE-2026-111482 CVE-2026-111878 CVE-2026-111950 CVE-2026-111951 CVE-2026-111952 CVE-2026-111954 CVE-2026-124333 CVE-2026-124334 CVE-2026-125700 CVE-2026-8926"
-  ],
-  [
-   "2026-12-18T02:19:33+00:00",
-   "USN-9885-1: Samba vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9885-1",
-   "CVE-2016-2124 CVE-2018-14628 CVE-2019-14902 CVE-2019-14907 CVE-2020-25722 CVE-2021-3670 CVE-2021-3671 CVE-2021-43566 CVE-2022-1615 CVE-2022-2127 CVE-2022-32742 CVE-2022-32744 CVE-2023-0922 CVE-2023-4091 CVE-2023-4154 CVE-2023-42669 CVE-2026-6949"
+   "2026-12-23T16:10:04+00:00",
+   "USN-9914-1: Linux kernel vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9914-1",
+   "CVE-2022-1205 CVE-2025-38604 CVE-2025-38697 CVE-2026-100041 CVE-2026-100081 CVE-2026-139281 CVE-2026-146224 CVE-2026-146225 CVE-2026-146227 CVE-2026-68121 CVE-2026-99362"
   ]
  ],
  "deb": [
+  [
+   "2026-12-23T12:00:00+00:00",
+   "DSA-6727-2 sudo - regression update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00654.html",
+   ""
+  ],
   [
    "2026-12-22T12:00:00+00:00",
    "DSA-6730-1 lemonldap-ng - security update",
@@ -4419,12 +4425,6 @@
    "DSA-6702-1 tryton-server - security update",
    "https://lists.debian.org/debian-security-announce/2026/msg00625.html",
    ""
-  ],
-  [
-   "2026-12-10T12:00:00+00:00",
-   "DSA-6701-1 samba - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00624.html",
-   "CVE-2026-110538 CVE-2026-120378 CVE-2026-120972 CVE-2026-126983"
   ]
  ],
  "aws": [
