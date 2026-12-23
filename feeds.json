@@ -1,0 +1,218 @@
+{
+  "ms": [
+    "Microsoft MSRC",
+    "msrc.microsoft.com",
+    "https://api.msrc.microsoft.com/update-guide/rss",
+    false
+  ],
+  "cs": [
+    "Cisco PSIRT",
+    "sec.cloudapps.cisco.com",
+    "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+    false
+  ],
+  "ft": [
+    "Fortinet PSIRT",
+    "fortiguard.fortinet.com",
+    "https://fortiguard.fortinet.com/rss/ir.xml",
+    false
+  ],
+  "pa": [
+    "Palo Alto Networks",
+    "security.paloaltonetworks.com",
+    "https://security.paloaltonetworks.com/rss.xml",
+    false
+  ],
+  "eu": [
+    "CERT-EU",
+    "cert.europa.eu",
+    "https://cert.europa.eu/publications/security-advisories-rss",
+    false
+  ],
+  "uk": [
+    "UK NCSC",
+    "ncsc.gov.uk",
+    "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+    true
+  ],
+  "zdi": [
+    "Zero Day Initiative",
+    "zerodayinitiative.com",
+    "https://www.zerodayinitiative.com/rss/published/",
+    false
+  ],
+  "isc": [
+    "SANS Internet Storm Center",
+    "isc.sans.edu",
+    "https://isc.sans.edu/rssfeed.xml",
+    true
+  ],
+  "dfir": [
+    "The DFIR Report",
+    "thedfirreport.com",
+    "https://thedfirreport.com/feed/",
+    true
+  ],
+  "shadow2": [
+    "Shadowserver Foundation",
+    "shadowserver.org",
+    "https://www.shadowserver.org/news-insights/",
+    true
+  ],
+  "ten": [
+    "Tenable",
+    "tenable.com",
+    "https://www.tenable.com/blog/feed",
+    true
+  ],
+  "cisa": [
+    "CISA Cybersecurity Advisories",
+    "cisa.gov",
+    "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+    true
+  ],
+  "ps": [
+    "CISA ICS Advisories",
+    "cisa.gov",
+    "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
+    false
+  ],
+  "fr": [
+    "CERT-FR Advisories",
+    "cert.cyber.gouv.fr",
+    "https://www.cert.ssi.gouv.fr/avis/feed/",
+    false
+  ],
+  "fr2": [
+    "CERT-FR Alerts",
+    "cert.cyber.gouv.fr",
+    "https://cert.cyber.gouv.fr/alerte/feed/",
+    false
+  ],
+  "de": [
+    "BSI CERT-Bund",
+    "wid.cert-bund.de",
+    "https://wid.cert-bund.de/content/public/securityAdvisory/rss",
+    false
+  ],
+  "nl3": [
+    "NCSC Netherlands",
+    "advisories.ncsc.nl",
+    "https://advisories.ncsc.nl/rss/advisories",
+    false
+  ],
+  "se": [
+    "CERT-SE",
+    "cert.se",
+    "https://www.cert.se/feed.rss",
+    true
+  ],
+  "fi3": [
+    "NCSC Finland Alerts",
+    "kyberturvallisuuskeskus.fi",
+    "https://www.kyberturvallisuuskeskus.fi/feed/rss/fi/401",
+    false
+  ],
+  "fi5": [
+    "NCSC Finland Vulnerabilities",
+    "kyberturvallisuuskeskus.fi",
+    "https://www.kyberturvallisuuskeskus.fi/feed/rss/fi/400",
+    false
+  ],
+  "at2": [
+    "CERT.at Austria",
+    "cert.at",
+    "https://www.cert.at/cert-at.de.warnings.rss_2.0.xml",
+    false
+  ],
+  "jp": [
+    "JPCERT/CC",
+    "jpcert.or.jp",
+    "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+    false
+  ],
+  "jvn": [
+    "Japan Vulnerability Notes",
+    "jvn.jp",
+    "https://jvn.jp/en/rss/jvn.rdf",
+    false
+  ],
+  "hk2": [
+    "HKCERT",
+    "hkcert.org",
+    "https://www.hkcert.org/getrss/en/securitybulletin",
+    false
+  ],
+  "fortout": [
+    "FortiGuard Outbreak Alerts",
+    "fortiguard.fortinet.com",
+    "https://www.fortiguard.com/rss/outbreakalert.xml",
+    true
+  ],
+  "u42": [
+    "Palo Alto Unit 42",
+    "unit42.paloaltonetworks.com",
+    "https://unit42.paloaltonetworks.com/feed/",
+    true
+  ],
+  "apple": [
+    "Apple Security Releases",
+    "support.apple.com",
+    "https://support.apple.com/en-us/100100",
+    false
+  ],
+  "adobe2": [
+    "Adobe Security Bulletins",
+    "helpx.adobe.com",
+    "https://helpx.adobe.com/security.html",
+    false
+  ],
+  "misp": [
+    "MISP Project",
+    "misp-project.org",
+    "https://www.misp-project.org/feed.xml",
+    true
+  ],
+  "opencti": [
+    "Filigran / OpenCTI",
+    "filigran.io",
+    "https://filigran.io/feed/",
+    true
+  ],
+  "cir": [
+    "CIRCL Vulnerability-Lookup",
+    "vulnerability.circl.lu",
+    "https://vulnerability.circl.lu/recent/cvelistv5.atom",
+    false
+  ],
+  "red": [
+    "Red Hat Security Advisories",
+    "access.redhat.com",
+    "https://www.redhat.com/security/data/metrics/rhsa.rss",
+    false
+  ],
+  "usn": [
+    "Ubuntu Security Notices",
+    "ubuntu.com",
+    "https://ubuntu.com/security/notices/rss.xml",
+    false
+  ],
+  "deb": [
+    "Debian Security Advisories",
+    "lists.debian.org",
+    "https://www.debian.org/security/dsa-long",
+    false
+  ],
+  "aws": [
+    "AWS Security Bulletins",
+    "aws.amazon.com",
+    "https://aws.amazon.com/security/security-bulletins/rss/feed/",
+    false
+  ],
+  "iv": [
+    "Ivanti Security",
+    "ivanti.com",
+    "https://www.ivanti.com/blog/topics/security/rss",
+    true
+  ]
+}

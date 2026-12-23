@@ -111,8 +111,9 @@ def update(db,items):
     db.commit()
     return len(missing)
 
-def news_update(db,seed):
+def news_update(db,seed,public=()):
     titles={clean(x[1]) for x in seed['stories'] if x[3]>1000*(time.time()-90*86400)}
+    titles.update(public)
     with ThreadPoolExecutor(4) as pool:
         for group in pool.map(headlines,seed['feeds']):titles.update(group)
     db.execute("DELETE FROM records WHERE id LIKE 'n%' AND seen<?",(time.time()-90*86400,))
@@ -255,10 +256,13 @@ def persist(db):
 if __name__=='__main__':
     db=open_index(Path('cache'))
     restore(db)
-    try:
-        seed=json.loads(get('https://cyberpulse-intel.pages.dev/news.json',8000000))
-        news_update(db,seed)
-    except requests.RequestException: print('::warning::News catalog unavailable')
+    from feeds import collect
+    titles=collect(get,Path('index/publishers.json'))
+    try: seed=json.loads(get('https://cyberpulse-intel.pages.dev/news.json',8000000))
+    except requests.RequestException:
+        print('::warning::News catalog unavailable')
+        seed={'feeds':[],'stories':[]}
+    news_update(db,seed,titles)
     try: poll(db,int(os.getenv('BATCH_SIZE','128')))
     except requests.RequestException: print('::warning::Recent CVEs unavailable')
     try: backfill(db,int(os.getenv('BACKFILL','1024')))
