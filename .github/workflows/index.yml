@@ -1,0 +1,55 @@
+name: Refresh public intelligence
+on:
+  workflow_dispatch:
+  push:
+    paths: ['refresh.py', '.github/workflows/index.yml']
+  schedule:
+    - cron: '3,18,33,48 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: public-index
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      HF_HUB_OFFLINE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - id: period
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            cache/model
+            ~/.cache/pip
+          key: securebert-cpu-v1
+      - uses: actions/cache@v4
+        with:
+          path: cache/full.zip
+          key: bulk-${{ steps.period.outputs.week }}
+      - run: |
+          pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.52.4 numpy==2.2.6 requests
+          python -u refresh.py
+      - name: Publish only derived public data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- index vectors
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update public SecureBERT matches"
+          gh auth setup-git
+          git push origin HEAD:main
