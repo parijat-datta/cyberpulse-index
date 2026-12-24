@@ -847,6 +847,12 @@
  ],
  "pa": [
   [
+   "2026-12-24T10:14:00+00:00",
+   "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   ""
+  ],
+  [
    "2026-12-23T00:00:00+00:00",
    "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
    "https://security.paloaltonetworks.com/CVE-2026-111497",
@@ -875,12 +881,6 @@
    "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "https://security.paloaltonetworks.com/CVE-2026-0332",
    "CVE-2026-0332"
-  ],
-  [
-   "2026-12-18T23:35:00+00:00",
-   "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
-   "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-   ""
   ],
   [
    "2026-12-15T22:45:00+00:00",
@@ -2125,6 +2125,12 @@
  ],
  "fr": [
   [
+   "2026-12-24T00:00:00+00:00",
+   "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+   ""
+  ],
+  [
    "2026-12-23T00:00:00+00:00",
    "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
@@ -2297,15 +2303,15 @@
    "Multiples vulnérabilités dans Samba (11 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
    ""
-  ],
-  [
-   "2026-12-11T00:00:00+00:00",
-   "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
-   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
-   ""
   ]
  ],
  "fr2": [
+  [
+   "2026-12-24T00:00:00+00:00",
+   "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   ""
+  ],
   [
    "2026-12-18T00:00:00+00:00",
    "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
@@ -2393,187 +2399,211 @@
  ],
  "de": [
   [
-   "2026-12-23T13:40:47+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+   "2026-12-24T12:30:46+00:00",
+   "[NEU] [hoch] MongoDB Ops Manager, MCP Server und Compass: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5540",
    ""
   ],
   [
-   "2026-12-23T13:05:46+00:00",
-   "[NEU] [hoch] Camunda: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5518",
+   "2026-12-24T12:20:46+00:00",
+   "[NEU] [mittel] vllm: Schwachstellen ermöglicht Denial of Service",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5538",
    ""
   ],
   [
-   "2026-12-23T12:45:50+00:00",
-   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2536",
+   "2026-12-24T12:20:46+00:00",
+   "[NEU] [hoch] Amazon Deep Java Library: Mehrere Schwachstellen ermöglichen Codeausführung",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5539",
    ""
   ],
   [
-   "2026-12-23T12:45:50+00:00",
-   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2527",
+   "2026-12-24T12:15:47+00:00",
+   "[NEU] [UNGEPATCHT] [mittel] Keycloak: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5537",
    ""
   ],
   [
-   "2026-12-23T12:45:49+00:00",
-   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403",
+   "2026-12-24T12:15:46+00:00",
+   "[NEU] [hoch] Webmin: Mehrere Schwachstellen ermöglichen Erlangen von Administratorrechten",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5536",
    ""
   ],
   [
-   "2026-12-23T12:45:48+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2852",
+   "2026-12-24T12:05:47+00:00",
+   "[UPDATE] [mittel] HAProxy: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409",
    ""
   ],
   [
-   "2026-12-23T12:45:47+00:00",
-   "[NEU] [hoch] TeamViewer Full Client: Mehrere Schwachstellen ermöglichen Privilegieneskalation",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5517",
-   ""
-  ],
-  [
-   "2026-12-23T12:45:46+00:00",
-   "[NEU] [mittel] Kibana: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5502",
-   ""
-  ],
-  [
-   "2026-12-23T12:45:46+00:00",
-   "[NEU] [hoch] Proxmox Virtual Environment: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5516",
-   ""
-  ],
-  [
-   "2026-12-23T12:45:46+00:00",
-   "[NEU] [hoch] OpenProject: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5515",
-   ""
-  ],
-  [
-   "2026-12-23T12:40:54+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2730",
-   ""
-  ],
-  [
-   "2026-12-23T12:35:58+00:00",
-   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3438",
-   ""
-  ],
-  [
-   "2026-12-23T12:35:58+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3579",
-   ""
-  ],
-  [
-   "2026-12-23T12:35:57+00:00",
-   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444",
-   ""
-  ],
-  [
-   "2026-12-23T12:35:56+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3321",
-   ""
-  ],
-  [
-   "2026-12-23T12:31:03+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
-   ""
-  ],
-  [
-   "2026-12-23T12:31:02+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695",
-   ""
-  ],
-  [
-   "2026-12-23T12:30:58+00:00",
-   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
-   ""
-  ],
-  [
-   "2026-12-23T12:30:57+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3743",
-   ""
-  ],
-  [
-   "2026-12-23T12:30:49+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
-   ""
-  ],
-  [
-   "2026-12-23T12:20:46+00:00",
-   "[NEU] [hoch] SOS GmbH JobScheduler: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5514",
-   ""
-  ],
-  [
-   "2026-12-23T12:00:46+00:00",
-   "[NEU] [hoch] n8n: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5513",
-   ""
-  ],
-  [
-   "2026-12-23T11:45:47+00:00",
-   "[NEU] [hoch] QEMU: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5512",
-   ""
-  ],
-  [
-   "2026-12-23T11:45:47+00:00",
-   "[NEU] [UNGEPATCHT] [hoch] OpenJPEG: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5511",
-   ""
-  ],
-  [
-   "2026-12-23T11:45:46+00:00",
-   "[NEU] [mittel] HAProxy : Mehrere Schwachstellen ermöglichen Denial of Service",
+   "2026-12-24T12:05:46+00:00",
+   "[UPDATE] [mittel] HAProxy : Mehrere Schwachstellen",
    "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510",
    ""
   ],
   [
-   "2026-12-23T11:40:46+00:00",
-   "[NEU] [mittel] GNU Emacs: Mehrere Schwachstellen ermöglichen Codeausführung",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5509",
+   "2026-12-24T11:50:46+00:00",
+   "[NEU] [mittel] cpio: Schwachstelle ermöglicht Manipulation von Dateien",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5535",
    ""
   ],
   [
-   "2026-12-23T11:25:46+00:00",
-   "[NEU] [mittel] libarchive: Schwachstelle ermöglicht Manipulation von Dateien",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5507",
+   "2026-12-24T11:45:47+00:00",
+   "[NEU] [hoch] Citrix Systems UniconOS: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5534",
    ""
   ],
   [
-   "2026-12-23T11:25:46+00:00",
-   "[NEU] [hoch] Red Hat OpenShift GitOps: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5508",
+   "2026-12-24T11:45:46+00:00",
+   "[NEU] [hoch] Uptime Kuma: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5533",
    ""
   ],
   [
-   "2026-12-23T11:00:47+00:00",
-   "[NEU] [mittel] OpenTofu: Schwachstelle ermöglicht Offenlegung von Informationen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5506",
+   "2026-12-24T11:40:46+00:00",
+   "[NEU] [mittel] Microsoft Windows und Windows Server: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und Manipulation von Daten",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5532",
    ""
   ],
   [
-   "2026-12-23T11:00:47+00:00",
-   "[NEU] [mittel] Adobe Photoshop: Mehrere Schwachstellen ermöglichen Codeausführung",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5505",
+   "2026-12-24T11:20:46+00:00",
+   "[NEU] [mittel] DENX U-Boot: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5531",
+   ""
+  ],
+  [
+   "2026-12-24T10:55:47+00:00",
+   "[NEU] [mittel] MISP: Schwachstelle ermöglicht Cross-Site Scripting",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5530",
+   ""
+  ],
+  [
+   "2026-12-24T10:55:47+00:00",
+   "[NEU] [hoch] Red Hat OpenShift External Secrets Operator: Schwachstelle ermöglicht Erlangen von Administratorrechten",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5528",
+   ""
+  ],
+  [
+   "2026-12-24T10:55:47+00:00",
+   "[NEU] [UNGEPATCHT] [mittel] poppler: Mehrere Schwachstellen ermöglichen Cross-Site Scripting",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5529",
+   ""
+  ],
+  [
+   "2026-12-24T10:55:46+00:00",
+   "[NEU] [mittel] LiteLLM: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5527",
+   ""
+  ],
+  [
+   "2026-12-24T10:50:47+00:00",
+   "[NEU] [mittel] n8n: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5526",
+   ""
+  ],
+  [
+   "2026-12-24T10:50:46+00:00",
+   "[NEU] [mittel] rsyslog: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5525",
+   ""
+  ],
+  [
+   "2026-12-24T10:45:47+00:00",
+   "[NEU] [mittel] IBM DB2 und Developer Extension: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5524",
+   ""
+  ],
+  [
+   "2026-12-24T10:45:46+00:00",
+   "[UPDATE] [niedrig] PHP: Schwachstelle ermöglicht Manipulation von Dateien",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3116",
+   ""
+  ],
+  [
+   "2026-12-24T10:45:46+00:00",
+   "[NEU] [hoch] IBM Business Automation Workflow: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5523",
+   ""
+  ],
+  [
+   "2026-12-24T10:41:13+00:00",
+   "[UPDATE] [hoch] PHP: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5384",
+   ""
+  ],
+  [
+   "2026-12-24T10:40:47+00:00",
+   "[NEU] [hoch] IBM App Connect Enterprise Certified Container: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5522",
+   ""
+  ],
+  [
+   "2026-12-24T10:40:46+00:00",
+   "[NEU] [hoch] Dell Data Protection Advisor: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5521",
+   ""
+  ],
+  [
+   "2026-12-24T10:35:46+00:00",
+   "[NEU] [hoch] IBM Security Verify Access: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5520",
+   ""
+  ],
+  [
+   "2026-12-24T10:31:32+00:00",
+   "[UPDATE] [niedrig] ffmpeg: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4818",
+   ""
+  ],
+  [
+   "2026-12-24T10:31:32+00:00",
+   "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4865",
+   ""
+  ],
+  [
+   "2026-12-24T10:31:31+00:00",
+   "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4764",
+   ""
+  ],
+  [
+   "2026-12-24T10:31:31+00:00",
+   "[UPDATE] [hoch] Red Hat Satellite (python3.12, openvox-agent: ruby): Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4817",
+   ""
+  ],
+  [
+   "2026-12-24T10:31:10+00:00",
+   "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4282",
    ""
   ]
  ],
  "nl3": [
+  [
+   "2026-12-24T13:05:16+00:00",
+   "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
+   ""
+  ],
+  [
+   "2026-12-24T12:43:11+00:00",
+   "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
+   "CVE-2026-145459"
+  ],
+  [
+   "2026-12-24T12:32:50+00:00",
+   "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
+   "CVE-2026-140259 CVE-2026-140307 CVE-2026-155241 CVE-2026-155264 CVE-2026-155434 CVE-2026-155931"
+  ],
+  [
+   "2026-12-24T08:45:19+00:00",
+   "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
+   "CVE-2026-11924 CVE-2026-12096 CVE-2026-13261 CVE-2026-13296 CVE-2026-16820 CVE-2026-16995 CVE-2026-17205 CVE-2026-18820 CVE-2026-19495"
+  ],
   [
    "2026-12-23T12:22:36+00:00",
    "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
@@ -2699,30 +2729,6 @@
    "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
    "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
    "CVE-2026-127510"
-  ],
-  [
-   "2026-12-16T14:02:59+00:00",
-   "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
-   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
-   "CVE-2026-111497"
-  ],
-  [
-   "2026-12-16T14:02:37+00:00",
-   "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
-   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
-   "CVE-2026-114922 CVE-2026-114936 CVE-2026-115045 CVE-2026-127471 CVE-2026-127484"
-  ],
-  [
-   "2026-12-16T13:59:59+00:00",
-   "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
-   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
-   "CVE-2026-127520 CVE-2026-127521 CVE-2026-127523 CVE-2026-127525 CVE-2026-127529 CVE-2026-127533 CVE-2026-127534 CVE-2026-127536 CVE-2026-127540 CVE-2026-127543"
-  ],
-  [
-   "2026-12-16T13:57:22+00:00",
-   "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
-   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
-   "CVE-2026-101356 CVE-2026-101590 CVE-2026-111497 CVE-2026-114820 CVE-2026-119618 CVE-2026-129483 CVE-2026-28808 CVE-2026-33186 CVE-2026-44973 CVE-2026-53914 CVE-2026-63073 CVE-2026-75595 CVE-2026-78662 CVE-2026-91403 CVE-2026-98432"
   ]
  ],
  "se": [
@@ -3763,6 +3769,18 @@
  ],
  "misp": [
   [
+   "2026-12-24T00:00:00+00:00",
+   "Unwrap the updated MISP Book for MISP 3.0",
+   "https://www.misp-project.org/2026/12/24/misp-book-3-0.html/",
+   ""
+  ],
+  [
+   "2026-12-24T00:00:00+00:00",
+   "Before there is an event: keeping an investigation in the MISP workspace",
+   "https://www.misp-project.org/2026/12/24/workspace.html/",
+   ""
+  ],
+  [
    "2026-12-18T00:00:00+00:00",
    "MISP v3.0.1 released: security fixes and new features",
    "https://www.misp-project.org/2026/12/18/misp.3.0.1.released.html/",
@@ -3941,46 +3959,64 @@
  ],
  "cir": [
   [
-   "2026-12-24T06:22:44.806000+00:00",
-   "CVE-2026-154842",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154842",
-   "CVE-2026-154842"
+   "2026-12-24T14:33:36.794000+00:00",
+   "CVE-2026-152239",
+   "https://vulnerability.circl.lu/vuln/cve-2026-152239",
+   "CVE-2026-152239"
   ],
   [
-   "2026-12-24T05:28:08.123000+00:00",
-   "CVE-2026-159231",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159231",
-   "CVE-2026-159231"
+   "2026-12-24T14:32:52.165000+00:00",
+   "CVE-2026-159039 — Out-of-bounds access, use after free and double free in keyset and scrollable cursors",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159039",
+   "CVE-2026-159039"
   ],
   [
-   "2026-12-24T05:15:28.037000+00:00",
-   "CVE-2026-149253",
-   "https://vulnerability.circl.lu/vuln/cve-2026-149253",
-   "CVE-2026-149253"
+   "2026-12-24T14:32:51.499000+00:00",
+   "CVE-2026-159038 — Memory corruption and lost writes when threads share a connection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159038",
+   "CVE-2026-159038"
   ],
   [
-   "2026-12-23T20:31:32.083000+00:00",
-   "CVE-2026-107344 — Power System Out-of-bounds Write",
-   "https://vulnerability.circl.lu/vuln/cve-2026-107344",
-   "CVE-2026-107344"
+   "2026-12-24T14:32:50.583000+00:00",
+   "CVE-2026-159037 — Buffer overflows with SQL_C_DEFAULT bindings (incomplete fix for CVE-2026-136512)",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159037",
+   "CVE-2026-136512 CVE-2026-159037"
   ],
   [
-   "2026-12-23T16:22:27.632000+00:00",
-   "CVE-2026-155573 — Joomla Extension - yootheme.com - Disclosure of access-restricted article content via Content field in YOOtheme Pro 5.0…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155573",
-   "CVE-2026-155573"
+   "2026-12-24T14:32:49.945000+00:00",
+   "CVE-2026-159036 — MSDTC transactions resolved wrongly, and Windows log files other users can read",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159036",
+   "CVE-2026-159036"
   ],
   [
-   "2026-12-12T19:03:01.794000+00:00",
-   "CVE-2026-128884 — Cert-manager/cert-manager-operator-rhel9: cert-manager-operator: potential privilege escalation due to olmv0 rbac role…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128884",
-   "CVE-2026-128884"
+   "2026-12-24T14:32:49.335000+00:00",
+   "CVE-2026-159035 — Crashes, hangs and buffer overflows with very large or unexpected input",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159035",
+   "CVE-2026-159035"
   ],
   [
-   "2026-12-05T16:00:35.620000+00:00",
-   "CVE-2026-137989 — WordPress SpeedyCache plugin < 1.4.4 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-137989",
-   "CVE-2026-137989"
+   "2026-12-24T14:32:48.664000+00:00",
+   "CVE-2026-159034 — Applications read or write a large object other than the one intended",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159034",
+   "CVE-2026-159034"
+  ],
+  [
+   "2026-12-24T14:32:48.058000+00:00",
+   "CVE-2026-159033 — Connections without TLS or to another host, and passwords in the debug log",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159033",
+   "CVE-2026-159033"
+  ],
+  [
+   "2026-12-24T14:32:47.362000+00:00",
+   "CVE-2026-159032 — SQLSetPos updates or deletes the wrong row",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159032",
+   "CVE-2026-159032"
+  ],
+  [
+   "2026-12-24T14:32:28.661000+00:00",
+   "CVE-2026-155451 — Broken Object Level Authorization (BOLA) on NPA enrollment endpoint",
+   "https://vulnerability.circl.lu/vuln/cve-2026-155451",
+   "CVE-2026-155451"
   ]
  ],
  "red": [
@@ -4167,6 +4203,12 @@
  ],
  "usn": [
   [
+   "2026-12-24T02:19:47+00:00",
+   "USN-9888-3: PHP regression",
+   "https://ubuntu.com/security/notices/USN-9888-3",
+   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150387 CVE-2026-150630 CVE-2026-150728 CVE-2026-151055 CVE-2026-151056 CVE-2026-151070 CVE-2026-151083 CVE-2026-151112 CVE-2026-151113"
+  ],
+  [
    "2026-12-23T21:12:00+00:00",
    "USN-9923-1: GNU C Library vulnerabilities",
    "https://ubuntu.com/security/notices/USN-9923-1",
@@ -4219,15 +4261,15 @@
    "USN-9917-1: Linux kernel vulnerabilities",
    "https://ubuntu.com/security/notices/USN-9917-1",
    "CVE-2025-39743 CVE-2026-100041 CVE-2026-100081 CVE-2026-139281 CVE-2026-146224 CVE-2026-146225 CVE-2026-146227 CVE-2026-68121 CVE-2026-74350 CVE-2026-99362"
-  ],
-  [
-   "2026-12-23T16:11:09+00:00",
-   "USN-9912-1: Linux kernel (Xilinx ZynqMP) vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9912-1",
-   "CVE-2022-1205 CVE-2023-4133"
   ]
  ],
  "deb": [
+  [
+   "2026-12-24T12:00:00+00:00",
+   "DSA-6732-1 haproxy - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00656.html",
+   ""
+  ],
   [
    "2026-12-23T12:00:00+00:00",
    "DSA-6731-1 spip - security update",
@@ -4400,12 +4442,6 @@
    "2026-12-10T12:00:00+00:00",
    "DSA-6704-1 nsd - security update",
    "https://lists.debian.org/debian-security-announce/2026/msg00627.html",
-   ""
-  ],
-  [
-   "2026-12-10T12:00:00+00:00",
-   "DSA-6703-1 emacs - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00626.html",
    ""
   ]
  ],
