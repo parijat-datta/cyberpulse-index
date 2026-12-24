@@ -3959,64 +3959,64 @@
  ],
  "cir": [
   [
-   "2026-12-24T14:33:36.794000+00:00",
-   "CVE-2026-152239",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152239",
-   "CVE-2026-152239"
+   "2026-12-24T19:29:32.225000+00:00",
+   "CVE-2026-159595 — Bluez: bluez: sdp_gen_record_pdu()` two-pass sdp record serializer heap-based buffer overflow",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159595",
+   "CVE-2026-159595"
   ],
   [
-   "2026-12-24T14:32:52.165000+00:00",
-   "CVE-2026-159039 — Out-of-bounds access, use after free and double free in keyset and scrollable cursors",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159039",
-   "CVE-2026-159039"
+   "2026-12-24T19:15:09.527000+00:00",
+   "CVE-2026-159275 — bwyxy xy-service-out Blog Dispatch Platform AbstractTemplateDispatchAdapter.java testConnection server-side request for…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159275",
+   "CVE-2026-159275"
   ],
   [
-   "2026-12-24T14:32:51.499000+00:00",
-   "CVE-2026-159038 — Memory corruption and lost writes when threads share a connection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159038",
-   "CVE-2026-159038"
+   "2026-12-24T19:14:24.856000+00:00",
+   "CVE-2026-159594 — Bluez: bluez: heap buffer overflow in `encode_pdu()` via integer overflow",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159594",
+   "CVE-2026-159594"
   ],
   [
-   "2026-12-24T14:32:50.583000+00:00",
-   "CVE-2026-159037 — Buffer overflows with SQL_C_DEFAULT bindings (incomplete fix for CVE-2026-136512)",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159037",
-   "CVE-2026-136512 CVE-2026-159037"
+   "2026-12-24T19:13:41.878000+00:00",
+   "CVE-2026-159600 — Cross-project data read via unscoped feedback-ID lookup in Performance Advisor",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159600",
+   "CVE-2026-159600"
   ],
   [
-   "2026-12-24T14:32:49.945000+00:00",
-   "CVE-2026-159036 — MSDTC transactions resolved wrongly, and Windows log files other users can read",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159036",
-   "CVE-2026-159036"
+   "2026-12-22T16:30:10.424000+00:00",
+   "CVE-2026-156914 — Edimax BR-6428nS goform formUploadConfig out-of-bounds",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156914",
+   "CVE-2026-156914"
   ],
   [
-   "2026-12-24T14:32:49.335000+00:00",
-   "CVE-2026-159035 — Crashes, hangs and buffer overflows with very large or unexpected input",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159035",
-   "CVE-2026-159035"
+   "2026-12-22T16:14:44.542000+00:00",
+   "CVE-2026-7369 — PHP HR 13.7.9 Unrestricted File Upload via Profile Picture",
+   "https://vulnerability.circl.lu/vuln/cve-2026-7369",
+   "CVE-2026-7369"
   ],
   [
-   "2026-12-24T14:32:48.664000+00:00",
-   "CVE-2026-159034 — Applications read or write a large object other than the one intended",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159034",
-   "CVE-2026-159034"
+   "2026-12-22T15:33:21.063000+00:00",
+   "CVE-2026-157914 — Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 Unauthenticated RCE via Admin.cfc invoke()",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157914",
+   "CVE-2026-157914"
   ],
   [
-   "2026-12-24T14:32:48.058000+00:00",
-   "CVE-2026-159033 — Connections without TLS or to another host, and passwords in the debug log",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159033",
-   "CVE-2026-159033"
+   "2026-12-19T20:42:42.990000+00:00",
+   "CVE-2026-156000 — Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac ro…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156000",
+   "CVE-2026-156000"
   ],
   [
-   "2026-12-24T14:32:47.362000+00:00",
-   "CVE-2026-159032 — SQLSetPos updates or deletes the wrong row",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159032",
-   "CVE-2026-159032"
+   "2026-12-18T05:06:50.904000+00:00",
+   "CVE-2026-155448",
+   "https://vulnerability.circl.lu/vuln/cve-2026-155448",
+   "CVE-2026-155448"
   ],
   [
-   "2026-12-24T14:32:28.661000+00:00",
-   "CVE-2026-155451 — Broken Object Level Authorization (BOLA) on NPA enrollment endpoint",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155451",
-   "CVE-2026-155451"
+   "2026-12-15T16:05:41.170000+00:00",
+   "CVE-2026-152213 — Openshift-serverless-1/logic-rhel9-operator: kogito-serverless-operator: potential privilege escalation due to olmv0 rb…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-152213",
+   "CVE-2026-152213"
   ]
  ],
  "red": [
@@ -4203,6 +4203,18 @@
  ],
  "usn": [
   [
+   "2026-12-24T17:04:24+00:00",
+   "USN-9925-1: Expat vulnerability",
+   "https://ubuntu.com/security/notices/USN-9925-1",
+   ""
+  ],
+  [
+   "2026-12-24T12:54:59+00:00",
+   "USN-9924-1: PHP vulnerability",
+   "https://ubuntu.com/security/notices/USN-9924-1",
+   ""
+  ],
+  [
    "2026-12-24T02:19:47+00:00",
    "USN-9888-3: PHP regression",
    "https://ubuntu.com/security/notices/USN-9888-3",
@@ -4249,18 +4261,6 @@
    "USN-9919-1: Linux kernel (Azure) vulnerabilities",
    "https://ubuntu.com/security/notices/USN-9919-1",
    "CVE-2025-39743 CVE-2026-100081 CVE-2026-139281 CVE-2026-68121 CVE-2026-74350 CVE-2026-99362"
-  ],
-  [
-   "2026-12-23T18:06:29+00:00",
-   "USN-9918-1: Linux kernel (AWS FIPS) vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9918-1",
-   "CVE-2023-53305 CVE-2025-39743 CVE-2026-100041 CVE-2026-100081 CVE-2026-139281 CVE-2026-146224 CVE-2026-146225 CVE-2026-146227 CVE-2026-68121 CVE-2026-74350 CVE-2026-99362"
-  ],
-  [
-   "2026-12-23T18:06:17+00:00",
-   "USN-9917-1: Linux kernel vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9917-1",
-   "CVE-2025-39743 CVE-2026-100041 CVE-2026-100081 CVE-2026-139281 CVE-2026-146224 CVE-2026-146225 CVE-2026-146227 CVE-2026-68121 CVE-2026-74350 CVE-2026-99362"
   ]
  ],
  "deb": [
