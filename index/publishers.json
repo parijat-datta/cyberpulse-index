@@ -1,6 +1,18 @@
 {
  "ms": [
   [
+   "2026-12-23T16:00:00+00:00",
+   "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+   "CVE-2026-142748"
+  ],
+  [
+   "2026-12-23T16:00:00+00:00",
+   "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+   "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+   "CVE-2026-126983"
+  ],
+  [
    "2026-12-22T16:00:00+00:00",
    "Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome",
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
@@ -467,18 +479,6 @@
    "Chromium CVE-2026-153302: Incorrect authorization in SiteIsolation in Google Chrome",
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153302",
    "CVE-2026-153302"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153301: Type confusion in V8 in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153301",
-   "CVE-2026-153301"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153300: Use after free in AppManifest in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153300",
-   "CVE-2026-153300"
   ]
  ],
  "cs": [
@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0328",
-   "CVE-2026-0328"
-  ],
-  [
-   "2026-11-11T17:00:00+00:00",
    "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
    "https://security.paloaltonetworks.com/CVE-2026-0325",
    "CVE-2026-0325"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0324",
+   "CVE-2026-0324"
   ]
  ],
  "uk": [
@@ -3307,6 +3307,12 @@
  ],
  "u42": [
   [
+   "2026-12-23T23:00:36+00:00",
+   "2026 Wrapped: Unit 42 Insights Edition",
+   "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+   ""
+  ],
+  [
    "2026-12-22T23:00:48+00:00",
    "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
    "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
@@ -3388,12 +3394,6 @@
    "2026-12-01T21:45:59+00:00",
    "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
    "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-   ""
-  ],
-  [
-   "2026-11-30T22:00:04+00:00",
-   "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-   "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
    ""
   ]
  ],
@@ -3941,67 +3941,73 @@
  ],
  "cir": [
   [
-   "2026-12-23T19:30:12.085000+00:00",
-   "CVE-2026-158559 — DefaultFuction Sales-and-Inventory-System inv_edit1.php sql injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158559",
-   "CVE-2026-158559"
+   "2026-12-23T23:30:05.988000+00:00",
+   "CVE-2026-154694 — Open WebUI: Users keep reading and editing notes after Notes is disabled via live collaboration connection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154694",
+   "CVE-2026-154694"
   ],
   [
-   "2026-12-23T19:28:41.339000+00:00",
-   "CVE-2026-156971 — Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Per…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156971",
-   "CVE-2026-156971"
+   "2026-12-23T23:29:11.357000+00:00",
+   "CVE-2026-108393 — dd-plist: Excessive memory allocation and integer overflow in binary property list parser",
+   "https://vulnerability.circl.lu/vuln/cve-2026-108393",
+   "CVE-2026-108393"
   ],
   [
-   "2026-12-23T19:26:34.703000+00:00",
-   "CVE-2026-48730 — GLPI Inventory Plugin Has Reflected XSS",
-   "https://vulnerability.circl.lu/vuln/cve-2026-48730",
-   "CVE-2026-48730"
+   "2026-12-23T23:27:48.515000+00:00",
+   "CVE-2026-154693 — Open WebUI: Removed group-channel members can regain access when channel actions recreate membership",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154693",
+   "CVE-2026-154693"
   ],
   [
-   "2026-12-23T19:25:32.806000+00:00",
-   "CVE-2026-135680 — Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-135680",
-   "CVE-2026-135680"
+   "2026-12-23T23:26:04.056000+00:00",
+   "CVE-2026-154692 — Open WebUI: Chat owner can rewrite a collaborator's message under the collaborator's name via message updates",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154692",
+   "CVE-2026-154692"
   ],
   [
-   "2026-12-23T19:22:40.652000+00:00",
-   "CVE-2026-135672 — Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-135672",
-   "CVE-2026-135672"
+   "2026-12-23T23:24:13.297000+00:00",
+   "CVE-2026-154691 — Open WebUI: A crafted chat link can run script in a signed-in user's session via a prompt input variable",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154691",
+   "CVE-2026-154691"
   ],
   [
-   "2026-12-22T20:03:56.324000+00:00",
-   "CVE-2026-158190 — Exploit-intelligence/exploit-intelligence-operator-controller-rhel9: exploit-iq-operator: potential privilege escalatio…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158190",
-   "CVE-2026-158190"
+   "2026-12-23T23:21:41.359000+00:00",
+   "CVE-2026-154690 — Open WebUI: Users denied Channels still receive messages on new Socket.IO connections",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154690",
+   "CVE-2026-154690"
   ],
   [
-   "2026-12-21T18:44:46.408000+00:00",
-   "CVE-2026-155759 — AngularJS XSS via SCE resource URL wildcard userinfo bypass",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155759",
-   "CVE-2026-155759"
+   "2026-12-23T23:20:03.253000+00:00",
+   "CVE-2026-154676 — Open WebUI: Channel members can impersonate webhooks through client-supplied message metadata",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154676",
+   "CVE-2026-154676"
   ],
   [
-   "2026-12-17T11:33:49.992000+00:00",
-   "CVE-2026-18410 — Qemu-kvm: ccid: guest-triggerable assertion abort via rapid commands",
-   "https://vulnerability.circl.lu/vuln/cve-2026-18410",
-   "CVE-2026-18410"
-  ],
-  [
-   "2026-12-17T11:33:49.677000+00:00",
-   "CVE-2026-16457 — Qemu-kvm: virtio: malformed packed descriptor livelocks device at 100% host cpu",
-   "https://vulnerability.circl.lu/vuln/cve-2026-16457",
-   "CVE-2026-16457"
-  ],
-  [
-   "2026-12-15T18:51:15.581000+00:00",
-   "CVE-2026-61405 — Qemu-kvm: uefi-vars host memory exhaustion via unaccounted variable policy entries",
-   "https://vulnerability.circl.lu/vuln/cve-2026-61405",
-   "CVE-2026-61405"
+   "2026-12-23T23:17:15.824000+00:00",
+   "CVE-2026-154675 — Open WebUI: Collaborative document updates can cancel another user's chat response",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154675",
+   "CVE-2026-154675"
   ]
  ],
  "red": [
+  [
+   "2026-12-24T00:24:19+00:00",
+   "RHSA-2026:122538: Important: Release of OpenShift Serverless Logic 1.39.1 security update & enhancements",
+   "https://access.redhat.com/errata/RHSA-2026:122538",
+   ""
+  ],
+  [
+   "2026-12-23T23:51:25+00:00",
+   "RHSA-2026:122505: Important: Release of OpenShift Serverless Logic 1.38.1 security update & enhancements",
+   "https://access.redhat.com/errata/RHSA-2026:122505",
+   ""
+  ],
+  [
+   "2026-12-23T21:18:15+00:00",
+   "RHSA-2026:122503: Important: Release of OpenShift Serverless Logic 1.37.3 security update & enhancements",
+   "https://access.redhat.com/errata/RHSA-2026:122503",
+   ""
+  ],
   [
    "2026-12-23T16:14:58+00:00",
    "RHSA-2026:122207: Important: kpatch-patch-5_14_0-741_27_1 security update",
@@ -4163,27 +4169,21 @@
    "RHSA-2026:121643: Important: dbus security update",
    "https://access.redhat.com/errata/RHSA-2026:121643",
    ""
-  ],
-  [
-   "2026-12-22T18:16:13+00:00",
-   "RHSA-2026:121644: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121644",
-   ""
-  ],
-  [
-   "2026-12-22T18:06:38+00:00",
-   "RHSA-2026:121642: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121642",
-   ""
-  ],
-  [
-   "2026-12-22T18:03:28+00:00",
-   "RHSA-2026:121626: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121626",
-   ""
   ]
  ],
  "usn": [
+  [
+   "2026-12-23T21:12:00+00:00",
+   "USN-9923-1: GNU C Library vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9923-1",
+   "CVE-2026-146837 CVE-2026-146838 CVE-2026-148716"
+  ],
+  [
+   "2026-12-23T19:57:09+00:00",
+   "USN-9916-1: libheif regression",
+   "https://ubuntu.com/security/notices/USN-9916-1",
+   "CVE-2024-25269 CVE-2025-68431"
+  ],
   [
    "2026-12-23T19:55:16+00:00",
    "USN-9905-1: Linux kernel (Xilinx) vulnerabilities",
@@ -4231,21 +4231,15 @@
    "USN-9912-1: Linux kernel (Xilinx ZynqMP) vulnerabilities",
    "https://ubuntu.com/security/notices/USN-9912-1",
    "CVE-2022-1205 CVE-2023-4133"
-  ],
-  [
-   "2026-12-23T16:10:37+00:00",
-   "USN-9915-1: Linux kernel vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9915-1",
-   "CVE-2022-1205 CVE-2025-38604 CVE-2025-38697 CVE-2026-100081 CVE-2026-139281 CVE-2026-68121 CVE-2026-99362"
-  ],
-  [
-   "2026-12-23T16:10:04+00:00",
-   "USN-9914-1: Linux kernel vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9914-1",
-   "CVE-2022-1205 CVE-2025-38604 CVE-2025-38697 CVE-2026-100041 CVE-2026-100081 CVE-2026-139281 CVE-2026-146224 CVE-2026-146225 CVE-2026-146227 CVE-2026-68121 CVE-2026-99362"
   ]
  ],
  "deb": [
+  [
+   "2026-12-23T12:00:00+00:00",
+   "DSA-6731-1 spip - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00655.html",
+   ""
+  ],
   [
    "2026-12-23T12:00:00+00:00",
    "DSA-6727-2 sudo - regression update",
@@ -4418,12 +4412,6 @@
    "2026-12-10T12:00:00+00:00",
    "DSA-6703-1 emacs - security update",
    "https://lists.debian.org/debian-security-announce/2026/msg00626.html",
-   ""
-  ],
-  [
-   "2026-12-10T12:00:00+00:00",
-   "DSA-6702-1 tryton-server - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00625.html",
    ""
   ]
  ],
