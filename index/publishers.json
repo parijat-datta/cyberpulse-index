@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0325",
-   "CVE-2026-0325"
+   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "CVE-2026-0328"
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
-   "https://security.paloaltonetworks.com/CVE-2026-0324",
-   "CVE-2026-0324"
+   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "CVE-2026-0325"
   ]
  ],
  "uk": [
@@ -3019,6 +3019,18 @@
  ],
  "jvn": [
   [
+   "2026-12-24T06:30:00+00:00",
+   "Multiple vulnerabilities in Movable Type",
+   "https://jvn.jp/en/jp/JVN87281170/",
+   ""
+  ],
+  [
+   "2026-12-24T03:00:00+00:00",
+   "Smartphone application \"ASTEMPO SMART plus\" vulnerable to insufficiently protected credentials",
+   "https://jvn.jp/en/jp/JVN57662308/",
+   ""
+  ],
+  [
    "2026-12-23T05:00:00+00:00",
    "GROWI vulnerable to information disclosure",
    "https://jvn.jp/en/jp/JVN29322985/",
@@ -3040,12 +3052,6 @@
    "2026-12-23T03:00:00+00:00",
    "Multiple vulnerabilities in WordPress plugin \"Ninja Forms\"",
    "https://jvn.jp/en/jp/JVN15964389/",
-   ""
-  ],
-  [
-   "2026-12-22T09:00:00+00:00",
-   "Multiple vulnerabilities in Movable Type",
-   "https://jvn.jp/en/jp/JVN87281170/",
    ""
   ],
   [
@@ -3130,12 +3136,6 @@
    "2026-12-10T04:00:15+00:00",
    "KEYENCE KV STUDIO and KV REPLAY VIEWER vulnerable to use-after-free",
    "https://jvn.jp/en/vu/JVNVU90818181/",
-   ""
-  ],
-  [
-   "2026-12-10T04:00:00+00:00",
-   "Multiple vulnerabilities in KEYENCE VT STUDIO",
-   "https://jvn.jp/en/vu/JVNVU96566295/",
    ""
   ]
  ],
@@ -3941,52 +3941,46 @@
  ],
  "cir": [
   [
-   "2026-12-23T23:30:05.988000+00:00",
-   "CVE-2026-154694 — Open WebUI: Users keep reading and editing notes after Notes is disabled via live collaboration connection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154694",
-   "CVE-2026-154694"
+   "2026-12-24T06:22:44.806000+00:00",
+   "CVE-2026-154842",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154842",
+   "CVE-2026-154842"
   ],
   [
-   "2026-12-23T23:29:11.357000+00:00",
-   "CVE-2026-108393 — dd-plist: Excessive memory allocation and integer overflow in binary property list parser",
-   "https://vulnerability.circl.lu/vuln/cve-2026-108393",
-   "CVE-2026-108393"
+   "2026-12-24T05:28:08.123000+00:00",
+   "CVE-2026-159231",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159231",
+   "CVE-2026-159231"
   ],
   [
-   "2026-12-23T23:27:48.515000+00:00",
-   "CVE-2026-154693 — Open WebUI: Removed group-channel members can regain access when channel actions recreate membership",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154693",
-   "CVE-2026-154693"
+   "2026-12-24T05:15:28.037000+00:00",
+   "CVE-2026-149253",
+   "https://vulnerability.circl.lu/vuln/cve-2026-149253",
+   "CVE-2026-149253"
   ],
   [
-   "2026-12-23T23:26:04.056000+00:00",
-   "CVE-2026-154692 — Open WebUI: Chat owner can rewrite a collaborator's message under the collaborator's name via message updates",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154692",
-   "CVE-2026-154692"
+   "2026-12-23T20:31:32.083000+00:00",
+   "CVE-2026-107344 — Power System Out-of-bounds Write",
+   "https://vulnerability.circl.lu/vuln/cve-2026-107344",
+   "CVE-2026-107344"
   ],
   [
-   "2026-12-23T23:24:13.297000+00:00",
-   "CVE-2026-154691 — Open WebUI: A crafted chat link can run script in a signed-in user's session via a prompt input variable",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154691",
-   "CVE-2026-154691"
+   "2026-12-23T16:22:27.632000+00:00",
+   "CVE-2026-155573 — Joomla Extension - yootheme.com - Disclosure of access-restricted article content via Content field in YOOtheme Pro 5.0…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-155573",
+   "CVE-2026-155573"
   ],
   [
-   "2026-12-23T23:21:41.359000+00:00",
-   "CVE-2026-154690 — Open WebUI: Users denied Channels still receive messages on new Socket.IO connections",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154690",
-   "CVE-2026-154690"
+   "2026-12-12T19:03:01.794000+00:00",
+   "CVE-2026-128884 — Cert-manager/cert-manager-operator-rhel9: cert-manager-operator: potential privilege escalation due to olmv0 rbac role…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128884",
+   "CVE-2026-128884"
   ],
   [
-   "2026-12-23T23:20:03.253000+00:00",
-   "CVE-2026-154676 — Open WebUI: Channel members can impersonate webhooks through client-supplied message metadata",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154676",
-   "CVE-2026-154676"
-  ],
-  [
-   "2026-12-23T23:17:15.824000+00:00",
-   "CVE-2026-154675 — Open WebUI: Collaborative document updates can cancel another user's chat response",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154675",
-   "CVE-2026-154675"
+   "2026-12-05T16:00:35.620000+00:00",
+   "CVE-2026-137989 — WordPress SpeedyCache plugin < 1.4.4 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-137989",
+   "CVE-2026-137989"
   ]
  ],
  "red": [
