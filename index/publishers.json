@@ -1699,6 +1699,12 @@
  ],
  "ten": [
   [
+   "2026-12-25T04:49:21+00:00",
+   "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+   "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+   ""
+  ],
+  [
    "2026-12-23T14:00:00+00:00",
    "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway",
    "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway",
@@ -1750,12 +1756,6 @@
    "2026-12-14T23:40:00+00:00",
    "White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",
    "https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management",
-   ""
-  ],
-  [
-   "2026-12-11T14:00:00+00:00",
-   "How critical infrastructure organizations can withstand, contain, and recover from AI-based threats",
-   "https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa",
    ""
   ]
  ],
@@ -3025,6 +3025,18 @@
  ],
  "jvn": [
   [
+   "2026-12-25T03:00:00+00:00",
+   "JPKI利用者ソフト for Android vulnerable to permissive list of allowed inputs",
+   "https://jvn.jp/en/jp/JVN42431444/",
+   ""
+  ],
+  [
+   "2026-12-25T01:00:00+00:00",
+   "Sleipnir Mobile for iPhone / iPad vulnerable to user interface misrepresentation of critical information",
+   "https://jvn.jp/en/vu/JVNVU92356658/",
+   ""
+  ],
+  [
    "2026-12-24T06:30:00+00:00",
    "Multiple vulnerabilities in Movable Type",
    "https://jvn.jp/en/jp/JVN87281170/",
@@ -3130,18 +3142,6 @@
    "2026-12-11T04:00:00+00:00",
    "Toshiba Tec MFPs (multifunction printers) vulnerable to insecure default settings",
    "https://jvn.jp/en/vu/JVNVU95465400/",
-   ""
-  ],
-  [
-   "2026-12-11T03:00:00+00:00",
-   "GROWI vulnerable to missing authorization",
-   "https://jvn.jp/en/jp/JVN08613919/",
-   ""
-  ],
-  [
-   "2026-12-10T04:00:15+00:00",
-   "KEYENCE KV STUDIO and KV REPLAY VIEWER vulnerable to use-after-free",
-   "https://jvn.jp/en/vu/JVNVU90818181/",
    ""
   ]
  ],
@@ -3959,52 +3959,64 @@
  ],
  "cir": [
   [
-   "2026-12-24T23:30:14.211000+00:00",
-   "CVE-2026-159332 — gastownhall beads BD Serve HTTP Settings Surface workspaceconfig.go ValidateSettingWrite cleartext storage",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159332",
-   "CVE-2026-159332"
+   "2026-12-25T06:30:33.024000+00:00",
+   "CVE-2026-158624 — Improper Input Validation in UX4G Context Alert Component",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158624",
+   "CVE-2026-158624"
   ],
   [
-   "2026-12-24T23:15:13.106000+00:00",
-   "CVE-2026-159331 — Securo-Finance Securo JWT Authentication config.py hard-coded key",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159331",
-   "CVE-2026-159331"
+   "2026-12-25T06:30:08.300000+00:00",
+   "CVE-2026-159363 — OpenAirInterface oai-cn5g-amf AMF SBI N1N2MessageCollectionDocumentApiImpl.cpp n1_n2_message_transfer uncaught exception",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159363",
+   "CVE-2026-159363"
   ],
   [
-   "2026-12-24T23:00:16.986000+00:00",
-   "CVE-2026-159330 — sheredom json.h json_write_get_number_size json_write_number out-of-bounds write",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159330",
-   "CVE-2026-159330"
+   "2026-12-25T06:24:06.858000+00:00",
+   "CVE-2026-158623 — DOM-Based Cross-Site Scripting in UX4G Search, Dropdown and Combobox Components",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158623",
+   "CVE-2026-158623"
   ],
   [
-   "2026-12-24T22:45:09.408000+00:00",
-   "CVE-2026-159329 — OSGeo GDAL netCDF Driver netcdfdataset.cpp CloneVariableContent stack-based overflow",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159329",
-   "CVE-2026-159329"
+   "2026-12-25T06:21:04.281000+00:00",
+   "CVE-2026-158622 — Cross-Site Scripting in UX4G Popover Components",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158622",
+   "CVE-2026-158622"
   ],
   [
-   "2026-12-24T22:34:02.559000+00:00",
-   "CVE-2026-159651",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159651",
-   "CVE-2026-159651"
+   "2026-12-25T06:17:12.967000+00:00",
+   "CVE-2026-158621 — DOM-Based Cross-Site Scripting in UX4G Context Alert Component",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158621",
+   "CVE-2026-158621"
   ],
   [
-   "2026-12-24T22:30:08.556000+00:00",
-   "CVE-2026-159296 — Linksys MR7350 Web Server lighttpd-rainier-conf.lua resource consumption",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159296",
-   "CVE-2026-159296"
+   "2026-12-25T06:15:09.464000+00:00",
+   "CVE-2026-159360 — GuMengYu music-you Local API Server information exposure",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159360",
+   "CVE-2026-159360"
   ],
   [
-   "2026-12-24T22:19:09.751000+00:00",
-   "CVE-2026-152901",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152901",
-   "CVE-2026-152901"
+   "2026-12-25T06:12:35.486000+00:00",
+   "CVE-2026-158620 — DOM-Based Cross-Site Scripting in UX4G Select Component",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158620",
+   "CVE-2026-158620"
   ],
   [
-   "2026-12-24T22:15:35.026000+00:00",
-   "CVE-2026-159612 — Ops Manager Backup API Returns Backing-Store Credentials in Cleartext to Global Read-Only Users",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159612",
-   "CVE-2026-159612"
+   "2026-12-25T06:00:12.310000+00:00",
+   "CVE-2026-159359 — GuMengYu music-you Local API Server api server-side request forgery",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159359",
+   "CVE-2026-159359"
+  ],
+  [
+   "2026-12-25T06:00:09.871000+00:00",
+   "CVE-2026-155922 — WP Database Backup < 7.18 - Admin+ Network Database Disclosure and Deletion on Multisite",
+   "https://vulnerability.circl.lu/vuln/cve-2026-155922",
+   "CVE-2026-155922"
+  ],
+  [
+   "2026-12-25T06:00:09.594000+00:00",
+   "CVE-2026-152202 — Kadence Blocks < 3.9.5 - Editor+ Stored XSS via Advanced Form Messages",
+   "https://vulnerability.circl.lu/vuln/cve-2026-152202",
+   "CVE-2026-152202"
   ]
  ],
  "red": [
