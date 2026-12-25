@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0325",
-   "CVE-2026-0325"
+   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "CVE-2026-0328"
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
-   "https://security.paloaltonetworks.com/CVE-2026-0324",
-   "CVE-2026-0324"
+   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "CVE-2026-0325"
   ]
  ],
  "uk": [
@@ -3959,64 +3959,52 @@
  ],
  "cir": [
   [
-   "2026-12-25T14:16:08.552000+00:00",
-   "CVE-2026-155565 — Private Key Disclosure and Unauthorized Root Certificate Installation in TÜBİTAK BİLGEM's Pardus Certificate Manager",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155565",
-   "CVE-2026-155565"
+   "2026-12-25T17:50:52.557000+00:00",
+   "CVE-2026-159726 — WordPress Groundhogg plugin < 4.14.4 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159726",
+   "CVE-2026-159726"
   ],
   [
-   "2026-12-25T14:12:38.838000+00:00",
-   "CVE-2026-146950 — TOCTOU Race Condition Leading to Unauthorized CA Installatio in TÜBİTAK BİLGEM's Pardus Certificate Manager",
-   "https://vulnerability.circl.lu/vuln/cve-2026-146950",
-   "CVE-2026-146950"
+   "2026-12-25T17:49:57.358000+00:00",
+   "CVE-2026-159724 — WordPress Groundhogg plugin < 4.14.4 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159724",
+   "CVE-2026-159724"
   ],
   [
-   "2026-12-25T14:00:42.486000+00:00",
-   "CVE-2026-152578 — WordPress Webba Booking plugin < 6.5.14 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152578",
-   "CVE-2026-152578"
+   "2026-12-25T17:14:22.010000+00:00",
+   "CVE-2026-160039",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160039",
+   "CVE-2026-160039"
   ],
   [
-   "2026-12-25T14:00:42.435000+00:00",
-   "CVE-2026-152580 — WordPress Appointment Hour Booking plugin < 1.6.18 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152580",
-   "CVE-2026-152580"
+   "2026-12-25T15:31:10.995000+00:00",
+   "CVE-2026-160020 — ai-jail 3.8.0 before 3.10.2 Sandbox Escape via --protect-git-metadata Bypass",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160020",
+   "CVE-2026-160020"
   ],
   [
-   "2026-12-25T14:00:42.154000+00:00",
-   "CVE-2026-157142 — WordPress Automatic Domain Changer plugin < 3.0.2 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157142",
-   "CVE-2026-157142"
+   "2026-12-25T15:31:09.920000+00:00",
+   "CVE-2026-160021 — Taskosaur before 0.1.4 Cross-Tenant Task Takeover via Jira Sync",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160021",
+   "CVE-2026-160021"
   ],
   [
-   "2026-12-25T14:00:42.148000+00:00",
-   "CVE-2026-158754 — WordPress Ultimate Post Kit plugin < 4.6.9 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158754",
-   "CVE-2026-158754"
+   "2026-12-25T15:31:08.820000+00:00",
+   "CVE-2026-160022 — Taskosaur before 0.1.4 Cross-Tenant Authorization Bypass via organizationId in RolesGuard",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160022",
+   "CVE-2026-160022"
   ],
   [
-   "2026-12-25T14:00:41.791000+00:00",
-   "CVE-2026-152561 — WordPress Flexible Subscriptions plugin < 1.8.15 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152561",
-   "CVE-2026-152561"
+   "2026-12-25T15:31:07.773000+00:00",
+   "CVE-2026-160023 — Magnitude CLI before 0.1.4 Permissive CORS Policy via null Origin in ACN Service",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160023",
+   "CVE-2026-160023"
   ],
   [
-   "2026-12-25T14:00:41.660000+00:00",
-   "CVE-2026-157189 — WordPress Conversios.io plugin < 7.2.31 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157189",
-   "CVE-2026-157189"
-  ],
-  [
-   "2026-12-25T14:00:41.504000+00:00",
-   "CVE-2026-157153 — WordPress LeadConnector plugin < 4.0.10 - Cross Site Request Forgery (CSRF) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157153",
-   "CVE-2026-157153"
-  ],
-  [
-   "2026-12-25T14:00:41.371000+00:00",
-   "CVE-2026-157138 — WordPress RomethemeForm For Elementor plugin < 1.3.0 - Broken Access Control vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157138",
-   "CVE-2026-157138"
+   "2026-12-24T22:34:02.559000+00:00",
+   "CVE-2026-159651",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159651",
+   "CVE-2026-159651"
   ]
  ],
  "red": [
