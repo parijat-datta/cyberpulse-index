@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0328",
-   "CVE-2026-0328"
-  ],
-  [
-   "2026-11-11T17:00:00+00:00",
    "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
    "https://security.paloaltonetworks.com/CVE-2026-0325",
    "CVE-2026-0325"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0324",
+   "CVE-2026-0324"
   ]
  ],
  "uk": [
@@ -1603,6 +1603,12 @@
  ],
  "isc": [
   [
+   "2026-12-25T10:15:10+00:00",
+   "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "https://isc.sans.edu/diary/rss/33654",
+   ""
+  ],
+  [
    "2026-12-23T08:24:03+00:00",
    "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
    "https://isc.sans.edu/diary/rss/33650",
@@ -1655,12 +1661,6 @@
    "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
    "https://isc.sans.edu/diary/rss/33596",
    ""
-  ],
-  [
-   "2026-12-17T02:55:12+00:00",
-   "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-   "https://isc.sans.edu/diary/rss/33634",
-   ""
   ]
  ],
  "dfir": [
@@ -1698,6 +1698,12 @@
   ]
  ],
  "ten": [
+  [
+   "2026-12-25T08:58:32+00:00",
+   "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+   "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
+   "CVE-2026-159651"
+  ],
   [
    "2026-12-25T04:49:21+00:00",
    "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
@@ -1750,12 +1756,6 @@
    "2026-12-15T21:48:28+00:00",
    "Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs",
    "https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves",
-   ""
-  ],
-  [
-   "2026-12-14T23:40:00+00:00",
-   "White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",
-   "https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management",
    ""
   ]
  ],
@@ -3959,64 +3959,64 @@
  ],
  "cir": [
   [
-   "2026-12-25T06:30:33.024000+00:00",
-   "CVE-2026-158624 — Improper Input Validation in UX4G Context Alert Component",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158624",
-   "CVE-2026-158624"
+   "2026-12-25T14:16:08.552000+00:00",
+   "CVE-2026-155565 — Private Key Disclosure and Unauthorized Root Certificate Installation in TÜBİTAK BİLGEM's Pardus Certificate Manager",
+   "https://vulnerability.circl.lu/vuln/cve-2026-155565",
+   "CVE-2026-155565"
   ],
   [
-   "2026-12-25T06:30:08.300000+00:00",
-   "CVE-2026-159363 — OpenAirInterface oai-cn5g-amf AMF SBI N1N2MessageCollectionDocumentApiImpl.cpp n1_n2_message_transfer uncaught exception",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159363",
-   "CVE-2026-159363"
+   "2026-12-25T14:12:38.838000+00:00",
+   "CVE-2026-146950 — TOCTOU Race Condition Leading to Unauthorized CA Installatio in TÜBİTAK BİLGEM's Pardus Certificate Manager",
+   "https://vulnerability.circl.lu/vuln/cve-2026-146950",
+   "CVE-2026-146950"
   ],
   [
-   "2026-12-25T06:24:06.858000+00:00",
-   "CVE-2026-158623 — DOM-Based Cross-Site Scripting in UX4G Search, Dropdown and Combobox Components",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158623",
-   "CVE-2026-158623"
+   "2026-12-25T14:00:42.486000+00:00",
+   "CVE-2026-152578 — WordPress Webba Booking plugin < 6.5.14 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-152578",
+   "CVE-2026-152578"
   ],
   [
-   "2026-12-25T06:21:04.281000+00:00",
-   "CVE-2026-158622 — Cross-Site Scripting in UX4G Popover Components",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158622",
-   "CVE-2026-158622"
+   "2026-12-25T14:00:42.435000+00:00",
+   "CVE-2026-152580 — WordPress Appointment Hour Booking plugin < 1.6.18 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-152580",
+   "CVE-2026-152580"
   ],
   [
-   "2026-12-25T06:17:12.967000+00:00",
-   "CVE-2026-158621 — DOM-Based Cross-Site Scripting in UX4G Context Alert Component",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158621",
-   "CVE-2026-158621"
+   "2026-12-25T14:00:42.154000+00:00",
+   "CVE-2026-157142 — WordPress Automatic Domain Changer plugin < 3.0.2 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157142",
+   "CVE-2026-157142"
   ],
   [
-   "2026-12-25T06:15:09.464000+00:00",
-   "CVE-2026-159360 — GuMengYu music-you Local API Server information exposure",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159360",
-   "CVE-2026-159360"
+   "2026-12-25T14:00:42.148000+00:00",
+   "CVE-2026-158754 — WordPress Ultimate Post Kit plugin < 4.6.9 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158754",
+   "CVE-2026-158754"
   ],
   [
-   "2026-12-25T06:12:35.486000+00:00",
-   "CVE-2026-158620 — DOM-Based Cross-Site Scripting in UX4G Select Component",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158620",
-   "CVE-2026-158620"
+   "2026-12-25T14:00:41.791000+00:00",
+   "CVE-2026-152561 — WordPress Flexible Subscriptions plugin < 1.8.15 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-152561",
+   "CVE-2026-152561"
   ],
   [
-   "2026-12-25T06:00:12.310000+00:00",
-   "CVE-2026-159359 — GuMengYu music-you Local API Server api server-side request forgery",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159359",
-   "CVE-2026-159359"
+   "2026-12-25T14:00:41.660000+00:00",
+   "CVE-2026-157189 — WordPress Conversios.io plugin < 7.2.31 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157189",
+   "CVE-2026-157189"
   ],
   [
-   "2026-12-25T06:00:09.871000+00:00",
-   "CVE-2026-155922 — WP Database Backup < 7.18 - Admin+ Network Database Disclosure and Deletion on Multisite",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155922",
-   "CVE-2026-155922"
+   "2026-12-25T14:00:41.504000+00:00",
+   "CVE-2026-157153 — WordPress LeadConnector plugin < 4.0.10 - Cross Site Request Forgery (CSRF) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157153",
+   "CVE-2026-157153"
   ],
   [
-   "2026-12-25T06:00:09.594000+00:00",
-   "CVE-2026-152202 — Kadence Blocks < 3.9.5 - Editor+ Stored XSS via Advanced Form Messages",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152202",
-   "CVE-2026-152202"
+   "2026-12-25T14:00:41.371000+00:00",
+   "CVE-2026-157138 — WordPress RomethemeForm For Elementor plugin < 1.3.0 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157138",
+   "CVE-2026-157138"
   ]
  ],
  "red": [
@@ -4203,6 +4203,12 @@
  ],
  "usn": [
   [
+   "2026-12-25T10:15:48+00:00",
+   "USN-9926-1: Anacron vulnerability",
+   "https://ubuntu.com/security/notices/USN-9926-1",
+   ""
+  ],
+  [
    "2026-12-24T17:04:24+00:00",
    "USN-9925-1: Expat vulnerability",
    "https://ubuntu.com/security/notices/USN-9925-1",
@@ -4255,12 +4261,6 @@
    "USN-9920-1: Linux kernel vulnerabilities",
    "https://ubuntu.com/security/notices/USN-9920-1",
    "CVE-2022-49349 CVE-2026-139281 CVE-2026-68121 CVE-2026-99362"
-  ],
-  [
-   "2026-12-23T18:07:07+00:00",
-   "USN-9919-1: Linux kernel (Azure) vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9919-1",
-   "CVE-2025-39743 CVE-2026-100081 CVE-2026-139281 CVE-2026-68121 CVE-2026-74350 CVE-2026-99362"
   ]
  ],
  "deb": [
