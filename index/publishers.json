@@ -3959,64 +3959,52 @@
  ],
  "cir": [
   [
-   "2026-12-24T19:29:32.225000+00:00",
-   "CVE-2026-159595 — Bluez: bluez: sdp_gen_record_pdu()` two-pass sdp record serializer heap-based buffer overflow",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159595",
-   "CVE-2026-159595"
+   "2026-12-24T23:30:14.211000+00:00",
+   "CVE-2026-159332 — gastownhall beads BD Serve HTTP Settings Surface workspaceconfig.go ValidateSettingWrite cleartext storage",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159332",
+   "CVE-2026-159332"
   ],
   [
-   "2026-12-24T19:15:09.527000+00:00",
-   "CVE-2026-159275 — bwyxy xy-service-out Blog Dispatch Platform AbstractTemplateDispatchAdapter.java testConnection server-side request for…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159275",
-   "CVE-2026-159275"
+   "2026-12-24T23:15:13.106000+00:00",
+   "CVE-2026-159331 — Securo-Finance Securo JWT Authentication config.py hard-coded key",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159331",
+   "CVE-2026-159331"
   ],
   [
-   "2026-12-24T19:14:24.856000+00:00",
-   "CVE-2026-159594 — Bluez: bluez: heap buffer overflow in `encode_pdu()` via integer overflow",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159594",
-   "CVE-2026-159594"
+   "2026-12-24T23:00:16.986000+00:00",
+   "CVE-2026-159330 — sheredom json.h json_write_get_number_size json_write_number out-of-bounds write",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159330",
+   "CVE-2026-159330"
   ],
   [
-   "2026-12-24T19:13:41.878000+00:00",
-   "CVE-2026-159600 — Cross-project data read via unscoped feedback-ID lookup in Performance Advisor",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159600",
-   "CVE-2026-159600"
+   "2026-12-24T22:45:09.408000+00:00",
+   "CVE-2026-159329 — OSGeo GDAL netCDF Driver netcdfdataset.cpp CloneVariableContent stack-based overflow",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159329",
+   "CVE-2026-159329"
   ],
   [
-   "2026-12-22T16:30:10.424000+00:00",
-   "CVE-2026-156914 — Edimax BR-6428nS goform formUploadConfig out-of-bounds",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156914",
-   "CVE-2026-156914"
+   "2026-12-24T22:34:02.559000+00:00",
+   "CVE-2026-159651",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159651",
+   "CVE-2026-159651"
   ],
   [
-   "2026-12-22T16:14:44.542000+00:00",
-   "CVE-2026-7369 — PHP HR 13.7.9 Unrestricted File Upload via Profile Picture",
-   "https://vulnerability.circl.lu/vuln/cve-2026-7369",
-   "CVE-2026-7369"
+   "2026-12-24T22:30:08.556000+00:00",
+   "CVE-2026-159296 — Linksys MR7350 Web Server lighttpd-rainier-conf.lua resource consumption",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159296",
+   "CVE-2026-159296"
   ],
   [
-   "2026-12-22T15:33:21.063000+00:00",
-   "CVE-2026-157914 — Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 Unauthenticated RCE via Admin.cfc invoke()",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157914",
-   "CVE-2026-157914"
+   "2026-12-24T22:19:09.751000+00:00",
+   "CVE-2026-152901",
+   "https://vulnerability.circl.lu/vuln/cve-2026-152901",
+   "CVE-2026-152901"
   ],
   [
-   "2026-12-19T20:42:42.990000+00:00",
-   "CVE-2026-156000 — Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac ro…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156000",
-   "CVE-2026-156000"
-  ],
-  [
-   "2026-12-18T05:06:50.904000+00:00",
-   "CVE-2026-155448",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155448",
-   "CVE-2026-155448"
-  ],
-  [
-   "2026-12-15T16:05:41.170000+00:00",
-   "CVE-2026-152213 — Openshift-serverless-1/logic-rhel9-operator: kogito-serverless-operator: potential privilege escalation due to olmv0 rb…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152213",
-   "CVE-2026-152213"
+   "2026-12-24T22:15:35.026000+00:00",
+   "CVE-2026-159612 — Ops Manager Backup API Returns Backing-Store Credentials in Cleartext to Global Read-Only Users",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159612",
+   "CVE-2026-159612"
   ]
  ],
  "red": [
