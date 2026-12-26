@@ -2915,12 +2915,6 @@
    "Cisco Catalyst SD-WAN Manager -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
    "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-catalyst-sd-wan-manager-tuotteessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
    ""
-  ],
-  [
-   "2026-09-27T17:21:12+00:00",
-   "Citrix Netscaler ADC & Gateway -tuotteissa useita kriittisiä haavoittuvuuksia",
-   "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/citrix-netscaler-adc-gateway-tuotteissa-useita-kriittisia-haavoittuvuuksia?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
-   ""
   ]
  ],
  "at2": [
@@ -2977,12 +2971,6 @@
    "Weitere kritische Sicherheitslücke in Citrix NetScaler ADC und NetScaler Gateway - Updates verfügbar",
    "https://www.cert.at/de/warnungen/2026/10/weitere-kritische-sicherheitslucke-in-citrix-netscaler-adc-und-netscaler-gateway-updates-verfugbar",
    "CVE-2026-107406 CVE-2026-88771 CVE-2026-88778 CVE-2026-88779"
-  ],
-  [
-   "2026-09-27T15:56:07+00:00",
-   "Kritische Sicherheitslücken in Citrix NetScaler ADC und NetScaler Gateway - aktiv ausgenutzt - Updates verfügbar",
-   "https://www.cert.at/de/warnungen/2026/9/kritische-sicherheitslucken-in-citrix-netscaler-adc-und-netscaler-gateway-aktiv-ausgenutzt-updates-verfugbar",
-   "CVE-2026-88771 CVE-2026-88772 CVE-2026-88773 CVE-2026-88774 CVE-2026-88775 CVE-2026-88776 CVE-2026-88777 CVE-2026-88778"
   ]
  ],
  "jp": [
@@ -3959,52 +3947,52 @@
  ],
  "cir": [
   [
-   "2026-12-26T11:21:32.134000+00:00",
-   "CVE-2026-160191 — Use of Hard-coded Cryptographic Keys in Apinizer API Gateway Manager",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160191",
-   "CVE-2026-160191"
+   "2026-12-26T17:24:13.408000+00:00",
+   "CVE-2026-156691 — Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156691",
+   "CVE-2026-156691"
   ],
   [
-   "2026-12-26T11:18:27.470000+00:00",
-   "CVE-2026-160190 — Missing Authentication for Critical Functions in Apinizer API Gateway Cache Module",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160190",
-   "CVE-2026-160190"
+   "2026-12-26T17:20:21.391000+00:00",
+   "CVE-2026-156685 — Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156685",
+   "CVE-2026-156685"
   ],
   [
-   "2026-12-26T11:14:56.540000+00:00",
-   "CVE-2026-160189 — Improper Authentication in Apinizer API Gateway",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160189",
-   "CVE-2026-160189"
+   "2026-12-26T17:18:48.727000+00:00",
+   "CVE-2026-156687 — Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156687",
+   "CVE-2026-156687"
   ],
   [
-   "2026-12-26T11:00:55.324000+00:00",
-   "CVE-2026-157195 — WordPress UsersWP plugin < 1.2.88 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157195",
-   "CVE-2026-157195"
+   "2026-12-26T17:09:40.919000+00:00",
+   "CVE-2026-156686 — Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156686",
+   "CVE-2026-156686"
   ],
   [
-   "2026-12-26T11:00:54.997000+00:00",
-   "CVE-2026-159303 — WordPress WP Travel plugin < 12.2.3 - Broken Access Control vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159303",
-   "CVE-2026-159303"
+   "2026-12-26T17:06:48.170000+00:00",
+   "CVE-2026-156690 — Joomla Extension - joomsky.com - User enumeration through the user detail check in JS Jobs extension 1.5.9-1.5.9",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156690",
+   "CVE-2026-156690"
   ],
   [
-   "2026-12-26T03:23:19.655000+00:00",
-   "CVE-2026-160132 — css-select through 7.0.0 Denial of Service via General Sibling Combinator",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160132",
-   "CVE-2026-160132"
+   "2026-12-26T17:06:18.816000+00:00",
+   "CVE-2026-156699 — Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman e…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156699",
+   "CVE-2026-156699"
   ],
   [
-   "2026-12-10T15:49:47.032000+00:00",
-   "CVE-2026-149511 — Meteroid before 2.3.0 Authorization Bypass via Portal Confirm Payment Handlers",
-   "https://vulnerability.circl.lu/vuln/cve-2026-149511",
-   "CVE-2026-149511"
+   "2026-12-26T17:05:40.224000+00:00",
+   "CVE-2026-156688 — Joomla Extension - joomsky.com - Reflected XSS in the job list in JS Jobs extension 1.4.8-1.5.9",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156688",
+   "CVE-2026-156688"
   ],
   [
-   "2026-12-04T01:08:42.162000+00:00",
-   "CVE-2026-144598 — Homebox 0.22.0-rc.2 through 0.27.1 Account Takeover via OIDC Login",
-   "https://vulnerability.circl.lu/vuln/cve-2026-144598",
-   "CVE-2026-144598"
+   "2026-12-26T16:04:36.933000+00:00",
+   "CVE-2026-156693 — Joomla Extension - hunyadi.info.hu - Path traversal in gallery folder handling in sigplus extension 1.0.0-1.5.0.309",
+   "https://vulnerability.circl.lu/vuln/cve-2026-156693",
+   "CVE-2026-156693"
   ]
  ],
  "red": [
@@ -4024,66 +4012,6 @@
    "2026-12-23T21:18:15+00:00",
    "RHSA-2026:122503: Important: Release of OpenShift Serverless Logic 1.37.3 security update & enhancements",
    "https://access.redhat.com/errata/RHSA-2026:122503",
-   ""
-  ],
-  [
-   "2026-12-23T16:14:58+00:00",
-   "RHSA-2026:122207: Important: kpatch-patch-5_14_0-741_27_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122207",
-   ""
-  ],
-  [
-   "2026-12-23T16:10:58+00:00",
-   "RHSA-2026:122204: Important: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122204",
-   ""
-  ],
-  [
-   "2026-12-23T16:09:03+00:00",
-   "RHSA-2026:122205: Important: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122205",
-   ""
-  ],
-  [
-   "2026-12-23T16:04:13+00:00",
-   "RHSA-2026:122208: Important: kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122208",
-   ""
-  ],
-  [
-   "2026-12-23T16:00:08+00:00",
-   "RHSA-2026:122202: Important: kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122202",
-   ""
-  ],
-  [
-   "2026-12-23T15:50:45+00:00",
-   "RHSA-2026:122199: Important: kpatch-patch-6_12_0-264_20_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122199",
-   ""
-  ],
-  [
-   "2026-12-23T15:50:20+00:00",
-   "RHSA-2026:122201: Important: kpatch-patch-5_14_0-427_100_1, kpatch-patch-5_14_0-427_113_1, kpatch-patch-5_14_0-427_126_1, kpatch-patch-5_14_0-427_146_1, and kpatch-patch-5_14_0-427_164_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122201",
-   ""
-  ],
-  [
-   "2026-12-23T15:47:29+00:00",
-   "RHSA-2026:122203: Important: kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122203",
-   ""
-  ],
-  [
-   "2026-12-23T15:46:05+00:00",
-   "RHSA-2026:122206: Important: kpatch-patch-5_14_0-284_148_1, kpatch-patch-5_14_0-284_158_1, kpatch-patch-5_14_0-284_172_1, kpatch-patch-5_14_0-284_188_1, and kpatch-patch-5_14_0-284_204_1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:122206",
-   ""
-  ],
-  [
-   "2026-12-23T15:02:27+00:00",
-   "RHSA-2026:122195: Important: Red Hat Build Of Apicurio Registry OpenShift images",
-   "https://access.redhat.com/errata/RHSA-2026:122195",
    ""
   ]
  ],
