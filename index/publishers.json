@@ -3959,52 +3959,52 @@
  ],
  "cir": [
   [
-   "2026-12-25T17:50:52.557000+00:00",
-   "CVE-2026-159726 — WordPress Groundhogg plugin < 4.14.4 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159726",
-   "CVE-2026-159726"
+   "2026-12-25T23:32:10.542000+00:00",
+   "CVE-2026-112890",
+   "https://vulnerability.circl.lu/vuln/cve-2026-112890",
+   "CVE-2026-112890"
   ],
   [
-   "2026-12-25T17:49:57.358000+00:00",
-   "CVE-2026-159724 — WordPress Groundhogg plugin < 4.14.4 - Broken Access Control vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159724",
-   "CVE-2026-159724"
+   "2026-12-25T23:23:39.676000+00:00",
+   "CVE-2026-110355",
+   "https://vulnerability.circl.lu/vuln/cve-2026-110355",
+   "CVE-2026-110355"
   ],
   [
-   "2026-12-25T17:14:22.010000+00:00",
-   "CVE-2026-160039",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160039",
-   "CVE-2026-160039"
+   "2026-12-25T23:13:40.077000+00:00",
+   "CVE-2026-124454",
+   "https://vulnerability.circl.lu/vuln/cve-2026-124454",
+   "CVE-2026-124454"
   ],
   [
-   "2026-12-25T15:31:10.995000+00:00",
-   "CVE-2026-160020 — ai-jail 3.8.0 before 3.10.2 Sandbox Escape via --protect-git-metadata Bypass",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160020",
-   "CVE-2026-160020"
+   "2026-12-25T22:55:50.446000+00:00",
+   "CVE-2026-111426",
+   "https://vulnerability.circl.lu/vuln/cve-2026-111426",
+   "CVE-2026-111426"
   ],
   [
-   "2026-12-25T15:31:09.920000+00:00",
-   "CVE-2026-160021 — Taskosaur before 0.1.4 Cross-Tenant Task Takeover via Jira Sync",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160021",
-   "CVE-2026-160021"
+   "2026-12-25T22:51:39.789000+00:00",
+   "CVE-2026-111431",
+   "https://vulnerability.circl.lu/vuln/cve-2026-111431",
+   "CVE-2026-111431"
   ],
   [
-   "2026-12-25T15:31:08.820000+00:00",
-   "CVE-2026-160022 — Taskosaur before 0.1.4 Cross-Tenant Authorization Bypass via organizationId in RolesGuard",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160022",
-   "CVE-2026-160022"
+   "2026-12-25T22:46:57.562000+00:00",
+   "CVE-2026-131961",
+   "https://vulnerability.circl.lu/vuln/cve-2026-131961",
+   "CVE-2026-131961"
   ],
   [
-   "2026-12-25T15:31:07.773000+00:00",
-   "CVE-2026-160023 — Magnitude CLI before 0.1.4 Permissive CORS Policy via null Origin in ACN Service",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160023",
-   "CVE-2026-160023"
+   "2026-12-25T22:41:15.789000+00:00",
+   "CVE-2026-108172",
+   "https://vulnerability.circl.lu/vuln/cve-2026-108172",
+   "CVE-2026-108172"
   ],
   [
-   "2026-12-24T22:34:02.559000+00:00",
-   "CVE-2026-159651",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159651",
-   "CVE-2026-159651"
+   "2026-12-25T22:29:27.834000+00:00",
+   "CVE-2026-144715",
+   "https://vulnerability.circl.lu/vuln/cve-2026-144715",
+   "CVE-2026-144715"
   ]
  ],
  "red": [
@@ -4108,84 +4108,6 @@
    "2026-12-23T00:06:25+00:00",
    "RHSA-2026:121966: Important: nodejs:24 security update",
    "https://access.redhat.com/errata/RHSA-2026:121966",
-   ""
-  ],
-  [
-   "2026-12-22T23:28:19+00:00",
-   "RHSA-2026:121965: Important: nodejs:22 security update",
-   "https://access.redhat.com/errata/RHSA-2026:121965",
-   ""
-  ],
-  [
-   "2026-12-22T22:55:03+00:00",
-   "RHSA-2026:121964: Important: nodejs:26 security, bug fix, and enhancement update",
-   "https://access.redhat.com/errata/RHSA-2026:121964",
-   ""
-  ],
-  [
-   "2026-12-22T20:25:12+00:00",
-   "RHSA-2026:121816: Important: gstreamer security update",
-   "https://access.redhat.com/errata/RHSA-2026:121816",
-   ""
-  ],
-  [
-   "2026-12-22T20:03:20+00:00",
-   "RHSA-2026:121649: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121649",
-   ""
-  ],
-  [
-   "2026-12-22T19:59:02+00:00",
-   "RHSA-2026:121895: Important: gstreamer1 security update",
-   "https://access.redhat.com/errata/RHSA-2026:121895",
-   ""
-  ],
-  [
-   "2026-12-22T19:34:02+00:00",
-   "RHSA-2026:121668: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121668",
-   ""
-  ],
-  [
-   "2026-12-22T19:25:08+00:00",
-   "RHSA-2026:121645: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121645",
-   ""
-  ],
-  [
-   "2026-12-22T18:51:53+00:00",
-   "RHSA-2026:121624: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121624",
-   ""
-  ],
-  [
-   "2026-12-22T18:46:31+00:00",
-   "RHSA-2026:121704: Important: kernel-rt security update",
-   "https://access.redhat.com/errata/RHSA-2026:121704",
-   ""
-  ],
-  [
-   "2026-12-22T18:44:19+00:00",
-   "RHSA-2026:121663: Important: kernel-rt security update",
-   "https://access.redhat.com/errata/RHSA-2026:121663",
-   ""
-  ],
-  [
-   "2026-12-22T18:44:08+00:00",
-   "RHSA-2026:121646: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121646",
-   ""
-  ],
-  [
-   "2026-12-22T18:40:43+00:00",
-   "RHSA-2026:121647: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121647",
-   ""
-  ],
-  [
-   "2026-12-22T18:34:44+00:00",
-   "RHSA-2026:121643: Important: dbus security update",
-   "https://access.redhat.com/errata/RHSA-2026:121643",
    ""
   ]
  ],
