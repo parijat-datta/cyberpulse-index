@@ -3947,52 +3947,64 @@
  ],
  "cir": [
   [
-   "2026-12-26T17:24:13.408000+00:00",
-   "CVE-2026-156691 — Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156691",
-   "CVE-2026-156691"
+   "2026-12-26T21:35:02.588000+00:00",
+   "CVE-2026-160390 — APITable before 1.14.0-beta.1 SSRF via Automation Send Web Request Action",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160390",
+   "CVE-2026-160390"
   ],
   [
-   "2026-12-26T17:20:21.391000+00:00",
-   "CVE-2026-156685 — Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156685",
-   "CVE-2026-156685"
+   "2026-12-26T21:35:01.470000+00:00",
+   "CVE-2026-160391 — asdf before 0.20.3 Path Traversal via .tool-versions Version String",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160391",
+   "CVE-2026-160391"
   ],
   [
-   "2026-12-26T17:18:48.727000+00:00",
-   "CVE-2026-156687 — Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156687",
-   "CVE-2026-156687"
+   "2026-12-26T21:35:00.338000+00:00",
+   "CVE-2026-160392 — Sdcb Chats before 1.17.1.811 Default Cryptographic Key via ENCRYPTION_PASSWORD",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160392",
+   "CVE-2026-160392"
   ],
   [
-   "2026-12-26T17:09:40.919000+00:00",
-   "CVE-2026-156686 — Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156686",
-   "CVE-2026-156686"
+   "2026-12-26T21:34:59.172000+00:00",
+   "CVE-2026-160393 — Sdcb Chats before 1.17.1.811 Stored XSS via Uploaded File Content-Type",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160393",
+   "CVE-2026-160393"
   ],
   [
-   "2026-12-26T17:06:48.170000+00:00",
-   "CVE-2026-156690 — Joomla Extension - joomsky.com - User enumeration through the user detail check in JS Jobs extension 1.5.9-1.5.9",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156690",
-   "CVE-2026-156690"
+   "2026-12-26T21:34:58.050000+00:00",
+   "CVE-2026-160394 — smtp4dev before 3.17.0 Stored XSS via SVG MIME Part Preview",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160394",
+   "CVE-2026-160394"
   ],
   [
-   "2026-12-26T17:06:18.816000+00:00",
-   "CVE-2026-156699 — Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman e…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156699",
-   "CVE-2026-156699"
+   "2026-12-26T21:34:56.868000+00:00",
+   "CVE-2026-160395 — Cronicle through 0.9.150 Privilege Escalation via JOB_LOG Symlink Following",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160395",
+   "CVE-2026-160395"
   ],
   [
-   "2026-12-26T17:05:40.224000+00:00",
-   "CVE-2026-156688 — Joomla Extension - joomsky.com - Reflected XSS in the job list in JS Jobs extension 1.4.8-1.5.9",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156688",
-   "CVE-2026-156688"
+   "2026-12-26T21:34:55.792000+00:00",
+   "CVE-2026-160396 — Crush before 1.2.0 Argument Injection via Glob-Expanded git grep -O Flag",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160396",
+   "CVE-2026-160396"
   ],
   [
-   "2026-12-26T16:04:36.933000+00:00",
-   "CVE-2026-156693 — Joomla Extension - hunyadi.info.hu - Path traversal in gallery folder handling in sigplus extension 1.0.0-1.5.0.309",
-   "https://vulnerability.circl.lu/vuln/cve-2026-156693",
-   "CVE-2026-156693"
+   "2026-12-26T21:34:54.584000+00:00",
+   "CVE-2026-160397 — Expr before 1.18.2 Memory Budget Bypass via toJSON, string and flatten",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160397",
+   "CVE-2026-160397"
+  ],
+  [
+   "2026-12-26T21:34:53.469000+00:00",
+   "CVE-2026-160398 — Gumroad before 2026.12.25.5 Open Redirect via next Parameter in SafeRedirectPathService",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160398",
+   "CVE-2026-160398"
+  ],
+  [
+   "2026-12-26T21:34:52.227000+00:00",
+   "CVE-2026-160399 — KnpLabs php-github-api before 3.17.0 Path Traversal via Unencoded Names",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160399",
+   "CVE-2026-160399"
   ]
  ],
  "red": [
@@ -4006,12 +4018,6 @@
    "2026-12-23T23:51:25+00:00",
    "RHSA-2026:122505: Important: Release of OpenShift Serverless Logic 1.38.1 security update & enhancements",
    "https://access.redhat.com/errata/RHSA-2026:122505",
-   ""
-  ],
-  [
-   "2026-12-23T21:18:15+00:00",
-   "RHSA-2026:122503: Important: Release of OpenShift Serverless Logic 1.37.3 security update & enhancements",
-   "https://access.redhat.com/errata/RHSA-2026:122503",
    ""
   ]
  ],
