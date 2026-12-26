@@ -3959,52 +3959,52 @@
  ],
  "cir": [
   [
-   "2026-12-26T05:25:49.387000+00:00",
-   "CVE-2026-71197",
-   "https://vulnerability.circl.lu/vuln/cve-2026-71197",
-   "CVE-2026-71197"
+   "2026-12-26T11:21:32.134000+00:00",
+   "CVE-2026-160191 — Use of Hard-coded Cryptographic Keys in Apinizer API Gateway Manager",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160191",
+   "CVE-2026-160191"
   ],
   [
-   "2026-12-26T05:21:04.550000+00:00",
-   "CVE-2026-105084",
-   "https://vulnerability.circl.lu/vuln/cve-2026-105084",
-   "CVE-2026-105084"
+   "2026-12-26T11:18:27.470000+00:00",
+   "CVE-2026-160190 — Missing Authentication for Critical Functions in Apinizer API Gateway Cache Module",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160190",
+   "CVE-2026-160190"
   ],
   [
-   "2026-12-25T14:00:38.365000+00:00",
-   "CVE-2026-157194 — WordPress WP Directory Kit plugin < 1.6.10 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157194",
-   "CVE-2026-157194"
+   "2026-12-26T11:14:56.540000+00:00",
+   "CVE-2026-160189 — Improper Authentication in Apinizer API Gateway",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160189",
+   "CVE-2026-160189"
   ],
   [
-   "2026-12-25T14:00:38.076000+00:00",
-   "CVE-2026-158654 — WordPress Testimonial Slider plugin < 3.0.6 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158654",
-   "CVE-2026-158654"
+   "2026-12-26T11:00:55.324000+00:00",
+   "CVE-2026-157195 — WordPress UsersWP plugin < 1.2.88 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157195",
+   "CVE-2026-157195"
   ],
   [
-   "2026-12-25T14:00:37.779000+00:00",
-   "CVE-2026-152474 — WordPress Thim Elementor Kit plugin < 1.5.2 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152474",
-   "CVE-2026-152474"
+   "2026-12-26T11:00:54.997000+00:00",
+   "CVE-2026-159303 — WordPress WP Travel plugin < 12.2.3 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159303",
+   "CVE-2026-159303"
   ],
   [
-   "2026-12-25T14:00:37.666000+00:00",
-   "CVE-2026-150978 — WordPress Car Rental Manager plugin < 1.5.11 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-150978",
-   "CVE-2026-150978"
+   "2026-12-26T03:23:19.655000+00:00",
+   "CVE-2026-160132 — css-select through 7.0.0 Denial of Service via General Sibling Combinator",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160132",
+   "CVE-2026-160132"
   ],
   [
-   "2026-12-25T13:19:27.327000+00:00",
-   "CVE-2026-159721 — WordPress Absolutely Glamorous Custom Admin plugin < 7.2.9 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159721",
-   "CVE-2026-159721"
+   "2026-12-10T15:49:47.032000+00:00",
+   "CVE-2026-149511 — Meteroid before 2.3.0 Authorization Bypass via Portal Confirm Payment Handlers",
+   "https://vulnerability.circl.lu/vuln/cve-2026-149511",
+   "CVE-2026-149511"
   ],
   [
-   "2026-12-25T13:00:27.979000+00:00",
-   "CVE-2026-152581 — WordPress weForms plugin < 1.6.32 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-152581",
-   "CVE-2026-152581"
+   "2026-12-04T01:08:42.162000+00:00",
+   "CVE-2026-144598 — Homebox 0.22.0-rc.2 through 0.27.1 Account Takeover via OIDC Login",
+   "https://vulnerability.circl.lu/vuln/cve-2026-144598",
+   "CVE-2026-144598"
   ]
  ],
  "red": [
@@ -4084,12 +4084,6 @@
    "2026-12-23T15:02:27+00:00",
    "RHSA-2026:122195: Important: Red Hat Build Of Apicurio Registry OpenShift images",
    "https://access.redhat.com/errata/RHSA-2026:122195",
-   ""
-  ],
-  [
-   "2026-12-23T07:59:59+00:00",
-   "RHSA-2026:122069: Important: kernel security update",
-   "https://access.redhat.com/errata/RHSA-2026:122069",
    ""
   ]
  ],
