@@ -2389,12 +2389,6 @@
    "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
    "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
    ""
-  ],
-  [
-   "2026-09-28T00:00:00+00:00",
-   "Multiples vulnérabilités dans Citrix NetScaler ADC et Gateway (28 septembre 2026)",
-   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-011/",
-   "CVE-2026-88779"
   ]
  ],
  "de": [
@@ -3947,64 +3941,46 @@
  ],
  "cir": [
   [
-   "2026-12-26T21:35:02.588000+00:00",
-   "CVE-2026-160390 — APITable before 1.14.0-beta.1 SSRF via Automation Send Web Request Action",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160390",
-   "CVE-2026-160390"
+   "2026-12-27T00:30:15.890000+00:00",
+   "CVE-2026-160134 — simalexan api-lambda-get-one-dynamodb index.js handler missing authentication",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160134",
+   "CVE-2026-160134"
   ],
   [
-   "2026-12-26T21:35:01.470000+00:00",
-   "CVE-2026-160391 — asdf before 0.20.3 Path Traversal via .tool-versions Version String",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160391",
-   "CVE-2026-160391"
+   "2026-12-27T00:00:04.018000+00:00",
+   "CVE-2026-138229 — RapidChat 1.0.0 – Unauthenticated Exposure of Staff-Only Private Notes via Guest Conversation Preview",
+   "https://vulnerability.circl.lu/vuln/cve-2026-138229",
+   "CVE-2026-138229"
   ],
   [
-   "2026-12-26T21:35:00.338000+00:00",
-   "CVE-2026-160392 — Sdcb Chats before 1.17.1.811 Default Cryptographic Key via ENCRYPTION_PASSWORD",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160392",
-   "CVE-2026-160392"
+   "2026-12-26T22:31:48.921000+00:00",
+   "CVE-2026-154051 — AshJsonApi related and relationship routes apply client filters as trusted input, disclosing private and policy-hidden…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154051",
+   "CVE-2026-154051"
   ],
   [
-   "2026-12-26T21:34:59.172000+00:00",
-   "CVE-2026-160393 — Sdcb Chats before 1.17.1.811 Stored XSS via Uploaded File Content-Type",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160393",
-   "CVE-2026-160393"
+   "2026-12-26T22:31:20.706000+00:00",
+   "CVE-2026-133554 — ash: nil actor short-circuit in Ash.Policy.FilterCheck allows anonymous access that forbid_if and authorize_unless poli…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-133554",
+   "CVE-2026-133554"
   ],
   [
-   "2026-12-26T21:34:58.050000+00:00",
-   "CVE-2026-160394 — smtp4dev before 3.17.0 Stored XSS via SVG MIME Part Preview",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160394",
-   "CVE-2026-160394"
+   "2026-12-26T22:30:54.840000+00:00",
+   "CVE-2026-147603 — ash: keyset cursors built before field policies in Ash.Actions.Read allow disclosure of protected field values",
+   "https://vulnerability.circl.lu/vuln/cve-2026-147603",
+   "CVE-2026-147603"
   ],
   [
-   "2026-12-26T21:34:56.868000+00:00",
-   "CVE-2026-160395 — Cronicle through 0.9.150 Privilege Escalation via JOB_LOG Symlink Following",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160395",
-   "CVE-2026-160395"
+   "2026-12-26T22:30:29.174000+00:00",
+   "CVE-2026-147785 — ash: unchecked at_path in Ash.Filter input parsing allows disclosure of private embedded attributes",
+   "https://vulnerability.circl.lu/vuln/cve-2026-147785",
+   "CVE-2026-147785"
   ],
   [
-   "2026-12-26T21:34:55.792000+00:00",
-   "CVE-2026-160396 — Crush before 1.2.0 Argument Injection via Glob-Expanded git grep -O Flag",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160396",
-   "CVE-2026-160396"
-  ],
-  [
-   "2026-12-26T21:34:54.584000+00:00",
-   "CVE-2026-160397 — Expr before 1.18.2 Memory Budget Bypass via toJSON, string and flatten",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160397",
-   "CVE-2026-160397"
-  ],
-  [
-   "2026-12-26T21:34:53.469000+00:00",
-   "CVE-2026-160398 — Gumroad before 2026.12.25.5 Open Redirect via next Parameter in SafeRedirectPathService",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160398",
-   "CVE-2026-160398"
-  ],
-  [
-   "2026-12-26T21:34:52.227000+00:00",
-   "CVE-2026-160399 — KnpLabs php-github-api before 3.17.0 Path Traversal via Unencoded Names",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160399",
-   "CVE-2026-160399"
+   "2026-12-26T22:29:45.858000+00:00",
+   "CVE-2026-155842 — ash: missing load of records returned by atomic Ash.update_many allows disclosure of fields hidden by field policies",
+   "https://vulnerability.circl.lu/vuln/cve-2026-155842",
+   "CVE-2026-155842"
   ]
  ],
  "red": [
@@ -4012,12 +3988,6 @@
    "2026-12-24T00:24:19+00:00",
    "RHSA-2026:122538: Important: Release of OpenShift Serverless Logic 1.39.1 security update & enhancements",
    "https://access.redhat.com/errata/RHSA-2026:122538",
-   ""
-  ],
-  [
-   "2026-12-23T23:51:25+00:00",
-   "RHSA-2026:122505: Important: Release of OpenShift Serverless Logic 1.38.1 security update & enhancements",
-   "https://access.redhat.com/errata/RHSA-2026:122505",
    ""
   ]
  ],
