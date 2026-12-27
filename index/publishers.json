@@ -3941,46 +3941,64 @@
  ],
  "cir": [
   [
-   "2026-12-27T00:30:15.890000+00:00",
-   "CVE-2026-160134 — simalexan api-lambda-get-one-dynamodb index.js handler missing authentication",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160134",
-   "CVE-2026-160134"
+   "2026-12-27T07:30:12.127000+00:00",
+   "CVE-2026-160156 — daydreamdev MeetingFilm JWT Authentication application.yml hard-coded key",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160156",
+   "CVE-2026-160156"
   ],
   [
-   "2026-12-27T00:00:04.018000+00:00",
-   "CVE-2026-138229 — RapidChat 1.0.0 – Unauthenticated Exposure of Staff-Only Private Notes via Guest Conversation Preview",
-   "https://vulnerability.circl.lu/vuln/cve-2026-138229",
-   "CVE-2026-138229"
+   "2026-12-27T07:19:56.878000+00:00",
+   "CVE-2026-159754 — WordPress ShopBuilder – Elementor WooCommerce Builder Addons plugin < 3.5.1 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159754",
+   "CVE-2026-159754"
   ],
   [
-   "2026-12-26T22:31:48.921000+00:00",
-   "CVE-2026-154051 — AshJsonApi related and relationship routes apply client filters as trusted input, disclosing private and policy-hidden…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-154051",
-   "CVE-2026-154051"
+   "2026-12-27T07:19:56.776000+00:00",
+   "CVE-2026-150896 — WordPress Aculect AI Companion plugin < 0.8.4 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-150896",
+   "CVE-2026-150896"
   ],
   [
-   "2026-12-26T22:31:20.706000+00:00",
-   "CVE-2026-133554 — ash: nil actor short-circuit in Ash.Policy.FilterCheck allows anonymous access that forbid_if and authorize_unless poli…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-133554",
-   "CVE-2026-133554"
+   "2026-12-27T07:19:47.922000+00:00",
+   "CVE-2026-159753 — WordPress ShopBuilder – Elementor WooCommerce Builder Addons plugin < 3.5.1 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159753",
+   "CVE-2026-159753"
   ],
   [
-   "2026-12-26T22:30:54.840000+00:00",
-   "CVE-2026-147603 — ash: keyset cursors built before field policies in Ash.Actions.Read allow disclosure of protected field values",
-   "https://vulnerability.circl.lu/vuln/cve-2026-147603",
-   "CVE-2026-147603"
+   "2026-12-27T07:15:09.840000+00:00",
+   "CVE-2026-160155 — GACWR OpenUBA auth.py hard-coded key",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160155",
+   "CVE-2026-160155"
   ],
   [
-   "2026-12-26T22:30:29.174000+00:00",
-   "CVE-2026-147785 — ash: unchecked at_path in Ash.Filter input parsing allows disclosure of private embedded attributes",
-   "https://vulnerability.circl.lu/vuln/cve-2026-147785",
-   "CVE-2026-147785"
+   "2026-12-27T07:03:43.764000+00:00",
+   "CVE-2026-159412 — WordPress Sell Downloads plugin < 1.2.9 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159412",
+   "CVE-2026-159412"
   ],
   [
-   "2026-12-26T22:29:45.858000+00:00",
-   "CVE-2026-155842 — ash: missing load of records returned by atomic Ash.update_many allows disclosure of fields hidden by field policies",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155842",
-   "CVE-2026-155842"
+   "2026-12-27T07:03:43.585000+00:00",
+   "CVE-2026-159407 — WordPress B2BKing plugin < 5.2.90 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159407",
+   "CVE-2026-159407"
+  ],
+  [
+   "2026-12-27T07:03:43.447000+00:00",
+   "CVE-2026-159403 — WordPress Wappointment plugin < 2.7.10 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159403",
+   "CVE-2026-159403"
+  ],
+  [
+   "2026-12-27T07:00:14.581000+00:00",
+   "CVE-2026-160154 — stick-i scblogs JWT Authentication public-security.yaml hard-coded key",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160154",
+   "CVE-2026-160154"
+  ],
+  [
+   "2026-12-24T23:45:09.981000+00:00",
+   "CVE-2026-159333 — BlueWave Labs Checkmate StatusPageService status-page.service.ts updateStatusPage authorization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159333",
+   "CVE-2026-159333"
   ]
  ],
  "red": [
