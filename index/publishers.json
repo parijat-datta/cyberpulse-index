@@ -1603,6 +1603,12 @@
  ],
  "isc": [
   [
+   "2026-12-27T09:37:43+00:00",
+   "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "https://isc.sans.edu/diary/rss/33656",
+   ""
+  ],
+  [
    "2026-12-25T10:15:10+00:00",
    "Wireshark's Distribution Feature, (Fri, Dec 25th)",
    "https://isc.sans.edu/diary/rss/33654",
@@ -1654,12 +1660,6 @@
    "2026-12-18T01:04:20+00:00",
    "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
    "https://isc.sans.edu/diary/rss/33636",
-   ""
-  ],
-  [
-   "2026-12-17T11:41:08+00:00",
-   "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-   "https://isc.sans.edu/diary/rss/33596",
    ""
   ]
  ],
@@ -3941,64 +3941,64 @@
  ],
  "cir": [
   [
-   "2026-12-27T07:30:12.127000+00:00",
-   "CVE-2026-160156 — daydreamdev MeetingFilm JWT Authentication application.yml hard-coded key",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160156",
-   "CVE-2026-160156"
+   "2026-12-27T14:30:18.681000+00:00",
+   "CVE-2026-160184 — HestiaCP SSH Key Deletion v-delete-user-ssh-key os command injection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160184",
+   "CVE-2026-160184"
   ],
   [
-   "2026-12-27T07:19:56.878000+00:00",
-   "CVE-2026-159754 — WordPress ShopBuilder – Elementor WooCommerce Builder Addons plugin < 3.5.1 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159754",
-   "CVE-2026-159754"
+   "2026-12-27T14:24:58.601000+00:00",
+   "CVE-2026-160588 — OverblogGraphQLBundle 1.0.0 before 1.11.0 Authorization Bypass via Ignored public: false Setting",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160588",
+   "CVE-2026-160588"
   ],
   [
-   "2026-12-27T07:19:56.776000+00:00",
-   "CVE-2026-150896 — WordPress Aculect AI Companion plugin < 0.8.4 - Broken Access Control vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-150896",
-   "CVE-2026-150896"
+   "2026-12-27T13:42:22.046000+00:00",
+   "CVE-2026-160572 — Flask-CORS through 6.0.5 CORS Origin Bypass via Unanchored Regex Match",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160572",
+   "CVE-2026-160572"
   ],
   [
-   "2026-12-27T07:19:47.922000+00:00",
-   "CVE-2026-159753 — WordPress ShopBuilder – Elementor WooCommerce Builder Addons plugin < 3.5.1 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159753",
-   "CVE-2026-159753"
+   "2026-12-05T14:04:55.197000+00:00",
+   "CVE-2026-145561 — Bagisto 2.3.18 through 2.3.19, 2.4.3 through 2.4.14 and 2.5.0 through 2.5.2 SSRF Guard Bypass",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145561",
+   "CVE-2026-145561"
   ],
   [
-   "2026-12-27T07:15:09.840000+00:00",
-   "CVE-2026-160155 — GACWR OpenUBA auth.py hard-coded key",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160155",
-   "CVE-2026-160155"
+   "2026-12-05T14:04:53.898000+00:00",
+   "CVE-2026-145562 — Bagisto through 2.5.2 Predictable Coupon Codes via CartRuleCouponRepository",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145562",
+   "CVE-2026-145562"
   ],
   [
-   "2026-12-27T07:03:43.764000+00:00",
-   "CVE-2026-159412 — WordPress Sell Downloads plugin < 1.2.9 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159412",
-   "CVE-2026-159412"
+   "2026-12-02T01:08:12.314000+00:00",
+   "CVE-2026-141600 — CyberPanel 2.4.2 before 3.0.12 OS Command Injection via AI Scanner File API",
+   "https://vulnerability.circl.lu/vuln/cve-2026-141600",
+   "CVE-2026-141600"
   ],
   [
-   "2026-12-27T07:03:43.585000+00:00",
-   "CVE-2026-159407 — WordPress B2BKing plugin < 5.2.90 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159407",
-   "CVE-2026-159407"
+   "2026-11-13T10:27:48.418000+00:00",
+   "CVE-2026-109904 — X.Org Server XRes QueryClientIds Request Size Overflow",
+   "https://vulnerability.circl.lu/vuln/cve-2026-109904",
+   "CVE-2026-109904"
   ],
   [
-   "2026-12-27T07:03:43.447000+00:00",
-   "CVE-2026-159403 — WordPress Wappointment plugin < 2.7.10 - Broken Access Control vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159403",
-   "CVE-2026-159403"
+   "2026-10-28T14:59:50.140000+00:00",
+   "CVE-2026-93520 — X.Org Server XKB ChangeKeycodeRange Heap Out-of-Bounds Write",
+   "https://vulnerability.circl.lu/vuln/cve-2026-93520",
+   "CVE-2026-93520"
   ],
   [
-   "2026-12-27T07:00:14.581000+00:00",
-   "CVE-2026-160154 — stick-i scblogs JWT Authentication public-security.yaml hard-coded key",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160154",
-   "CVE-2026-160154"
+   "2026-10-28T14:41:33.873000+00:00",
+   "CVE-2026-93519 — X.Org Server XFixes Pointer Barrier Event List Buffer Overflow",
+   "https://vulnerability.circl.lu/vuln/cve-2026-93519",
+   "CVE-2026-93519"
   ],
   [
-   "2026-12-24T23:45:09.981000+00:00",
-   "CVE-2026-159333 — BlueWave Labs Checkmate StatusPageService status-page.service.ts updateStatusPage authorization",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159333",
-   "CVE-2026-159333"
+   "2026-10-01T18:17:39.168000+00:00",
+   "CVE-2026-104059 — Lektor 3.3.14 CSRF via Admin API Endpoints",
+   "https://vulnerability.circl.lu/vuln/cve-2026-104059",
+   "CVE-2026-104059"
   ]
  ],
  "red": [
