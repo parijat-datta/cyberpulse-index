@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0328",
-   "CVE-2026-0328"
-  ],
-  [
-   "2026-11-11T17:00:00+00:00",
    "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
    "https://security.paloaltonetworks.com/CVE-2026-0325",
    "CVE-2026-0325"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0324",
+   "CVE-2026-0324"
   ]
  ],
  "uk": [
@@ -3251,6 +3251,12 @@
  ],
  "fortout": [
   [
+   "2026-12-27T07:00:00+00:00",
+   "ARTEX- Autonomous AI Attack Framework",
+   "https://fortiguard.fortinet.com/outbreak-alert/artex",
+   ""
+  ],
+  [
    "2026-12-15T07:00:00+00:00",
    "Microsoft IIS Remote Code Execution",
    "https://fortiguard.fortinet.com/outbreak-alert/microsoft-iis-rce",
@@ -3941,64 +3947,64 @@
  ],
  "cir": [
   [
-   "2026-12-27T14:30:18.681000+00:00",
-   "CVE-2026-160184 — HestiaCP SSH Key Deletion v-delete-user-ssh-key os command injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160184",
-   "CVE-2026-160184"
+   "2026-12-27T18:37:38.841000+00:00",
+   "CVE-2026-149386 — Apache Airflow Snowflake provider: Snowflake COPY INTO operator: SQL injection via backslashes in file names",
+   "https://vulnerability.circl.lu/vuln/cve-2026-149386",
+   "CVE-2026-149386"
   ],
   [
-   "2026-12-27T14:24:58.601000+00:00",
-   "CVE-2026-160588 — OverblogGraphQLBundle 1.0.0 before 1.11.0 Authorization Bypass via Ignored public: false Setting",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160588",
-   "CVE-2026-160588"
+   "2026-12-27T18:37:34.278000+00:00",
+   "CVE-2026-149385 — Apache Airflow Microsoft Azure provider: GCS and S3 to Azure Blob transfers: path traversal via source object names",
+   "https://vulnerability.circl.lu/vuln/cve-2026-149385",
+   "CVE-2026-149385"
   ],
   [
-   "2026-12-27T13:42:22.046000+00:00",
-   "CVE-2026-160572 — Flask-CORS through 6.0.5 CORS Origin Bypass via Unanchored Regex Match",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160572",
-   "CVE-2026-160572"
+   "2026-12-27T18:37:30.521000+00:00",
+   "CVE-2026-149384 — Apache Airflow Samba provider: GCSToSambaOperator path traversal via backslashes in GCS object names",
+   "https://vulnerability.circl.lu/vuln/cve-2026-149384",
+   "CVE-2026-149384"
   ],
   [
-   "2026-12-05T14:04:55.197000+00:00",
-   "CVE-2026-145561 — Bagisto 2.3.18 through 2.3.19, 2.4.3 through 2.4.14 and 2.5.0 through 2.5.2 SSRF Guard Bypass",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145561",
-   "CVE-2026-145561"
+   "2026-12-27T18:37:26.456000+00:00",
+   "CVE-2026-149383 — Apache Airflow Teradata provider: Teradata TdLoadOperator: unquoted tdload_options allow command injection on the SSH h…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-149383",
+   "CVE-2026-149383"
   ],
   [
-   "2026-12-05T14:04:53.898000+00:00",
-   "CVE-2026-145562 — Bagisto through 2.5.2 Predictable Coupon Codes via CartRuleCouponRepository",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145562",
-   "CVE-2026-145562"
+   "2026-12-27T18:37:22.670000+00:00",
+   "CVE-2026-146890 — Apache Airflow Apache Kafka provider: Hostname substring check sends the google_cloud_default token to any broker",
+   "https://vulnerability.circl.lu/vuln/cve-2026-146890",
+   "CVE-2026-146890"
   ],
   [
-   "2026-12-02T01:08:12.314000+00:00",
-   "CVE-2026-141600 — CyberPanel 2.4.2 before 3.0.12 OS Command Injection via AI Scanner File API",
-   "https://vulnerability.circl.lu/vuln/cve-2026-141600",
-   "CVE-2026-141600"
+   "2026-12-27T18:37:18.150000+00:00",
+   "CVE-2026-146884 — Apache Airflow YDB provider: YDBHook: connection password sent without TLS even for grpcs hosts",
+   "https://vulnerability.circl.lu/vuln/cve-2026-146884",
+   "CVE-2026-146884"
   ],
   [
-   "2026-11-13T10:27:48.418000+00:00",
-   "CVE-2026-109904 — X.Org Server XRes QueryClientIds Request Size Overflow",
-   "https://vulnerability.circl.lu/vuln/cve-2026-109904",
-   "CVE-2026-109904"
+   "2026-12-27T18:37:14.204000+00:00",
+   "CVE-2026-146883 — Apache Airflow Clickhousedb provider: ClickHouseHook: a null verify saved from the UI form disables TLS certificate ver…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-146883",
+   "CVE-2026-146883"
   ],
   [
-   "2026-10-28T14:59:50.140000+00:00",
-   "CVE-2026-93520 — X.Org Server XKB ChangeKeycodeRange Heap Out-of-Bounds Write",
-   "https://vulnerability.circl.lu/vuln/cve-2026-93520",
-   "CVE-2026-93520"
+   "2026-12-27T18:37:09.212000+00:00",
+   "CVE-2026-146871 — Apache Airflow Celery provider: No TLS hostname verification for the RabbitMQ broker",
+   "https://vulnerability.circl.lu/vuln/cve-2026-146871",
+   "CVE-2026-146871"
   ],
   [
-   "2026-10-28T14:41:33.873000+00:00",
-   "CVE-2026-93519 — X.Org Server XFixes Pointer Barrier Event List Buffer Overflow",
-   "https://vulnerability.circl.lu/vuln/cve-2026-93519",
-   "CVE-2026-93519"
+   "2026-12-27T18:36:59.325000+00:00",
+   "CVE-2026-146869 — Apache Airflow Celery provider: CeleryExecutor: scheduler decodes worker-writable result-backend data",
+   "https://vulnerability.circl.lu/vuln/cve-2026-146869",
+   "CVE-2026-146869"
   ],
   [
-   "2026-10-01T18:17:39.168000+00:00",
-   "CVE-2026-104059 — Lektor 3.3.14 CSRF via Admin API Endpoints",
-   "https://vulnerability.circl.lu/vuln/cve-2026-104059",
-   "CVE-2026-104059"
+   "2026-12-27T18:36:54.603000+00:00",
+   "CVE-2026-137658 — Apache Airflow Keycloak provider: Keycloak auth manager: refresh-token cookie not bound to the Airflow session identity",
+   "https://vulnerability.circl.lu/vuln/cve-2026-137658",
+   "CVE-2026-137658"
   ]
  ],
  "red": [
@@ -4072,6 +4078,12 @@
   ]
  ],
  "deb": [
+  [
+   "2026-12-27T12:00:00+00:00",
+   "DSA-6733-1 emacs - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00657.html",
+   ""
+  ],
   [
    "2026-12-24T12:00:00+00:00",
    "DSA-6732-1 haproxy - security update",
@@ -4244,12 +4256,6 @@
    "2026-12-10T12:00:00+00:00",
    "DSA-6705-1 chromium - security update",
    "https://lists.debian.org/debian-security-announce/2026/msg00628.html",
-   ""
-  ],
-  [
-   "2026-12-10T12:00:00+00:00",
-   "DSA-6704-1 nsd - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00627.html",
    ""
   ]
  ],
