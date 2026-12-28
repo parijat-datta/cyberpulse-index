@@ -3007,15 +3007,27 @@
  ],
  "jvn": [
   [
-   "2026-12-25T03:00:00+00:00",
-   "JPKI利用者ソフト for Android vulnerable to permissive list of allowed inputs",
-   "https://jvn.jp/en/jp/JVN42431444/",
+   "2026-12-28T04:15:00+00:00",
+   "Sleipnir Mobile for iPhone / iPad vulnerable to user interface misrepresentation of critical information",
+   "https://jvn.jp/en/vu/JVNVU92356658/",
    ""
   ],
   [
-   "2026-12-25T01:00:00+00:00",
-   "Sleipnir Mobile for iPhone / iPad vulnerable to user interface misrepresentation of critical information",
-   "https://jvn.jp/en/vu/JVNVU92356658/",
+   "2026-12-28T03:15:00+00:00",
+   "GROWI vulnerable to missing authorization",
+   "https://jvn.jp/en/vu/JVNVU91629745/",
+   ""
+  ],
+  [
+   "2026-12-28T02:45:00+00:00",
+   "Multiple vulnerabilities in Tera Term and bundled plugins",
+   "https://jvn.jp/en/jp/JVN95360045/",
+   ""
+  ],
+  [
+   "2026-12-25T03:00:00+00:00",
+   "JPKI利用者ソフト for Android vulnerable to permissive list of allowed inputs",
+   "https://jvn.jp/en/jp/JVN42431444/",
    ""
   ],
   [
@@ -3112,18 +3124,6 @@
    "2026-12-14T03:00:15+00:00",
    "Cybozu Remote Service vulnerable to missing authentication for critical functionality",
    "https://jvn.jp/en/jp/JVN73724633/",
-   ""
-  ],
-  [
-   "2026-12-14T03:00:00+00:00",
-   "Multiple vulnerabilities in kessainavi EC-CUBE kessai module",
-   "https://jvn.jp/en/jp/JVN40700717/",
-   ""
-  ],
-  [
-   "2026-12-11T04:00:00+00:00",
-   "Toshiba Tec MFPs (multifunction printers) vulnerable to insecure default settings",
-   "https://jvn.jp/en/vu/JVNVU95465400/",
    ""
   ]
  ],
@@ -3947,64 +3947,64 @@
  ],
  "cir": [
   [
-   "2026-12-27T22:43:38.593000+00:00",
-   "CVE-2026-145759",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145759",
-   "CVE-2026-145759"
+   "2026-12-28T04:33:52.868000+00:00",
+   "CVE-2026-160697",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160697",
+   "CVE-2026-160697"
   ],
   [
-   "2026-12-27T22:40:34.541000+00:00",
-   "CVE-2026-145758",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145758",
-   "CVE-2026-145758"
+   "2026-12-28T04:30:17.614000+00:00",
+   "CVE-2026-160496 — ai-action code-ollama grep_search grep.ts grepSearch os command injection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160496",
+   "CVE-2026-160496"
   ],
   [
-   "2026-12-27T22:34:57.093000+00:00",
-   "CVE-2026-145756",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145756",
-   "CVE-2026-145756"
+   "2026-12-28T04:28:28.572000+00:00",
+   "CVE-2026-160696",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160696",
+   "CVE-2026-160696"
   ],
   [
-   "2026-12-27T22:30:10.386000+00:00",
-   "CVE-2026-160323 — Easypanel HTTP API Endpoint backend.js authorization",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160323",
-   "CVE-2026-160323"
+   "2026-12-28T04:28:16.425000+00:00",
+   "CVE-2026-157207",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157207",
+   "CVE-2026-157207"
   ],
   [
-   "2026-12-27T22:15:08.498000+00:00",
-   "CVE-2026-160321 — Easypanel HTTP API Endpoint backend.js authorization",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160321",
-   "CVE-2026-160321"
+   "2026-12-28T04:27:09.899000+00:00",
+   "CVE-2026-157206",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157206",
+   "CVE-2026-157206"
   ],
   [
-   "2026-12-27T22:09:35.825000+00:00",
-   "CVE-2026-160593",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160593",
-   "CVE-2026-160593"
+   "2026-12-28T04:25:57.871000+00:00",
+   "CVE-2026-157205",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157205",
+   "CVE-2026-157205"
   ],
   [
-   "2026-12-27T22:00:09.803000+00:00",
-   "CVE-2026-160320 — QiYou iYouInstaller Kernel-Mode Driver JYWinRing0.sys sub_140001754 access control",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160320",
-   "CVE-2026-160320"
+   "2026-12-28T04:24:03.384000+00:00",
+   "CVE-2026-157204",
+   "https://vulnerability.circl.lu/vuln/cve-2026-157204",
+   "CVE-2026-157204"
   ],
   [
-   "2026-12-27T21:45:10.243000+00:00",
-   "CVE-2026-160317 — Tektronix Series DPO SetSFPAdapterInfo daemon os command injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160317",
-   "CVE-2026-160317"
+   "2026-12-28T04:22:45.731000+00:00",
+   "CVE-2026-109840",
+   "https://vulnerability.circl.lu/vuln/cve-2026-109840",
+   "CVE-2026-109840"
   ],
   [
-   "2026-12-27T21:30:11.709000+00:00",
-   "CVE-2026-160316 — seerr-team seerr User Settings Notifications API usersettings.ts authorization",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160316",
-   "CVE-2026-160316"
+   "2026-12-28T04:22:00.567000+00:00",
+   "CVE-2026-160695",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160695",
+   "CVE-2026-160695"
   ],
   [
-   "2026-12-27T21:15:10.334000+00:00",
-   "CVE-2026-160315 — SourceCodester Internet Cafe Management System config.php post_float input validation",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160315",
-   "CVE-2026-160315"
+   "2026-12-25T07:48:00.796000+00:00",
+   "CVE-2026-158846",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158846",
+   "CVE-2026-158846"
   ]
  ],
  "red": [
