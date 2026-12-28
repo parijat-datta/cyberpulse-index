@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0325",
-   "CVE-2026-0325"
+   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "CVE-2026-0328"
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
-   "https://security.paloaltonetworks.com/CVE-2026-0324",
-   "CVE-2026-0324"
+   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "CVE-2026-0325"
   ]
  ],
  "uk": [
@@ -3947,64 +3947,64 @@
  ],
  "cir": [
   [
-   "2026-12-27T18:37:38.841000+00:00",
-   "CVE-2026-149386 — Apache Airflow Snowflake provider: Snowflake COPY INTO operator: SQL injection via backslashes in file names",
-   "https://vulnerability.circl.lu/vuln/cve-2026-149386",
-   "CVE-2026-149386"
+   "2026-12-27T22:43:38.593000+00:00",
+   "CVE-2026-145759",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145759",
+   "CVE-2026-145759"
   ],
   [
-   "2026-12-27T18:37:34.278000+00:00",
-   "CVE-2026-149385 — Apache Airflow Microsoft Azure provider: GCS and S3 to Azure Blob transfers: path traversal via source object names",
-   "https://vulnerability.circl.lu/vuln/cve-2026-149385",
-   "CVE-2026-149385"
+   "2026-12-27T22:40:34.541000+00:00",
+   "CVE-2026-145758",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145758",
+   "CVE-2026-145758"
   ],
   [
-   "2026-12-27T18:37:30.521000+00:00",
-   "CVE-2026-149384 — Apache Airflow Samba provider: GCSToSambaOperator path traversal via backslashes in GCS object names",
-   "https://vulnerability.circl.lu/vuln/cve-2026-149384",
-   "CVE-2026-149384"
+   "2026-12-27T22:34:57.093000+00:00",
+   "CVE-2026-145756",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145756",
+   "CVE-2026-145756"
   ],
   [
-   "2026-12-27T18:37:26.456000+00:00",
-   "CVE-2026-149383 — Apache Airflow Teradata provider: Teradata TdLoadOperator: unquoted tdload_options allow command injection on the SSH h…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-149383",
-   "CVE-2026-149383"
+   "2026-12-27T22:30:10.386000+00:00",
+   "CVE-2026-160323 — Easypanel HTTP API Endpoint backend.js authorization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160323",
+   "CVE-2026-160323"
   ],
   [
-   "2026-12-27T18:37:22.670000+00:00",
-   "CVE-2026-146890 — Apache Airflow Apache Kafka provider: Hostname substring check sends the google_cloud_default token to any broker",
-   "https://vulnerability.circl.lu/vuln/cve-2026-146890",
-   "CVE-2026-146890"
+   "2026-12-27T22:15:08.498000+00:00",
+   "CVE-2026-160321 — Easypanel HTTP API Endpoint backend.js authorization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160321",
+   "CVE-2026-160321"
   ],
   [
-   "2026-12-27T18:37:18.150000+00:00",
-   "CVE-2026-146884 — Apache Airflow YDB provider: YDBHook: connection password sent without TLS even for grpcs hosts",
-   "https://vulnerability.circl.lu/vuln/cve-2026-146884",
-   "CVE-2026-146884"
+   "2026-12-27T22:09:35.825000+00:00",
+   "CVE-2026-160593",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160593",
+   "CVE-2026-160593"
   ],
   [
-   "2026-12-27T18:37:14.204000+00:00",
-   "CVE-2026-146883 — Apache Airflow Clickhousedb provider: ClickHouseHook: a null verify saved from the UI form disables TLS certificate ver…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-146883",
-   "CVE-2026-146883"
+   "2026-12-27T22:00:09.803000+00:00",
+   "CVE-2026-160320 — QiYou iYouInstaller Kernel-Mode Driver JYWinRing0.sys sub_140001754 access control",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160320",
+   "CVE-2026-160320"
   ],
   [
-   "2026-12-27T18:37:09.212000+00:00",
-   "CVE-2026-146871 — Apache Airflow Celery provider: No TLS hostname verification for the RabbitMQ broker",
-   "https://vulnerability.circl.lu/vuln/cve-2026-146871",
-   "CVE-2026-146871"
+   "2026-12-27T21:45:10.243000+00:00",
+   "CVE-2026-160317 — Tektronix Series DPO SetSFPAdapterInfo daemon os command injection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160317",
+   "CVE-2026-160317"
   ],
   [
-   "2026-12-27T18:36:59.325000+00:00",
-   "CVE-2026-146869 — Apache Airflow Celery provider: CeleryExecutor: scheduler decodes worker-writable result-backend data",
-   "https://vulnerability.circl.lu/vuln/cve-2026-146869",
-   "CVE-2026-146869"
+   "2026-12-27T21:30:11.709000+00:00",
+   "CVE-2026-160316 — seerr-team seerr User Settings Notifications API usersettings.ts authorization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160316",
+   "CVE-2026-160316"
   ],
   [
-   "2026-12-27T18:36:54.603000+00:00",
-   "CVE-2026-137658 — Apache Airflow Keycloak provider: Keycloak auth manager: refresh-token cookie not bound to the Airflow session identity",
-   "https://vulnerability.circl.lu/vuln/cve-2026-137658",
-   "CVE-2026-137658"
+   "2026-12-27T21:15:10.334000+00:00",
+   "CVE-2026-160315 — SourceCodester Internet Cafe Management System config.php post_float input validation",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160315",
+   "CVE-2026-160315"
   ]
  ],
  "red": [
