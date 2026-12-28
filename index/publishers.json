@@ -1,6 +1,462 @@
 {
  "ms": [
   [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921",
+   "CVE-2026-96921"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-96912 Windows Client License Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912",
+   "CVE-2026-96912"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-96016 Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016",
+   "CVE-2026-96016"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-88134 Windows Kernel Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134",
+   "CVE-2026-88134"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-88115 Windows Server for NFS Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115",
+   "CVE-2026-88115"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-85834 Windows TCP/IP Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834",
+   "CVE-2026-85834"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-85829 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829",
+   "CVE-2026-85829"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814",
+   "CVE-2026-85814"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809",
+   "CVE-2026-85809"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-85365 Servicing Stack Updates Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85365",
+   "CVE-2026-85365"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318",
+   "CVE-2026-85318"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018",
+   "CVE-2026-84018"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-83904 HID Parser Library Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904",
+   "CVE-2026-83904"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-83895 Windows Win32 Kernel Subsystem Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83895",
+   "CVE-2026-83895"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685",
+   "CVE-2026-83685"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650",
+   "CVE-2026-83650"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-83634 Windows BitLocker Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634",
+   "CVE-2026-83634"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-72982 Windows Netlogon Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982",
+   "CVE-2026-72982"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-72940 Windows Schannel Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940",
+   "CVE-2026-72940"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
+   "CVE-2026-72934"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352",
+   "CVE-2026-71352"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-71336 Windows Work Folder Service Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336",
+   "CVE-2026-71336"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-71334 Windows NFS Portmapper Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334",
+   "CVE-2026-71334"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-70584 Windows Core Messaging Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584",
+   "CVE-2026-70584"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-70583 Windows Core Messaging Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70583",
+   "CVE-2026-70583"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-70294 Win32k Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70294",
+   "CVE-2026-70294"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252",
+   "CVE-2026-70252"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-70167 Windows Domain Name Service Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167",
+   "CVE-2026-70167"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
+   "CVE-2026-70127"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-70054 Windows NetBIOS Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054",
+   "CVE-2026-70054"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
+   "CVE-2026-69918"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69896 Windows Error Reporting Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896",
+   "CVE-2026-69896"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69875 Windows NTFS Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875",
+   "CVE-2026-69875"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69841 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69841",
+   "CVE-2026-69841"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69675 Windows Network File System Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69675",
+   "CVE-2026-69675"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69625 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69625",
+   "CVE-2026-69625"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620",
+   "CVE-2026-69620"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69619 Windows exFAT File System Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69619",
+   "CVE-2026-69619"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69618 Windows SMB Client Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69618",
+   "CVE-2026-69618"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69591 Windows NTFS Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69591",
+   "CVE-2026-69591"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69582 Windows Volume Manager Extension Driver Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582",
+   "CVE-2026-69582"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577",
+   "CVE-2026-69577"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572",
+   "CVE-2026-69572"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69532 Windows NTFS Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69532",
+   "CVE-2026-69532"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510",
+   "CVE-2026-69510"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69470 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69470",
+   "CVE-2026-69470"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69447 Windows Audio Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69447",
+   "CVE-2026-69447"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69372 Windows Network File System Denial of Service Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69372",
+   "CVE-2026-69372"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69368 Windows Overlay Filter Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69368",
+   "CVE-2026-69368"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69342 Windows DHCP Server Denial of Service Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69342",
+   "CVE-2026-69342"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69331 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69331",
+   "CVE-2026-69331"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314",
+   "CVE-2026-69314"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69301 Windows Win32k Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301",
+   "CVE-2026-69301"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69283 Windows CD-ROM Driver Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283",
+   "CVE-2026-69283"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69270 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270",
+   "CVE-2026-69270"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-69266 Windows DHCP Server Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266",
+   "CVE-2026-69266"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787",
+   "CVE-2026-65787"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-62801 Microsoft PowerShell Security Feature Bypass Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801",
+   "CVE-2026-62801"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-62783 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62783",
+   "CVE-2026-62783"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-62748 Windows Telephony Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62748",
+   "CVE-2026-62748"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-62695 Windows Storage Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62695",
+   "CVE-2026-62695"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688",
+   "CVE-2026-62688"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939",
+   "CVE-2026-61939"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-61359 Windows Storage Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61359",
+   "CVE-2026-61359"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127",
+   "CVE-2026-59127"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
+   "CVE-2026-56172"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-54115 Windows Message Queuing (MSMQ) Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54115",
+   "CVE-2026-54115"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-50485 Windows Hyper-V Denial of Service Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50485",
+   "CVE-2026-50485"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-50453 Windows USB Audio Class Driver Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50453",
+   "CVE-2026-50453"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-50451 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50451",
+   "CVE-2026-50451"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-50333 Windows Spaceport.sys Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50333",
+   "CVE-2026-50333"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
+   "CVE-2026-122920"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-119829 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829",
+   "CVE-2026-119829"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-119825 Win32k Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825",
+   "CVE-2026-119825"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294",
+   "CVE-2026-111294"
+  ],
+  [
+   "2026-12-28T16:00:00+00:00",
+   "CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108403",
+   "CVE-2026-108403"
+  ],
+  [
    "2026-12-23T16:00:00+00:00",
    "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
@@ -23,462 +479,6 @@
    "Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome",
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
    "CVE-2026-155256"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255",
-   "CVE-2026-155255"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252",
-   "CVE-2026-155252"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251",
-   "CVE-2026-155251"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250",
-   "CVE-2026-155250"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248",
-   "CVE-2026-155248"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247",
-   "CVE-2026-155247"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
-   "CVE-2026-155244"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242",
-   "CVE-2026-155242"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
-   "CVE-2026-153241"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237",
-   "CVE-2026-153237"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
-   "CVE-2026-141908"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858",
-   "CVE-2026-141858"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-141842: Incorrect authorization in FileSystem in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842",
-   "CVE-2026-141842"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-141823: Use after free in Accessibility in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823",
-   "CVE-2026-141823"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
-   "CVE-2026-141800"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-141762: Incorrect authorization in Input in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762",
-   "CVE-2026-141762"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751",
-   "CVE-2026-141751"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702",
-   "CVE-2026-141702"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
-   "CVE-2026-96321"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
-   "CVE-2026-105537"
-  ],
-  [
-   "2026-12-22T08:30:02+00:00",
-   "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
-   "CVE-2026-141906"
-  ],
-  [
-   "2026-12-22T08:29:53+00:00",
-   "Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900",
-   "CVE-2026-141900"
-  ],
-  [
-   "2026-12-22T08:29:46+00:00",
-   "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
-   "CVE-2026-141891"
-  ],
-  [
-   "2026-12-22T08:29:39+00:00",
-   "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
-   "CVE-2026-141889"
-  ],
-  [
-   "2026-12-22T08:29:33+00:00",
-   "Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884",
-   "CVE-2026-141884"
-  ],
-  [
-   "2026-12-22T08:29:27+00:00",
-   "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
-   "CVE-2026-141882"
-  ],
-  [
-   "2026-12-22T08:29:21+00:00",
-   "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
-   "CVE-2026-141881"
-  ],
-  [
-   "2026-12-22T08:29:16+00:00",
-   "Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
-   "CVE-2026-141879"
-  ],
-  [
-   "2026-12-22T08:29:10+00:00",
-   "Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
-   "CVE-2026-141872"
-  ],
-  [
-   "2026-12-22T08:29:04+00:00",
-   "Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859",
-   "CVE-2026-141859"
-  ],
-  [
-   "2026-12-22T08:28:58+00:00",
-   "Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849",
-   "CVE-2026-141849"
-  ],
-  [
-   "2026-12-22T08:28:52+00:00",
-   "Chromium CVE-2026-141843: Use after free in PDF in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843",
-   "CVE-2026-141843"
-  ],
-  [
-   "2026-12-22T08:28:46+00:00",
-   "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
-   "CVE-2026-141782"
-  ],
-  [
-   "2026-12-22T08:28:39+00:00",
-   "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
-   "CVE-2026-141774"
-  ],
-  [
-   "2026-12-22T08:28:32+00:00",
-   "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
-   "CVE-2026-141766"
-  ],
-  [
-   "2026-12-22T08:28:25+00:00",
-   "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
-   "CVE-2026-141760"
-  ],
-  [
-   "2026-12-22T08:28:19+00:00",
-   "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
-   "CVE-2026-141726"
-  ],
-  [
-   "2026-12-22T08:28:12+00:00",
-   "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
-   "CVE-2026-141714"
-  ],
-  [
-   "2026-12-22T08:28:06+00:00",
-   "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
-   "CVE-2026-141701"
-  ],
-  [
-   "2026-12-22T08:28:00+00:00",
-   "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
-   "CVE-2026-141687"
-  ],
-  [
-   "2026-12-22T08:27:53+00:00",
-   "Chromium CVE-2026-134401: Improper input validation in Variations in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
-   "CVE-2026-134401"
-  ],
-  [
-   "2026-12-19T05:53:15+00:00",
-   "Chromium CVE-2026-153311: Information leak in Paint in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153311",
-   "CVE-2026-153311"
-  ],
-  [
-   "2026-12-19T05:53:11+00:00",
-   "Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233",
-   "CVE-2026-153233"
-  ],
-  [
-   "2026-12-19T05:53:06+00:00",
-   "Chromium CVE-2026-153128: Use after free in SidePanel in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153128",
-   "CVE-2026-153128"
-  ],
-  [
-   "2026-12-19T05:44:18+00:00",
-   "Chromium CVE-2026-148081: Incorrect authorization in Paint in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148081",
-   "CVE-2026-148081"
-  ],
-  [
-   "2026-12-19T05:44:11+00:00",
-   "Chromium CVE-2026-148009: Incorrect authorization in Paint in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148009",
-   "CVE-2026-148009"
-  ],
-  [
-   "2026-12-19T05:44:05+00:00",
-   "Chromium CVE-2026-147986: Information leak in Paint in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147986",
-   "CVE-2026-147986"
-  ],
-  [
-   "2026-12-19T05:43:59+00:00",
-   "Chromium CVE-2026-147895: Use after free in Loader in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147895",
-   "CVE-2026-147895"
-  ],
-  [
-   "2026-12-19T05:43:51+00:00",
-   "Chromium CVE-2026-147884: Out of bounds read in ANGLE in Google Chrome on on Windows",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147884",
-   "CVE-2026-147884"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153331: Out of bounds write in V8 in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153331",
-   "CVE-2026-153331"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153330: UI misrepresentation in Autofill in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153330",
-   "CVE-2026-153330"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153329: Improper state validation in FileSystem in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153329",
-   "CVE-2026-153329"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153328: Use after free in Omnibox in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153328",
-   "CVE-2026-153328"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153327: Concurrent execution using shared resource with improper synchronization in WebCodecs in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153327",
-   "CVE-2026-153327"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153326: Use after free in SidePanel in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153326",
-   "CVE-2026-153326"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153325: Use after free in CSS in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153325",
-   "CVE-2026-153325"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153323: Use after free in Fieldset in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153323",
-   "CVE-2026-153323"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153322: Use after free in Bluetooth in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153322",
-   "CVE-2026-153322"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153321: Use after free in Workers in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153321",
-   "CVE-2026-153321"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153320: Use after free in Layout in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153320",
-   "CVE-2026-153320"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153319: Missing authorization in Navigation in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153319",
-   "CVE-2026-153319"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153318: Use after free in OptimizationGuide in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153318",
-   "CVE-2026-153318"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153317: Uninitialized resource in Skia in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153317",
-   "CVE-2026-153317"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153316: Use after free in PageInfo in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153316",
-   "CVE-2026-153316"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153315: Use after free in Paint in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153315",
-   "CVE-2026-153315"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153314: Use after free in MediaCapture in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153314",
-   "CVE-2026-153314"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153313: Incorrect authorization in Media in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153313",
-   "CVE-2026-153313"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153312: Information leak in Loader in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153312",
-   "CVE-2026-153312"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153310: Incorrect authorization in Cache in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153310",
-   "CVE-2026-153310"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153309: UI misrepresentation in Payments in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153309",
-   "CVE-2026-153309"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153308: Buffer overflow in ThreadPool in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153308",
-   "CVE-2026-153308"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153307: Incorrect authorization in Paint in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153307",
-   "CVE-2026-153307"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153306: Use after free in Loader in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153306",
-   "CVE-2026-153306"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153305: Out of bounds read in Skia in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153305",
-   "CVE-2026-153305"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153303: Use after free in MediaStream in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153303",
-   "CVE-2026-153303"
-  ],
-  [
-   "2026-12-18T16:00:00+00:00",
-   "Chromium CVE-2026-153302: Incorrect authorization in SiteIsolation in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153302",
-   "CVE-2026-153302"
   ]
  ],
  "cs": [
@@ -822,12 +822,6 @@
   ],
   [
    "2026-11-10T07:00:00+00:00",
-   "Improper control of generation of code in GUI",
-   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-227",
-   ""
-  ],
-  [
-   "2026-11-10T07:00:00+00:00",
    "Improper control of generation of code",
    "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-230",
    ""
@@ -842,6 +836,12 @@
    "2026-11-10T07:00:00+00:00",
    "Improper authentication in releasecontrol",
    "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-212",
+   ""
+  ],
+  [
+   "2026-11-10T07:00:00+00:00",
+   "Heap-based buffer overflow",
+   "https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-232",
    ""
   ]
  ],
@@ -2125,6 +2125,24 @@
  ],
  "fr": [
   [
+   "2026-12-28T00:00:00+00:00",
+   "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+   ""
+  ],
+  [
+   "2026-12-28T00:00:00+00:00",
+   "Vulnérabilité dans Forgejo (28 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   ""
+  ],
+  [
+   "2026-12-28T00:00:00+00:00",
+   "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+   ""
+  ],
+  [
    "2026-12-24T00:00:00+00:00",
    "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
@@ -2285,24 +2303,6 @@
    "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
    ""
-  ],
-  [
-   "2026-12-11T00:00:00+00:00",
-   "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-   ""
-  ],
-  [
-   "2026-12-11T00:00:00+00:00",
-   "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-   ""
-  ],
-  [
-   "2026-12-11T00:00:00+00:00",
-   "Multiples vulnérabilités dans Samba (11 décembre 2026)",
-   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
-   ""
   ]
  ],
  "fr2": [
@@ -2393,183 +2393,183 @@
  ],
  "de": [
   [
-   "2026-12-24T12:30:46+00:00",
-   "[NEU] [hoch] MongoDB Ops Manager, MCP Server und Compass: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5540",
+   "2026-12-28T12:35:46+00:00",
+   "[NEU] [niedrig] QT: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5566",
    ""
   ],
   [
-   "2026-12-24T12:20:46+00:00",
-   "[NEU] [mittel] vllm: Schwachstellen ermöglicht Denial of Service",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5538",
+   "2026-12-28T12:30:46+00:00",
+   "[NEU] [niedrig] Sonatype Nexus Repository Manager: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5565",
    ""
   ],
   [
-   "2026-12-24T12:20:46+00:00",
-   "[NEU] [hoch] Amazon Deep Java Library: Mehrere Schwachstellen ermöglichen Codeausführung",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5539",
+   "2026-12-28T12:30:46+00:00",
+   "[NEU] [mittel] wpa_supplicant und hostapd: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5564",
    ""
   ],
   [
-   "2026-12-24T12:15:47+00:00",
-   "[NEU] [UNGEPATCHT] [mittel] Keycloak: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5537",
-   ""
-  ],
-  [
-   "2026-12-24T12:15:46+00:00",
-   "[NEU] [hoch] Webmin: Mehrere Schwachstellen ermöglichen Erlangen von Administratorrechten",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5536",
-   ""
-  ],
-  [
-   "2026-12-24T12:05:47+00:00",
-   "[UPDATE] [mittel] HAProxy: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409",
-   ""
-  ],
-  [
-   "2026-12-24T12:05:46+00:00",
-   "[UPDATE] [mittel] HAProxy : Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510",
-   ""
-  ],
-  [
-   "2026-12-24T11:50:46+00:00",
-   "[NEU] [mittel] cpio: Schwachstelle ermöglicht Manipulation von Dateien",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5535",
-   ""
-  ],
-  [
-   "2026-12-24T11:45:47+00:00",
-   "[NEU] [hoch] Citrix Systems UniconOS: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5534",
-   ""
-  ],
-  [
-   "2026-12-24T11:45:46+00:00",
-   "[NEU] [hoch] Uptime Kuma: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5533",
-   ""
-  ],
-  [
-   "2026-12-24T11:40:46+00:00",
-   "[NEU] [mittel] Microsoft Windows und Windows Server: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und Manipulation von Daten",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5532",
-   ""
-  ],
-  [
-   "2026-12-24T11:20:46+00:00",
-   "[NEU] [mittel] DENX U-Boot: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5531",
-   ""
-  ],
-  [
-   "2026-12-24T10:55:47+00:00",
-   "[NEU] [mittel] MISP: Schwachstelle ermöglicht Cross-Site Scripting",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5530",
-   ""
-  ],
-  [
-   "2026-12-24T10:55:47+00:00",
-   "[NEU] [hoch] Red Hat OpenShift External Secrets Operator: Schwachstelle ermöglicht Erlangen von Administratorrechten",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5528",
-   ""
-  ],
-  [
-   "2026-12-24T10:55:47+00:00",
-   "[NEU] [UNGEPATCHT] [mittel] poppler: Mehrere Schwachstellen ermöglichen Cross-Site Scripting",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5529",
-   ""
-  ],
-  [
-   "2026-12-24T10:55:46+00:00",
-   "[NEU] [mittel] LiteLLM: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5527",
-   ""
-  ],
-  [
-   "2026-12-24T10:50:47+00:00",
-   "[NEU] [mittel] n8n: Schwachstelle ermöglicht Offenlegung von Informationen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5526",
-   ""
-  ],
-  [
-   "2026-12-24T10:50:46+00:00",
-   "[NEU] [mittel] rsyslog: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5525",
-   ""
-  ],
-  [
-   "2026-12-24T10:45:47+00:00",
-   "[NEU] [mittel] IBM DB2 und Developer Extension: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5524",
-   ""
-  ],
-  [
-   "2026-12-24T10:45:46+00:00",
-   "[UPDATE] [niedrig] PHP: Schwachstelle ermöglicht Manipulation von Dateien",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3116",
-   ""
-  ],
-  [
-   "2026-12-24T10:45:46+00:00",
-   "[NEU] [hoch] IBM Business Automation Workflow: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5523",
-   ""
-  ],
-  [
-   "2026-12-24T10:41:13+00:00",
+   "2026-12-28T12:25:47+00:00",
    "[UPDATE] [hoch] PHP: Mehrere Schwachstellen",
    "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5384",
    ""
   ],
   [
-   "2026-12-24T10:40:47+00:00",
-   "[NEU] [hoch] IBM App Connect Enterprise Certified Container: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5522",
+   "2026-12-28T12:25:47+00:00",
+   "[NEU] [hoch] vim: Mehrere Schwachstellen ermöglichen Codeausführung",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5550",
    ""
   ],
   [
-   "2026-12-24T10:40:46+00:00",
-   "[NEU] [hoch] Dell Data Protection Advisor: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5521",
+   "2026-12-28T12:25:46+00:00",
+   "[UPDATE] [niedrig] PHP: Schwachstelle ermöglicht Manipulation von Dateien",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3116",
    ""
   ],
   [
-   "2026-12-24T10:35:46+00:00",
-   "[NEU] [hoch] IBM Security Verify Access: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5520",
+   "2026-12-28T12:25:46+00:00",
+   "[NEU] [mittel] Debian und Ubuntu Linux Anacron-Paket: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit Administratorrechten",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5543",
    ""
   ],
   [
-   "2026-12-24T10:31:32+00:00",
-   "[UPDATE] [niedrig] ffmpeg: Schwachstelle ermöglicht Offenlegung von Informationen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4818",
+   "2026-12-28T12:25:46+00:00",
+   "[NEU] [hoch] PostgreSQL ODBC Driver: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5563",
    ""
   ],
   [
-   "2026-12-24T10:31:32+00:00",
-   "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4865",
+   "2026-12-28T12:20:46+00:00",
+   "[NEU] [niedrig] Gitea: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5562",
    ""
   ],
   [
-   "2026-12-24T10:31:31+00:00",
-   "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4764",
+   "2026-12-28T12:15:46+00:00",
+   "[UPDATE] [mittel] Wireshark: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5353",
    ""
   ],
   [
-   "2026-12-24T10:31:31+00:00",
-   "[UPDATE] [hoch] Red Hat Satellite (python3.12, openvox-agent: ruby): Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4817",
+   "2026-12-28T12:15:46+00:00",
+   "[NEU] [mittel] QT: Schwachstelle ermöglicht Denial of Service",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5545",
    ""
   ],
   [
-   "2026-12-24T10:31:10+00:00",
-   "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4282",
+   "2026-12-28T12:10:47+00:00",
+   "[NEU] [mittel] vllm: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5560",
+   ""
+  ],
+  [
+   "2026-12-28T12:10:47+00:00",
+   "[NEU] [mittel] OpenBSD: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5561",
+   ""
+  ],
+  [
+   "2026-12-28T12:05:46+00:00",
+   "[NEU] [mittel] Dropbear SSH: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5559",
+   ""
+  ],
+  [
+   "2026-12-28T12:00:46+00:00",
+   "[NEU] [UNGEPATCHT] [kritisch] Cacti: Schwachstelle ermöglicht Privilegieneskalation und Umgehen von Sicherheitsvorkehrungen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5558",
+   ""
+  ],
+  [
+   "2026-12-28T11:55:46+00:00",
+   "[NEU] [mittel] Budibase: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5557",
+   ""
+  ],
+  [
+   "2026-12-28T11:50:46+00:00",
+   "[NEU] [niedrig] libsndfile: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5553",
+   ""
+  ],
+  [
+   "2026-12-28T11:50:46+00:00",
+   "[NEU] [mittel] WP Royal Royal Elementor Addons: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5555",
+   ""
+  ],
+  [
+   "2026-12-28T11:50:46+00:00",
+   "[NEU] [kritisch] PJSIP: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5554",
+   ""
+  ],
+  [
+   "2026-12-28T11:50:46+00:00",
+   "[NEU] [hoch] Verdaccio: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5556",
+   ""
+  ],
+  [
+   "2026-12-28T11:45:47+00:00",
+   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:49+00:00",
+   "[UPDATE] [mittel] FasterXML Jackson: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2350",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:49+00:00",
+   "[UPDATE] [hoch] FasterXML Jackson: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2058",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:48+00:00",
+   "[NEU] [mittel] Apache Commons Lang: Mehrere Schwachstellen ermöglichen DoS und Manipulation von Daten",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5551",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:48+00:00",
+   "[NEU] [UNGEPATCHT] [niedrig] GCC Cortex-M Security Extensions: Schwachstelle ermöglicht Manipulation von Daten",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5552",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:47+00:00",
+   "[NEU] [mittel] SQLite: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5548",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:47+00:00",
+   "[NEU] [mittel] ProFTPD: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5546",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:47+00:00",
+   "[NEU] [hoch] Apache Airflow Providers: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5549",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:47+00:00",
+   "[NEU] [hoch] Apache ActiveMQ: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5547",
+   ""
+  ],
+  [
+   "2026-12-28T11:35:46+00:00",
+   "[NEU] [mittel] Argo Workflows: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5541",
    ""
   ]
  ],
@@ -3301,6 +3301,12 @@
  ],
  "u42": [
   [
+   "2026-12-28T15:00:14+00:00",
+   "Abuse With RMMs: The Needle in a Haystack",
+   "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   ""
+  ],
+  [
    "2026-12-23T23:00:36+00:00",
    "2026 Wrapped: Unit 42 Insights Edition",
    "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
@@ -3382,12 +3388,6 @@
    "2026-12-01T23:00:43+00:00",
    "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
    "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-   ""
-  ],
-  [
-   "2026-12-01T21:45:59+00:00",
-   "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-   "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
    ""
   ]
  ],
@@ -3947,64 +3947,58 @@
  ],
  "cir": [
   [
-   "2026-12-28T04:33:52.868000+00:00",
-   "CVE-2026-160697",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160697",
-   "CVE-2026-160697"
+   "2026-12-24T00:05:08.135000+00:00",
+   "CVE-2026-154779 — Open WebUI: Any authenticated user can freeze the instance via regex backtracking on a stored chat message",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154779",
+   "CVE-2026-154779"
   ],
   [
-   "2026-12-28T04:30:17.614000+00:00",
-   "CVE-2026-160496 — ai-action code-ollama grep_search grep.ts grepSearch os command injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160496",
-   "CVE-2026-160496"
+   "2026-12-23T23:59:00.066000+00:00",
+   "CVE-2026-154777 — Open WebUI: A user without access can copy a shared chat via a clone that races the owner revoking the share",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154777",
+   "CVE-2026-154777"
   ],
   [
-   "2026-12-28T04:28:28.572000+00:00",
-   "CVE-2026-160696",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160696",
-   "CVE-2026-160696"
+   "2026-12-23T23:54:27.581000+00:00",
+   "CVE-2026-154715 — Open WebUI: A private channel member can end other members' encrypted chat via a malformed request",
+   "https://vulnerability.circl.lu/vuln/cve-2026-154715",
+   "CVE-2026-154715"
   ],
   [
-   "2026-12-28T04:28:16.425000+00:00",
-   "CVE-2026-157207",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157207",
-   "CVE-2026-157207"
+   "2026-12-23T23:49:25.725000+00:00",
+   "CVE-2026-159133 — GoClaw 3.15.0-beta.44 through 3.15.0-beta.362 Privilege Escalation via Browser Pairing",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159133",
+   "CVE-2026-159133"
   ],
   [
-   "2026-12-28T04:27:09.899000+00:00",
-   "CVE-2026-157206",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157206",
-   "CVE-2026-157206"
+   "2026-12-23T23:49:15.714000+00:00",
+   "CVE-2026-159142 — FileGator 8.0.0-rc1 before 8.1.3 Privilege Persistence via Password Change",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159142",
+   "CVE-2026-159142"
   ],
   [
-   "2026-12-28T04:25:57.871000+00:00",
-   "CVE-2026-157205",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157205",
-   "CVE-2026-157205"
+   "2026-12-23T14:15:25.548000+00:00",
+   "CVE-2026-158820 — Emlog Pro before 2.6.27 Path Traversal via plugin Parameter in plugin_user.php",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158820",
+   "CVE-2026-158820"
   ],
   [
-   "2026-12-28T04:24:03.384000+00:00",
-   "CVE-2026-157204",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157204",
-   "CVE-2026-157204"
+   "2026-12-23T14:15:22.129000+00:00",
+   "CVE-2026-158823 — Teable before 2026-09-02T03-16-51Z.2899 SSRF via data-db Preflight Endpoint",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158823",
+   "CVE-2026-158823"
   ],
   [
-   "2026-12-28T04:22:45.731000+00:00",
-   "CVE-2026-109840",
-   "https://vulnerability.circl.lu/vuln/cve-2026-109840",
-   "CVE-2026-109840"
+   "2026-12-23T14:15:18.827000+00:00",
+   "CVE-2026-158826 — Flextype CMS through 1.0.0-alpha.3 Incorrect Authorization via Entries REST API",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158826",
+   "CVE-2026-158826"
   ],
   [
-   "2026-12-28T04:22:00.567000+00:00",
-   "CVE-2026-160695",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160695",
-   "CVE-2026-160695"
-  ],
-  [
-   "2026-12-25T07:48:00.796000+00:00",
-   "CVE-2026-158846",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158846",
-   "CVE-2026-158846"
+   "2026-12-23T14:15:15.365000+00:00",
+   "CVE-2026-158829 — Blackboard LMS through 0.1.15 Cross-Tenant Team Member Disclosure via TeamsController",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158829",
+   "CVE-2026-158829"
   ]
  ],
  "red": [
@@ -4016,6 +4010,36 @@
   ]
  ],
  "usn": [
+  [
+   "2026-12-28T12:45:59+00:00",
+   "USN-9929-1: curl regression",
+   "https://ubuntu.com/security/notices/USN-9929-1",
+   "CVE-2026-8286 CVE-2026-8932"
+  ],
+  [
+   "2026-12-28T12:08:49+00:00",
+   "USN-8171-2: Vim regression",
+   "https://ubuntu.com/security/notices/USN-8171-2",
+   "CVE-2026-32249 CVE-2026-33412 CVE-2026-34982"
+  ],
+  [
+   "2026-12-28T11:31:56+00:00",
+   "USN-9064-3: Pillow regression",
+   "https://ubuntu.com/security/notices/USN-9064-3",
+   "CVE-2026-112390 CVE-2026-112391 CVE-2026-112392 CVE-2026-112393 CVE-2026-112394 CVE-2026-112395 CVE-2026-112396 CVE-2026-112397 CVE-2026-112398 CVE-2026-112399 CVE-2026-112400 CVE-2026-112401 CVE-2026-112402 CVE-2026-112403 CVE-2026-112404 CVE-2026-112405 CVE-2026-112406 CVE-2026-112901"
+  ],
+  [
+   "2026-12-28T11:03:33+00:00",
+   "USN-9888-4: PHP regression",
+   "https://ubuntu.com/security/notices/USN-9888-4",
+   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150387 CVE-2026-150630 CVE-2026-150690 CVE-2026-150691 CVE-2026-150728 CVE-2026-150739 CVE-2026-151055 CVE-2026-151056 CVE-2026-151070 CVE-2026-151083 CVE-2026-151112 CVE-2026-151113"
+  ],
+  [
+   "2026-12-28T10:30:27+00:00",
+   "USN-9928-1: Sudo vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9928-1",
+   "CVE-2026-155025 CVE-2026-155918"
+  ],
   [
    "2026-12-25T10:15:48+00:00",
    "USN-9926-1: Anacron vulnerability",
@@ -4045,36 +4069,6 @@
    "USN-9923-1: GNU C Library vulnerabilities",
    "https://ubuntu.com/security/notices/USN-9923-1",
    "CVE-2026-146837 CVE-2026-146838 CVE-2026-148716"
-  ],
-  [
-   "2026-12-23T19:57:09+00:00",
-   "USN-9916-1: libheif regression",
-   "https://ubuntu.com/security/notices/USN-9916-1",
-   "CVE-2024-25269 CVE-2025-68431"
-  ],
-  [
-   "2026-12-23T19:55:16+00:00",
-   "USN-9905-1: Linux kernel (Xilinx) vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9905-1",
-   "CVE-2023-20585 CVE-2025-10263"
-  ],
-  [
-   "2026-12-23T18:09:56+00:00",
-   "USN-9922-1: Linux kernel (NVIDIA Tegra) vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9922-1",
-   ""
-  ],
-  [
-   "2026-12-23T18:08:03+00:00",
-   "USN-9921-1: Linux kernel vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9921-1",
-   "CVE-2022-49349 CVE-2025-39743 CVE-2026-68121"
-  ],
-  [
-   "2026-12-23T18:07:49+00:00",
-   "USN-9920-1: Linux kernel vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9920-1",
-   "CVE-2022-49349 CVE-2026-139281 CVE-2026-68121 CVE-2026-99362"
   ]
  ],
  "deb": [
