@@ -1,6 +1,84 @@
 {
  "ms": [
   [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
+   "CVE-2026-87709"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830",
+   "CVE-2026-83830"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898",
+   "CVE-2026-69898"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+   "CVE-2026-69720"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
+   "CVE-2026-69617"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+   "CVE-2026-69386"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
+   "CVE-2026-62703"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701",
+   "CVE-2026-62701"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560",
+   "CVE-2026-122560"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
+   "CVE-2026-122505"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+   "CVE-2026-119872"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2026-119856 Win32k Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856",
+   "CVE-2026-119856"
+  ],
+  [
+   "2026-12-29T16:00:00+00:00",
+   "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256",
+   "CVE-2018-8256"
+  ],
+  [
    "2026-12-28T16:00:00+00:00",
    "CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability",
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921",
@@ -401,84 +479,6 @@
    "CVE-2026-54115 Windows Message Queuing (MSMQ) Elevation of Privilege Vulnerability",
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54115",
    "CVE-2026-54115"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-50485 Windows Hyper-V Denial of Service Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50485",
-   "CVE-2026-50485"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-50453 Windows USB Audio Class Driver Information Disclosure Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50453",
-   "CVE-2026-50453"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-50451 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50451",
-   "CVE-2026-50451"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-50333 Windows Spaceport.sys Elevation of Privilege Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50333",
-   "CVE-2026-50333"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
-   "CVE-2026-122920"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-119829 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829",
-   "CVE-2026-119829"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-119825 Win32k Information Disclosure Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825",
-   "CVE-2026-119825"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294",
-   "CVE-2026-111294"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108403",
-   "CVE-2026-108403"
-  ],
-  [
-   "2026-12-23T16:00:00+00:00",
-   "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-   "CVE-2026-142748"
-  ],
-  [
-   "2026-12-23T16:00:00+00:00",
-   "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
-   "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
-   "CVE-2026-126983"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
-   "CVE-2026-155257"
-  ],
-  [
-   "2026-12-22T16:00:00+00:00",
-   "Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
-   "CVE-2026-155256"
   ]
  ],
  "cs": [
@@ -1761,6 +1761,12 @@
  ],
  "cisa": [
   [
+   "2026-12-29T12:00:00+00:00",
+   "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "CVE-2020-15175 CVE-2026-149358 CVE-2026-161211 CVE-2026-52728"
+  ],
+  [
    "2026-12-28T12:00:00+00:00",
    "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -1915,12 +1921,6 @@
    "Schneider Electric PowerLogic Engineering Suite",
    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
    "CVE-2026-132613"
-  ],
-  [
-   "2026-12-15T12:00:00+00:00",
-   "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "CVE-2026-127148"
   ],
   [
    "2026-12-15T12:00:00+00:00",
@@ -3849,6 +3849,12 @@
  ],
  "opencti": [
   [
+   "2026-12-29T19:18:13+00:00",
+   "2027 will be unpredictable. Here's what we predict anyway",
+   "https://filigran.io/blog/2027-cybersecurity-predictions",
+   ""
+  ],
+  [
    "2026-12-16T13:51:31+00:00",
    "Secure by design: deploying remote OpenCTI connectors",
    "https://filigran.io/blog/secure-by-design-deploying-remote-opencti-connectors",
@@ -3941,58 +3947,64 @@
  ],
  "cir": [
   [
-   "2026-12-29T15:47:24.929000+00:00",
-   "CVE-2026-161713 — mm/vma: drop mm asynchronously in vma_start_read()",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161713",
-   "CVE-2026-161713"
+   "2026-12-29T21:47:37.551000+00:00",
+   "CVE-2026-162274 — Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162274",
+   "CVE-2026-162274"
   ],
   [
-   "2026-12-29T15:47:24.410000+00:00",
-   "CVE-2026-161712 — kernfs: recheck of->released after acquiring the active reference",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161712",
-   "CVE-2026-161712"
+   "2026-12-29T21:46:08.369000+00:00",
+   "CVE-2026-162270 — glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblin…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162270",
+   "CVE-2026-162270"
   ],
   [
-   "2026-12-29T15:47:23.884000+00:00",
-   "CVE-2026-161711 — mm, swap: fix potential NULL dereference when trying a sleep table allocation",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161711",
-   "CVE-2026-161711"
+   "2026-12-29T21:45:02.431000+00:00",
+   "CVE-2026-162268 — Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162268",
+   "CVE-2026-162268"
   ],
   [
-   "2026-12-29T15:47:23.358000+00:00",
-   "CVE-2026-161710 — efistub/x86: Fix the size type of the Apple properties protocol",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161710",
-   "CVE-2026-161710"
+   "2026-12-29T21:41:48.221000+00:00",
+   "CVE-2026-162253 — ws: Memory exhaustion DoS via retained backing buffers",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162253",
+   "CVE-2026-162253"
   ],
   [
-   "2026-12-29T15:47:22.768000+00:00",
-   "CVE-2026-161709 — futex: Don't check lock_ptr of an unqueued requeue-PI waiter",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161709",
-   "CVE-2026-161709"
+   "2026-12-29T21:41:34.875000+00:00",
+   "CVE-2026-162144 — needle 3.5.2 before 3.5.3 and 4.0.0 before 4.0.1 Multipart Field Injection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162144",
+   "CVE-2026-162144"
   ],
   [
-   "2026-12-29T15:47:22.241000+00:00",
-   "CVE-2026-161708 — Bluetooth: RFCOMM: hold port reference during TTY registration",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161708",
-   "CVE-2026-161708"
+   "2026-12-29T21:41:33.728000+00:00",
+   "CVE-2026-162145 — needle 3.5.1 before 3.5.3 and 4.0.0 before 4.0.1 Redirect Restriction Bypass via Location Header",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162145",
+   "CVE-2026-162145"
   ],
   [
-   "2026-12-29T15:47:21.682000+00:00",
-   "CVE-2026-161707 — fork: Don't let copy_exec_state() fail before rt_mutex_init_task()",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161707",
-   "CVE-2026-161707"
+   "2026-12-29T21:41:32.556000+00:00",
+   "CVE-2026-162146 — Needle before 2.9.2, 3.5.3, and 4.0.1 Denial of Service via Compressed Response",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162146",
+   "CVE-2026-162146"
   ],
   [
-   "2026-12-29T15:47:21.131000+00:00",
-   "CVE-2026-161706 — ipv6: fix MSG_SPLICE_PAGES with a dst trailer in __ip6_append_data()",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161706",
-   "CVE-2026-161706"
+   "2026-12-29T21:41:31.331000+00:00",
+   "CVE-2026-162147 — needle before 2.9.2, 3.5.3, and 4.0.1 Denial of Service via Uncaught Exception",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162147",
+   "CVE-2026-162147"
   ],
   [
-   "2026-12-29T05:11:30+00:00",
-   "CVE-2026-161409",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161409",
-   "CVE-2026-161409"
+   "2026-12-29T21:41:30.044000+00:00",
+   "CVE-2026-162148 — Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 Improper Certificate Validation via Shared Agent",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162148",
+   "CVE-2026-162148"
+  ],
+  [
+   "2026-12-29T21:41:28.893000+00:00",
+   "CVE-2026-162149 — adm-zip 0.5.15 before 0.6.2 Denial of Service via Deeply Nested Entry Names",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162149",
+   "CVE-2026-162149"
   ]
  ],
  "red": [
@@ -4004,6 +4016,18 @@
   ]
  ],
  "usn": [
+  [
+   "2026-12-29T17:27:40+00:00",
+   "USN-9935-1: UKUI Control Center vulnerability",
+   "https://ubuntu.com/security/notices/USN-9935-1",
+   ""
+  ],
+  [
+   "2026-12-29T16:46:40+00:00",
+   "USN-9934-1: cryptsetup vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9934-1",
+   "CVE-2026-154195 CVE-2026-154197"
+  ],
   [
    "2026-12-29T12:31:46+00:00",
    "USN-9927-1: SQLite vulnerabilities",
@@ -4051,18 +4075,6 @@
    "USN-9064-3: Pillow regression",
    "https://ubuntu.com/security/notices/USN-9064-3",
    "CVE-2026-112390 CVE-2026-112391 CVE-2026-112392 CVE-2026-112393 CVE-2026-112394 CVE-2026-112395 CVE-2026-112396 CVE-2026-112397 CVE-2026-112398 CVE-2026-112399 CVE-2026-112400 CVE-2026-112401 CVE-2026-112402 CVE-2026-112403 CVE-2026-112404 CVE-2026-112405 CVE-2026-112406 CVE-2026-112901"
-  ],
-  [
-   "2026-12-28T11:03:33+00:00",
-   "USN-9888-4: PHP regression",
-   "https://ubuntu.com/security/notices/USN-9888-4",
-   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150387 CVE-2026-150630 CVE-2026-150690 CVE-2026-150691 CVE-2026-150728 CVE-2026-150739 CVE-2026-151055 CVE-2026-151056 CVE-2026-151070 CVE-2026-151083 CVE-2026-151112 CVE-2026-151113"
-  ],
-  [
-   "2026-12-28T10:30:27+00:00",
-   "USN-9928-1: Sudo vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9928-1",
-   "CVE-2026-155025 CVE-2026-155918"
   ]
  ],
  "deb": [
