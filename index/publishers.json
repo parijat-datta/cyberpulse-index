@@ -2393,6 +2393,12 @@
  ],
  "de": [
   [
+   "2026-12-29T07:25:46+00:00",
+   "[UPDATE] [mittel] Mattermost: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4946",
+   ""
+  ],
+  [
    "2026-12-28T12:35:46+00:00",
    "[NEU] [niedrig] QT: Schwachstelle ermöglicht Offenlegung von Informationen",
    "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5566",
@@ -2565,15 +2571,15 @@
    "[NEU] [hoch] Apache ActiveMQ: Mehrere Schwachstellen",
    "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5547",
    ""
-  ],
-  [
-   "2026-12-28T11:35:46+00:00",
-   "[NEU] [mittel] Argo Workflows: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5541",
-   ""
   ]
  ],
  "nl3": [
+  [
+   "2026-12-29T07:51:15+00:00",
+   "NCSC-2026-0601 [1.00] [M/H] Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601",
+   "CVE-2026-160619 CVE-2026-160620"
+  ],
   [
    "2026-12-24T13:05:16+00:00",
    "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
@@ -2717,12 +2723,6 @@
    "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
    "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
    "CVE-2026-114938 CVE-2026-133949"
-  ],
-  [
-   "2026-12-16T14:04:03+00:00",
-   "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
-   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
-   "CVE-2026-127510"
   ]
  ],
  "se": [
@@ -3947,58 +3947,58 @@
  ],
  "cir": [
   [
-   "2026-12-28T23:43:13.106000+00:00",
-   "CVE-2026-148113 — Any reader can crash the whole server process through SearchFile",
-   "https://vulnerability.circl.lu/vuln/cve-2026-148113",
-   "CVE-2026-148113"
+   "2026-12-29T07:33:10.393000+00:00",
+   "CVE-2026-159895 — WordPress RegistrationMagic plugin < 6.1.0.6 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159895",
+   "CVE-2026-159895"
   ],
   [
-   "2026-12-28T23:39:25.696000+00:00",
-   "CVE-2026-155411 — trace() exposes all orgs' recent queries and server logs without permission",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155411",
-   "CVE-2026-155411"
+   "2026-12-29T07:32:31.257000+00:00",
+   "CVE-2026-159807 — WordPress Cost Calculator Builder plugin < 4.0.22 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159807",
+   "CVE-2026-159807"
   ],
   [
-   "2026-12-28T23:33:41.436000+00:00",
-   "CVE-2026-150054 — Insecure token generation",
-   "https://vulnerability.circl.lu/vuln/cve-2026-150054",
-   "CVE-2026-150054"
+   "2026-12-29T07:32:29.081000+00:00",
+   "CVE-2026-159813 — WordPress MasterStudy LMS plugin < 3.7.62 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159813",
+   "CVE-2026-159813"
   ],
   [
-   "2026-12-28T23:32:54.002000+00:00",
-   "CVE-2026-155410 — starl() lets users without NETWORK make server-side HTTP requests (SSRF)",
-   "https://vulnerability.circl.lu/vuln/cve-2026-155410",
-   "CVE-2026-155410"
+   "2026-12-29T07:32:07.120000+00:00",
+   "CVE-2026-159806 — WordPress Motors plugin < 1.4.132 - Cross Site Request Forgery (CSRF) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159806",
+   "CVE-2026-159806"
   ],
   [
-   "2026-12-28T23:30:52.276000+00:00",
-   "CVE-2026-160618 — Scan destination validation",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160618",
-   "CVE-2026-160618"
+   "2026-12-29T07:17:44.966000+00:00",
+   "CVE-2026-159805 — WordPress Motors plugin < 1.4.132 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159805",
+   "CVE-2026-159805"
   ],
   [
-   "2026-12-28T23:27:31.955000+00:00",
-   "CVE-2026-160621 — Insufficient restrictions on card number conversion scripts",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160621",
-   "CVE-2026-160621"
+   "2026-12-29T07:17:37.558000+00:00",
+   "CVE-2026-159803 — WordPress MasterStudy LMS plugin < 3.7.62 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159803",
+   "CVE-2026-159803"
   ],
   [
-   "2026-12-28T23:26:13.512000+00:00",
-   "CVE-2026-160617 — Sensitive settings exposure",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160617",
-   "CVE-2026-160617"
+   "2026-12-29T07:17:15.023000+00:00",
+   "CVE-2026-159799 — WordPress Motors plugin < 1.4.132 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-159799",
+   "CVE-2026-159799"
   ],
   [
-   "2026-12-28T23:24:06.325000+00:00",
-   "CVE-2026-160616 — Configuration can be changed by non-privileged users",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160616",
-   "CVE-2026-160616"
+   "2026-12-29T07:10:52.686000+00:00",
+   "CVE-2026-161381",
+   "https://vulnerability.circl.lu/vuln/cve-2026-161381",
+   "CVE-2026-161381"
   ],
   [
-   "2026-12-28T23:21:32.279000+00:00",
-   "CVE-2026-160620 — Privilege escalation via improper Unicode handling",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160620",
-   "CVE-2026-160620"
+   "2026-12-01T09:37:45.643000+00:00",
+   "CVE-2026-140884 — Keycloak-services: keycloak-services: second review profile submission clears email edited marker",
+   "https://vulnerability.circl.lu/vuln/cve-2026-140884",
+   "CVE-2026-140884"
   ]
  ],
  "red": [
@@ -4010,6 +4010,18 @@
   ]
  ],
  "usn": [
+  [
+   "2026-12-29T05:16:56+00:00",
+   "USN-9931-1: libjxl vulnerability",
+   "https://ubuntu.com/security/notices/USN-9931-1",
+   ""
+  ],
+  [
+   "2026-12-29T03:03:45+00:00",
+   "USN-9930-1: rsyslog vulnerability",
+   "https://ubuntu.com/security/notices/USN-9930-1",
+   ""
+  ],
   [
    "2026-12-28T12:45:59+00:00",
    "USN-9929-1: curl regression",
@@ -4057,18 +4069,6 @@
    "USN-9924-1: PHP vulnerability",
    "https://ubuntu.com/security/notices/USN-9924-1",
    ""
-  ],
-  [
-   "2026-12-24T02:19:47+00:00",
-   "USN-9888-3: PHP regression",
-   "https://ubuntu.com/security/notices/USN-9888-3",
-   "CVE-2024-8928 CVE-2026-128988 CVE-2026-150387 CVE-2026-150630 CVE-2026-150728 CVE-2026-151055 CVE-2026-151056 CVE-2026-151070 CVE-2026-151083 CVE-2026-151112 CVE-2026-151113"
-  ],
-  [
-   "2026-12-23T21:12:00+00:00",
-   "USN-9923-1: GNU C Library vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9923-1",
-   "CVE-2026-146837 CVE-2026-146838 CVE-2026-148716"
   ]
  ],
  "deb": [
