@@ -1603,6 +1603,12 @@
  ],
  "isc": [
   [
+   "2026-12-30T15:45:03+00:00",
+   "People Remember how you Make them Feel, (Wed, Dec 30th)",
+   "https://isc.sans.edu/diary/rss/33662",
+   ""
+  ],
+  [
    "2026-12-29T15:39:31+00:00",
    "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
    "https://isc.sans.edu/diary/rss/33660",
@@ -1654,12 +1660,6 @@
    "2026-12-21T12:07:47+00:00",
    "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
    "https://isc.sans.edu/diary/rss/33644",
-   ""
-  ],
-  [
-   "2026-12-21T02:05:17+00:00",
-   "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-   "https://isc.sans.edu/diary/rss/33642",
    ""
   ]
  ],
@@ -2126,8 +2126,20 @@
  "fr": [
   [
    "2026-12-30T00:00:00+00:00",
+   "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+   ""
+  ],
+  [
+   "2026-12-30T00:00:00+00:00",
    "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+   ""
+  ],
+  [
+   "2026-12-30T00:00:00+00:00",
+   "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
    ""
   ],
   [
@@ -2264,12 +2276,6 @@
   ],
   [
    "2026-12-11T00:00:00+00:00",
-   "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
-   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
-   "CVE-2026-105519"
-  ],
-  [
-   "2026-12-11T00:00:00+00:00",
    "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
    ""
@@ -2296,12 +2302,6 @@
    "2026-12-11T00:00:00+00:00",
    "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
-   ""
-  ],
-  [
-   "2026-12-11T00:00:00+00:00",
-   "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
-   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
    ""
   ]
  ],
@@ -2393,6 +2393,102 @@
  ],
  "de": [
   [
+   "2026-12-30T12:30:47+00:00",
+   "[NEU] [mittel] GNOME Evolution: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5608",
+   ""
+  ],
+  [
+   "2026-12-30T12:30:47+00:00",
+   "[NEU] [hoch] OpenBSD: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5607",
+   ""
+  ],
+  [
+   "2026-12-30T12:30:46+00:00",
+   "[NEU] [mittel] Foxit PDF Editor: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5606",
+   ""
+  ],
+  [
+   "2026-12-30T12:15:46+00:00",
+   "[NEU] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5605",
+   ""
+  ],
+  [
+   "2026-12-30T12:10:47+00:00",
+   "[NEU] [mittel] OpenCTI: Schwachstelle ermöglicht Privilegieneskalation",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5604",
+   ""
+  ],
+  [
+   "2026-12-30T12:10:46+00:00",
+   "[UPDATE] [hoch] QEMU: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5512",
+   ""
+  ],
+  [
+   "2026-12-30T11:55:46+00:00",
+   "[NEU] [hoch] xwiki: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5603",
+   ""
+  ],
+  [
+   "2026-12-30T11:30:47+00:00",
+   "[NEU] [mittel] rsyslog: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5602",
+   ""
+  ],
+  [
+   "2026-12-30T11:30:47+00:00",
+   "[NEU] [hoch] Apache ActiveMQ / Artemis: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5601",
+   ""
+  ],
+  [
+   "2026-12-30T11:30:46+00:00",
+   "[NEU] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5600",
+   ""
+  ],
+  [
+   "2026-12-30T11:25:46+00:00",
+   "[NEU] [UNGEPATCHT] [mittel] Zabbix: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und Offenlegung von Informationen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5599",
+   ""
+  ],
+  [
+   "2026-12-30T11:20:46+00:00",
+   "[NEU] [hoch] Ubiquiti UniFi OS: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5598",
+   ""
+  ],
+  [
+   "2026-12-30T10:55:46+00:00",
+   "[NEU] [hoch] PJSIP: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5597",
+   ""
+  ],
+  [
+   "2026-12-30T10:50:46+00:00",
+   "[NEU] [mittel] OpenSSL: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5596",
+   ""
+  ],
+  [
+   "2026-12-30T10:45:46+00:00",
+   "[NEU] [hoch] IBM MQ Agent: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5595",
+   ""
+  ],
+  [
+   "2026-12-30T10:40:46+00:00",
+   "[UPDATE] [hoch] IBM App Connect Enterprise Certified Container: Mehrere Schwachstellen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5522",
+   ""
+  ],
+  [
    "2026-12-30T10:05:47+00:00",
    "[NEU] [niedrig] Snipe-IT: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
    "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5594",
@@ -2475,105 +2571,15 @@
    "[UPDATE] [mittel] GNU libc: Schwachstelle ermöglicht Denial of Service",
    "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2740",
    ""
-  ],
-  [
-   "2026-12-30T09:00:47+00:00",
-   "[UPDATE] [mittel] GNU libc: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1300",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:51+00:00",
-   "[UPDATE] [mittel] sudo: Schwachstelle ermöglicht Denial of Service",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5264",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:51+00:00",
-   "[UPDATE] [mittel] Xen: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5309",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:51+00:00",
-   "[UPDATE] [mittel] Apache Tomcat: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5340",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:51+00:00",
-   "[UPDATE] [hoch] Samba: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5387",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:51+00:00",
-   "[UPDATE] [hoch] SQLite: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5378",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:51+00:00",
-   "[UPDATE] [hoch] PHP: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5384",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:51+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:50+00:00",
-   "[UPDATE] [mittel] sudo: Schwachstelle ermöglicht Denial of Service",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5221",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:50+00:00",
-   "[UPDATE] [mittel] Xen: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5255",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:50+00:00",
-   "[UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5235",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:50+00:00",
-   "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5193",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:50+00:00",
-   "[UPDATE] [hoch] strongSwan: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5073",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:50+00:00",
-   "[UPDATE] [hoch] Samba: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5228",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:49+00:00",
-   "[UPDATE] [hoch] Xen: Mehrere Schwachstellen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5007",
-   ""
-  ],
-  [
-   "2026-12-30T08:33:29+00:00",
-   "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
-   ""
   ]
  ],
  "nl3": [
+  [
+   "2026-12-30T15:51:42+00:00",
+   "NCSC-2026-0603 [1.00] [M/H] Kwetsbaarheden verholpen in UniFi OS van Ubiquiti",
+   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0603",
+   ""
+  ],
   [
    "2026-12-29T14:23:48+00:00",
    "NCSC-2026-0602 [1.00] [H/H] kwetsbaarheden verholpen in HaloPSA",
@@ -2717,12 +2723,6 @@
    "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
    "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
    "CVE-2026-127413 CVE-2026-127421 CVE-2026-127425 CVE-2026-127426 CVE-2026-127427 CVE-2026-127572 CVE-2026-127573"
-  ],
-  [
-   "2026-12-16T14:13:46+00:00",
-   "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
-   "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
-   "CVE-2026-114938 CVE-2026-127556 CVE-2026-47890 CVE-2026-65905 CVE-2026-6637"
   ]
  ],
  "se": [
@@ -3935,64 +3935,58 @@
  ],
  "cir": [
   [
-   "2026-12-30T09:45:10.122000+00:00",
-   "CVE-2026-162122 — Universidad de Chile SUCHAI Flight Software OBC cmdOBC.c obc_system os command injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162122",
-   "CVE-2026-162122"
+   "2026-12-30T16:49:07.851000+00:00",
+   "CVE-2026-160798 — DStarRepeater prior to d845b49 Out-of-Bounds Read via Split Mode Voice Frame Sequence Number",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160798",
+   "CVE-2026-160798"
   ],
   [
-   "2026-12-30T09:30:14.776000+00:00",
-   "CVE-2026-162121 — Mercury MAC1200R ated os command injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162121",
-   "CVE-2026-162121"
+   "2026-12-30T16:23:49.532000+00:00",
+   "CVE-2026-160460 — Langfuse Worker Remote Code Execution",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160460",
+   "CVE-2026-160460"
   ],
   [
-   "2026-12-30T09:15:12.538000+00:00",
-   "CVE-2026-162088 — asashnov libayemu Vtx/Lha5 vtxfile.c lh5_decode heap-based overflow",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162088",
-   "CVE-2026-162088"
+   "2026-12-30T15:25:36.068000+00:00",
+   "CVE-2026-162564 — UPC Ravada login_openid Forged OIDC Headers and Language Eval Injection",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162564",
+   "CVE-2026-162564"
   ],
   [
-   "2026-12-30T09:09:58.404000+00:00",
-   "CVE-2026-159748 — WordPress Locatoraid Store Locator plugin <= 3.9.77 - SQL Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159748",
-   "CVE-2026-159748"
+   "2026-12-28T23:30:52.276000+00:00",
+   "CVE-2026-160618 — Scan destination validation",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160618",
+   "CVE-2026-160618"
   ],
   [
-   "2026-12-30T09:09:58.133000+00:00",
-   "CVE-2026-158502 — WordPress PeproDev Ultimate Invoice plugin <= 3.2.56 - PHP Object Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158502",
-   "CVE-2026-158502"
+   "2026-12-28T23:24:06.325000+00:00",
+   "CVE-2026-160616 — Configuration can be changed by non-privileged users",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160616",
+   "CVE-2026-160616"
   ],
   [
-   "2026-12-30T09:09:57.735000+00:00",
-   "CVE-2026-159678 — WordPress Podlove Podcast Publisher plugin <= 4.5.10 - SQL Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159678",
-   "CVE-2026-159678"
+   "2026-12-28T23:17:01.480000+00:00",
+   "CVE-2026-160619",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160619",
+   "CVE-2026-160619"
   ],
   [
-   "2026-12-30T09:09:57.533000+00:00",
-   "CVE-2026-159389 — WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution (RCE) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-159389",
-   "CVE-2026-159389"
+   "2026-12-14T19:34:50.574000+00:00",
+   "CVE-2026-107101",
+   "https://vulnerability.circl.lu/vuln/cve-2026-107101",
+   "CVE-2026-107101"
   ],
   [
-   "2026-12-30T09:09:57.465000+00:00",
-   "CVE-2026-158972 — WordPress WordLift plugin <= 3.54.20 - Privilege Escalation vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158972",
-   "CVE-2026-158972"
+   "2026-12-14T19:30:02.692000+00:00",
+   "CVE-2026-13403",
+   "https://vulnerability.circl.lu/vuln/cve-2026-13403",
+   "CVE-2026-13403"
   ],
   [
-   "2026-12-29T16:30:16.267000+00:00",
-   "CVE-2026-161498 — woodpecker-ci woodpecker setup.go setupEvilGlobals redirect",
-   "https://vulnerability.circl.lu/vuln/cve-2026-161498",
-   "CVE-2026-161498"
-  ],
-  [
-   "2026-12-17T06:30:50.679000+00:00",
-   "CVE-2026-145196 — Gstreamer1: gstreamer: out-of-bounds read in h.264 nal unit parser on undersized prefix and slice extension nal units",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145196",
-   "CVE-2026-145196"
+   "2026-12-10T05:08:12.772000+00:00",
+   "CVE-2026-94182 — PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
+   "https://vulnerability.circl.lu/vuln/cve-2026-94182",
+   "CVE-2026-94182"
   ]
  ],
  "red": [
@@ -4004,6 +3998,36 @@
   ]
  ],
  "usn": [
+  [
+   "2026-12-30T13:07:42+00:00",
+   "USN-9939-1: Linux kernel (Real-time) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9939-1",
+   ""
+  ],
+  [
+   "2026-12-30T13:07:09+00:00",
+   "USN-9940-1: Linux kernel (Real-time) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9940-1",
+   ""
+  ],
+  [
+   "2026-12-30T13:06:27+00:00",
+   "USN-9897-2: Linux kernel (Real-time) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9897-2",
+   "CVE-2026-100015 CVE-2026-100016 CVE-2026-100017 CVE-2026-100018 CVE-2026-100019 CVE-2026-100020 CVE-2026-100021 CVE-2026-100022 CVE-2026-100023 CVE-2026-100024 CVE-2026-100025 CVE-2026-100026 CVE-2026-100027 CVE-2026-100028"
+  ],
+  [
+   "2026-12-30T13:01:27+00:00",
+   "USN-9938-1: Cry, Liquidsoap vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9938-1",
+   ""
+  ],
+  [
+   "2026-12-30T11:07:45+00:00",
+   "USN-9936-1: Graphviz vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9936-1",
+   "CVE-2023-54428 CVE-2025-71483 CVE-2025-71484 CVE-2025-71488 CVE-2025-71490 CVE-2025-71493 CVE-2025-71496 CVE-2025-71499 CVE-2025-71500 CVE-2025-71501"
+  ],
   [
    "2026-12-29T17:27:40+00:00",
    "USN-9935-1: UKUI Control Center vulnerability",
@@ -4033,36 +4057,6 @@
    "USN-9932-1: CharLS vulnerability",
    "https://ubuntu.com/security/notices/USN-9932-1",
    ""
-  ],
-  [
-   "2026-12-29T05:16:56+00:00",
-   "USN-9931-1: libjxl vulnerability",
-   "https://ubuntu.com/security/notices/USN-9931-1",
-   ""
-  ],
-  [
-   "2026-12-29T03:03:45+00:00",
-   "USN-9930-1: rsyslog vulnerability",
-   "https://ubuntu.com/security/notices/USN-9930-1",
-   ""
-  ],
-  [
-   "2026-12-28T12:45:59+00:00",
-   "USN-9929-1: curl regression",
-   "https://ubuntu.com/security/notices/USN-9929-1",
-   "CVE-2026-8286 CVE-2026-8932"
-  ],
-  [
-   "2026-12-28T12:08:49+00:00",
-   "USN-8171-2: Vim regression",
-   "https://ubuntu.com/security/notices/USN-8171-2",
-   "CVE-2026-32249 CVE-2026-33412 CVE-2026-34982"
-  ],
-  [
-   "2026-12-28T11:31:56+00:00",
-   "USN-9064-3: Pillow regression",
-   "https://ubuntu.com/security/notices/USN-9064-3",
-   "CVE-2026-112390 CVE-2026-112391 CVE-2026-112392 CVE-2026-112393 CVE-2026-112394 CVE-2026-112395 CVE-2026-112396 CVE-2026-112397 CVE-2026-112398 CVE-2026-112399 CVE-2026-112400 CVE-2026-112401 CVE-2026-112402 CVE-2026-112403 CVE-2026-112404 CVE-2026-112405 CVE-2026-112406 CVE-2026-112901"
   ]
  ],
  "deb": [
