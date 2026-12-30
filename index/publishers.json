@@ -3839,12 +3839,6 @@
    "MISP 2.5.50 Released - Security hardening, Overmind improvements, and streamlined workflows",
    "https://www.misp-project.org/2026/10/09/misp.2.5.50.released.html/",
    ""
-  ],
-  [
-   "2026-10-01T00:00:00+00:00",
-   "MISP 2.5.48 - Many security fixes, XLSX export feature, misp-modules tags removal and many bugs fixed",
-   "https://www.misp-project.org/2026/10/01/misp.2.5.48.released.html/",
-   ""
   ]
  ],
  "opencti": [
@@ -3947,64 +3941,64 @@
  ],
  "cir": [
   [
-   "2026-12-29T21:47:37.551000+00:00",
-   "CVE-2026-162274 — Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162274",
-   "CVE-2026-162274"
+   "2026-12-30T01:45:10.647000+00:00",
+   "CVE-2026-161589 — Dataease SQLBot Embedded Application Authentication assistant.py getApp information disclosure",
+   "https://vulnerability.circl.lu/vuln/cve-2026-161589",
+   "CVE-2026-161589"
   ],
   [
-   "2026-12-29T21:46:08.369000+00:00",
-   "CVE-2026-162270 — glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblin…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162270",
-   "CVE-2026-162270"
+   "2026-12-30T01:44:11.690000+00:00",
+   "CVE-2026-162317 — Yuanta Securities｜OneAPI - Inadequate Encryption Strength",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162317",
+   "CVE-2026-162317"
   ],
   [
-   "2026-12-29T21:45:02.431000+00:00",
-   "CVE-2026-162268 — Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162268",
-   "CVE-2026-162268"
+   "2026-12-30T01:30:12.759000+00:00",
+   "CVE-2026-161588 — Dataease SQLBot MCP API mcp.py get_model_by_ws authorization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-161588",
+   "CVE-2026-161588"
   ],
   [
-   "2026-12-29T21:41:48.221000+00:00",
-   "CVE-2026-162253 — ws: Memory exhaustion DoS via retained backing buffers",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162253",
-   "CVE-2026-162253"
+   "2026-12-30T01:15:10.969000+00:00",
+   "CVE-2026-161587 — devopspolis secrets-replicator sam_template.yml privileges management",
+   "https://vulnerability.circl.lu/vuln/cve-2026-161587",
+   "CVE-2026-161587"
   ],
   [
-   "2026-12-29T21:41:34.875000+00:00",
-   "CVE-2026-162144 — needle 3.5.2 before 3.5.3 and 4.0.0 before 4.0.1 Multipart Field Injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162144",
-   "CVE-2026-162144"
+   "2026-12-30T01:00:35.087000+00:00",
+   "CVE-2026-161586 — DataEase SQLBot Dashboard API dashboard_service.py load_resource authorization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-161586",
+   "CVE-2026-161586"
   ],
   [
-   "2026-12-29T21:41:33.728000+00:00",
-   "CVE-2026-162145 — needle 3.5.1 before 3.5.3 and 4.0.0 before 4.0.1 Redirect Restriction Bypass via Location Header",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162145",
-   "CVE-2026-162145"
+   "2026-12-30T00:54:58.726000+00:00",
+   "CVE-2025-71507 — Nginx Proxy Manager before 2.15.0 DNS Credential Exposure via Startup Command Logging",
+   "https://vulnerability.circl.lu/vuln/cve-2025-71507",
+   "CVE-2025-71507"
   ],
   [
-   "2026-12-29T21:41:32.556000+00:00",
-   "CVE-2026-162146 — Needle before 2.9.2, 3.5.3, and 4.0.1 Denial of Service via Compressed Response",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162146",
-   "CVE-2026-162146"
+   "2026-12-30T00:54:57.645000+00:00",
+   "CVE-2026-162298 — WPS Hide Login 1.9.13 before 1.9.24 Missing Authorization via dismiss_admin_notice",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162298",
+   "CVE-2026-162298"
   ],
   [
-   "2026-12-29T21:41:31.331000+00:00",
-   "CVE-2026-162147 — needle before 2.9.2, 3.5.3, and 4.0.1 Denial of Service via Uncaught Exception",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162147",
-   "CVE-2026-162147"
+   "2026-12-30T00:54:56.522000+00:00",
+   "CVE-2026-162301 — TubeHaus before 3.1.0 Authorization Bypass via public_blocked() Path Matching",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162301",
+   "CVE-2026-162301"
   ],
   [
-   "2026-12-29T21:41:30.044000+00:00",
-   "CVE-2026-162148 — Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 Improper Certificate Validation via Shared Agent",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162148",
-   "CVE-2026-162148"
+   "2026-12-30T00:54:55.427000+00:00",
+   "CVE-2026-162302 — Yunion Cloudpods through 4.1.0-rc.4 AI Gateway Key Disclosure via MCP Agent",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162302",
+   "CVE-2026-162302"
   ],
   [
-   "2026-12-29T21:41:28.893000+00:00",
-   "CVE-2026-162149 — adm-zip 0.5.15 before 0.6.2 Denial of Service via Deeply Nested Entry Names",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162149",
-   "CVE-2026-162149"
+   "2026-12-30T00:54:54.283000+00:00",
+   "CVE-2026-162303 — Yunion Cloudpods through 4.1.0-rc.4 Host File Read via qcow2 Backing File",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162303",
+   "CVE-2026-162303"
   ]
  ],
  "red": [
@@ -4078,6 +4072,12 @@
   ]
  ],
  "deb": [
+  [
+   "2026-12-29T12:00:00+00:00",
+   "DSA-6738-1 exim4 - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00662.html",
+   ""
+  ],
   [
    "2026-12-29T12:00:00+00:00",
    "DSA-6737-1 pound - security update",
@@ -4250,12 +4250,6 @@
    "2026-12-13T12:00:00+00:00",
    "DSA-6710-1 openvpn - security update",
    "https://lists.debian.org/debian-security-announce/2026/msg00633.html",
-   ""
-  ],
-  [
-   "2026-12-13T12:00:00+00:00",
-   "DSA-6709-1 gst-plugins-good1.0 - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00632.html",
    ""
   ]
  ],
