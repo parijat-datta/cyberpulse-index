@@ -1,6 +1,18 @@
 {
  "ms": [
   [
+   "2026-12-30T16:00:00+00:00",
+   "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+   "CVE-2026-145337"
+  ],
+  [
+   "2026-12-30T16:00:00+00:00",
+   "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+   "CVE-2026-142746"
+  ],
+  [
    "2026-12-29T16:00:00+00:00",
    "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
@@ -467,18 +479,6 @@
    "CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability",
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127",
    "CVE-2026-59127"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
-   "CVE-2026-56172"
-  ],
-  [
-   "2026-12-28T16:00:00+00:00",
-   "CVE-2026-54115 Windows Message Queuing (MSMQ) Elevation of Privilege Vulnerability",
-   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54115",
-   "CVE-2026-54115"
   ]
  ],
  "cs": [
@@ -999,6 +999,12 @@
  ],
  "uk": [
   [
+   "2026-12-30T12:00:00+00:00",
+   "NCSC statement on algorithms requiring post-quantum cryptography migration",
+   "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   ""
+  ],
+  [
    "2026-12-16T12:00:00+00:00",
    "Supporting the UK through the migration to post-quantum cryptography",
    "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
@@ -1110,12 +1116,6 @@
    "2026-10-15T12:00:00+00:00",
    "Post-quantum updates to our TLS guidance",
    "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
-   ""
-  ],
-  [
-   "2026-10-12T12:00:00+00:00",
-   "Help the NCSC understand how organisations approach external attack surface risk",
-   "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
    ""
   ]
  ],
@@ -1708,7 +1708,7 @@
    "2026-12-25T04:49:21+00:00",
    "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
    "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
-   ""
+   "CVE-2026-160616 CVE-2026-160618 CVE-2026-160619 CVE-2026-94182"
   ],
   [
    "2026-12-23T14:00:00+00:00",
@@ -1760,6 +1760,12 @@
   ]
  ],
  "cisa": [
+  [
+   "2026-12-30T12:00:00+00:00",
+   "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "CVE-2026-107101 CVE-2026-107105 CVE-2026-13403 CVE-2026-149566 CVE-2026-160616 CVE-2026-160618 CVE-2026-160619 CVE-2026-94182"
+  ],
   [
    "2026-12-29T12:00:00+00:00",
    "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -1933,12 +1939,6 @@
    "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
    "CVE-2026-123903 CVE-2026-142119"
-  ],
-  [
-   "2026-12-15T12:00:00+00:00",
-   "Advance Care IP Nurse Call System",
-   "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-   "CVE-2026-146700"
   ]
  ],
  "ps": [
@@ -3289,6 +3289,12 @@
  ],
  "u42": [
   [
+   "2026-12-30T21:00:43+00:00",
+   "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+   "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+   ""
+  ],
+  [
    "2026-12-28T15:00:14+00:00",
    "Abuse With RMMs: The Needle in a Haystack",
    "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
@@ -3370,12 +3376,6 @@
    "2026-12-02T15:00:42+00:00",
    "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-   ""
-  ],
-  [
-   "2026-12-01T23:00:43+00:00",
-   "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-   "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
    ""
   ]
  ],
@@ -3925,68 +3925,68 @@
    "Stop defending alone: shared intelligence beats siloed security",
    "https://filigran.io/blog/stop-defending-alone-shared-intelligence-beats-siloed-security",
    ""
-  ],
-  [
-   "2026-10-01T18:15:22+00:00",
-   "The hidden cost of security tool sprawl",
-   "https://filigran.io/blog/the-hidden-cost-of-security-tool-sprawl",
-   ""
   ]
  ],
  "cir": [
   [
-   "2026-12-30T16:49:07.851000+00:00",
-   "CVE-2026-160798 — DStarRepeater prior to d845b49 Out-of-Bounds Read via Split Mode Voice Frame Sequence Number",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160798",
-   "CVE-2026-160798"
+   "2026-12-30T22:45:11.550000+00:00",
+   "CVE-2026-162415 — Tenda AC18 httpd formGetDhcpServer stack-based overflow",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162415",
+   "CVE-2026-162415"
   ],
   [
-   "2026-12-30T16:23:49.532000+00:00",
-   "CVE-2026-160460 — Langfuse Worker Remote Code Execution",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160460",
-   "CVE-2026-160460"
+   "2026-12-08T17:59:47.805000+00:00",
+   "CVE-2026-134144 — Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-134144",
+   "CVE-2026-134144"
   ],
   [
-   "2026-12-30T15:25:36.068000+00:00",
-   "CVE-2026-162564 — UPC Ravada login_openid Forged OIDC Headers and Language Eval Injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162564",
-   "CVE-2026-162564"
+   "2026-12-08T17:59:47.368000+00:00",
+   "CVE-2026-134143 — Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-134143",
+   "CVE-2026-134143"
   ],
   [
-   "2026-12-28T23:30:52.276000+00:00",
-   "CVE-2026-160618 — Scan destination validation",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160618",
-   "CVE-2026-160618"
+   "2026-12-08T17:59:46.934000+00:00",
+   "CVE-2026-145692 — Visual Studio Information Disclosure Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145692",
+   "CVE-2026-145692"
   ],
   [
-   "2026-12-28T23:24:06.325000+00:00",
-   "CVE-2026-160616 — Configuration can be changed by non-privileged users",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160616",
-   "CVE-2026-160616"
+   "2026-12-08T17:59:46.494000+00:00",
+   "CVE-2026-145691 — Visual Studio Information Disclosure Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145691",
+   "CVE-2026-145691"
   ],
   [
-   "2026-12-28T23:17:01.480000+00:00",
-   "CVE-2026-160619",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160619",
-   "CVE-2026-160619"
+   "2026-12-08T17:59:46.061000+00:00",
+   "CVE-2026-145342 — Visual Studio Information Disclosure Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145342",
+   "CVE-2026-145342"
   ],
   [
-   "2026-12-14T19:34:50.574000+00:00",
-   "CVE-2026-107101",
-   "https://vulnerability.circl.lu/vuln/cve-2026-107101",
-   "CVE-2026-107101"
+   "2026-12-08T17:59:45.630000+00:00",
+   "CVE-2026-145341 — Visual Studio Information Disclosure Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145341",
+   "CVE-2026-145341"
   ],
   [
-   "2026-12-14T19:30:02.692000+00:00",
-   "CVE-2026-13403",
-   "https://vulnerability.circl.lu/vuln/cve-2026-13403",
-   "CVE-2026-13403"
+   "2026-12-08T17:59:45.186000+00:00",
+   "CVE-2026-145340 — Visual Studio Information Disclosure Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145340",
+   "CVE-2026-145340"
   ],
   [
-   "2026-12-10T05:08:12.772000+00:00",
-   "CVE-2026-94182 — PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
-   "https://vulnerability.circl.lu/vuln/cve-2026-94182",
-   "CVE-2026-94182"
+   "2026-12-08T17:59:44.610000+00:00",
+   "CVE-2026-145339 — Visual Studio Information Disclosure Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145339",
+   "CVE-2026-145339"
+  ],
+  [
+   "2026-12-08T17:59:44.160000+00:00",
+   "CVE-2026-145338 — Visual Studio Information Disclosure Vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-145338",
+   "CVE-2026-145338"
   ]
  ],
  "red": [
@@ -4060,6 +4060,12 @@
   ]
  ],
  "deb": [
+  [
+   "2026-12-30T12:00:00+00:00",
+   "DSA-6739-1 linux - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00663.html",
+   ""
+  ],
   [
    "2026-12-29T12:00:00+00:00",
    "DSA-6738-1 exim4 - security update",
@@ -4233,15 +4239,27 @@
    "DSA-6711-1 jcodings - security update",
    "https://lists.debian.org/debian-security-announce/2026/msg00634.html",
    ""
-  ],
-  [
-   "2026-12-13T12:00:00+00:00",
-   "DSA-6710-1 openvpn - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00633.html",
-   ""
   ]
  ],
  "aws": [
+  [
+   "2026-12-30T20:57:17+00:00",
+   "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/",
+   "CVE-2026-156607"
+  ],
+  [
+   "2026-12-30T20:05:33+00:00",
+   "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+   "CVE-2026-156608"
+  ],
+  [
+   "2026-12-30T19:43:52+00:00",
+   "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+   "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+   "CVE-2026-151871"
+  ],
   [
    "2026-12-22T20:08:42+00:00",
    "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
@@ -4331,72 +4349,6 @@
    "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
    "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
    "CVE-2026-149930"
-  ],
-  [
-   "2026-12-16T23:36:10+00:00",
-   "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
-   "CVE-2026-151802"
-  ],
-  [
-   "2026-12-16T19:17:15+00:00",
-   "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/",
-   "CVE-2026-152905"
-  ],
-  [
-   "2026-12-15T21:25:43+00:00",
-   "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
-   "CVE-2026-151629"
-  ],
-  [
-   "2026-12-15T21:25:30+00:00",
-   "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
-   "CVE-2026-151630"
-  ],
-  [
-   "2026-12-15T21:25:13+00:00",
-   "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
-   ""
-  ],
-  [
-   "2026-12-15T21:24:53+00:00",
-   "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
-   "CVE-2026-151562 CVE-2026-152803 CVE-2026-152804"
-  ],
-  [
-   "2026-12-14T22:00:47+00:00",
-   "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
-   "CVE-2026-150126 CVE-2026-150290 CVE-2026-150291"
-  ],
-  [
-   "2026-12-14T17:54:16+00:00",
-   "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
-   "CVE-2026-150272"
-  ],
-  [
-   "2026-12-11T21:56:36+00:00",
-   "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
-   "CVE-2026-150127"
-  ],
-  [
-   "2026-12-11T21:56:26+00:00",
-   "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
-   "CVE-2026-149916"
-  ],
-  [
-   "2026-12-11T17:53:38+00:00",
-   "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519",
-   "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/",
-   "CVE-2026-105519 CVE-2026-142748 CVE-2026-145705"
   ]
  ],
  "iv": [
