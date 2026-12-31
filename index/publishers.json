@@ -1603,6 +1603,12 @@
  ],
  "isc": [
   [
+   "2026-12-31T12:39:55+00:00",
+   "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+   "https://isc.sans.edu/diary/rss/33664",
+   ""
+  ],
+  [
    "2026-12-30T15:45:03+00:00",
    "People Remember how you Make them Feel, (Wed, Dec 30th)",
    "https://isc.sans.edu/diary/rss/33662",
@@ -1654,12 +1660,6 @@
    "2026-12-22T02:00:02+00:00",
    "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
    "https://isc.sans.edu/diary/rss/33646",
-   ""
-  ],
-  [
-   "2026-12-21T12:07:47+00:00",
-   "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-   "https://isc.sans.edu/diary/rss/33644",
    ""
   ]
  ],
@@ -1760,6 +1760,12 @@
   ]
  ],
  "cisa": [
+  [
+   "2026-12-31T12:00:00+00:00",
+   "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "CVE-2026-160777"
+  ],
   [
    "2026-12-30T12:00:00+00:00",
    "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
@@ -1927,12 +1933,6 @@
    "Schneider Electric PowerLogic Engineering Suite",
    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
    "CVE-2026-132613"
-  ],
-  [
-   "2026-12-15T12:00:00+00:00",
-   "Schneider Electric Google Brotli Decoder",
-   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "CVE-2026-111497"
   ],
   [
    "2026-12-15T12:00:00+00:00",
@@ -2393,6 +2393,12 @@
  ],
  "de": [
   [
+   "2026-12-31T12:20:46+00:00",
+   "[NEU] [mittel] QT: Schwachstelle ermöglicht Manipulation von Dateien und Offenlegung von Informationen",
+   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5622",
+   ""
+  ],
+  [
    "2026-12-31T11:55:47+00:00",
    "[NEU] [mittel] Siemens Ruggedcom ROS: Mehrere Schwachstellen",
    "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5627",
@@ -2420,12 +2426,6 @@
    "2026-12-31T11:25:46+00:00",
    "[NEU] [hoch] Webmin: Mehrere Schwachstellen",
    "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5623",
-   ""
-  ],
-  [
-   "2026-12-31T10:55:46+00:00",
-   "[NEU] [mittel] QT: Schwachstelle ermöglicht Manipulation von Dateien und Offenlegung von Informationen",
-   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5622",
    ""
   ],
   [
@@ -3283,6 +3283,12 @@
  ],
  "u42": [
   [
+   "2026-12-31T15:00:31+00:00",
+   "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+   "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+   ""
+  ],
+  [
    "2026-12-30T21:00:43+00:00",
    "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
    "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
@@ -3364,12 +3370,6 @@
    "2026-12-02T23:00:38+00:00",
    "Perspectives on the Cryptographic Threat Horizon",
    "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
-   ""
-  ],
-  [
-   "2026-12-02T15:00:42+00:00",
-   "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-   "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
    ""
   ]
  ],
@@ -3923,67 +3923,91 @@
  ],
  "cir": [
   [
-   "2026-12-31T11:46:51.452000+00:00",
-   "CVE-2026-163044 — Glib-networking: macOS OpenSSL backend ignores kSecTrustSettingsResultDeny for System keychain root CAs",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163044",
-   "CVE-2026-163044"
+   "2026-12-31T18:53:19.293000+00:00",
+   "CVE-2026-163624 — OpenHarness 0.1.7 through 0.1.9 SSRF Bypass via DNS Rebinding in web_fetch",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163624",
+   "CVE-2026-163624"
   ],
   [
-   "2026-12-31T11:45:13.232000+00:00",
-   "CVE-2026-162756 — HollySys Intelligent Integrated Management and Control Platform sql injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162756",
-   "CVE-2026-162756"
+   "2026-12-31T18:53:18.203000+00:00",
+   "CVE-2026-163625 — JimuBI 2.5.0 before 2.5.6 Signature Validation Bypass via DragSignatureAspect",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163625",
+   "CVE-2026-163625"
   ],
   [
-   "2026-12-31T11:42:07.348000+00:00",
-   "CVE-2026-163447 — WordPress Listdom plugin <= 6.6.2 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163447",
-   "CVE-2026-163447"
+   "2026-12-31T18:53:17.077000+00:00",
+   "CVE-2026-163626 — JimuBI 2.5.0 before 2.5.6 Missing Authorization via /drag/page/queryById",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163626",
+   "CVE-2026-163626"
   ],
   [
-   "2026-12-31T11:37:02.151000+00:00",
-   "CVE-2026-162850 — WordPress Elementor Website Builder plugin < 4.4.5 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162850",
-   "CVE-2026-162850"
+   "2026-12-31T18:53:15.972000+00:00",
+   "CVE-2026-163627 — JimuBI 2.5.0 before 2.5.6 Missing Authorization via /drag/onlDragDatasetHead/queryAllById",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163627",
+   "CVE-2026-163627"
   ],
   [
-   "2026-12-31T11:36:04.728000+00:00",
-   "CVE-2026-158008 — WordPress Complianz – Terms and Conditions plugin < 1.4.3 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158008",
-   "CVE-2026-158008"
+   "2026-12-31T18:53:14.806000+00:00",
+   "CVE-2026-163628 — Opik before 2.4.6 Open Redirect via path Parameter in /v1/session/redirect",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163628",
+   "CVE-2026-163628"
   ],
   [
-   "2026-12-31T11:35:01.470000+00:00",
-   "CVE-2026-157180 — WordPress YITH WooCommerce Ajax Product Filter plugin < 5.26.1 - Broken Access Control vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-157180",
-   "CVE-2026-157180"
+   "2026-12-31T18:53:13.703000+00:00",
+   "CVE-2026-163629 — Gameyfin 2.7.0 before 2.8.3 Privilege Escalation via SSO Account Linking",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163629",
+   "CVE-2026-163629"
   ],
   [
-   "2026-12-31T11:34:38.769000+00:00",
-   "CVE-2026-158514 — WordPress Email Subscribers & Newsletters plugin < 5.9.48 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-158514",
-   "CVE-2026-158514"
+   "2026-12-31T18:53:12.574000+00:00",
+   "CVE-2026-163630 — imagemagick-webui before 1.1.10 Authentication Bypass via Default JWT_SECRET",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163630",
+   "CVE-2026-163630"
   ],
   [
-   "2026-12-31T11:33:48.995000+00:00",
-   "CVE-2026-144137 — WordPress Qi Addons For Elementor plugin < 1.11.6 - Cross Site Scripting (XSS) vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-144137",
-   "CVE-2026-144137"
+   "2026-12-31T18:53:11.481000+00:00",
+   "CVE-2026-163631 — imagemagick-webui before 1.1.10 Arbitrary File Read/Write via Terminal Mode Format Prefix",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163631",
+   "CVE-2026-163631"
   ],
   [
-   "2026-12-31T11:33:40.723000+00:00",
-   "CVE-2026-150871 — WordPress APIExperts Square for WooCommerce plugin < 4.8.0 - Denial of Service Attack vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-150871",
-   "CVE-2026-150871"
+   "2026-12-31T18:53:10.341000+00:00",
+   "CVE-2026-163632 — nginx-stream-upsync-module 1.0.0 before 1.4.0 Out-of-Bounds Write via ngx_stream_http_status",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163632",
+   "CVE-2026-163632"
   ],
   [
-   "2026-12-31T11:33:18.201000+00:00",
-   "CVE-2026-150836 — WordPress Simple Sitemap – Create a Responsive HTML Sitemap plugin < 3.9.4 - Content Injection vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-150836",
-   "CVE-2026-150836"
+   "2026-12-31T18:53:09.182000+00:00",
+   "CVE-2026-163633 — FileRise before 3.49.0 Incorrect Authorization via extractZip.php Source Archive",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163633",
+   "CVE-2026-163633"
   ]
  ],
  "red": [
+  [
+   "2026-12-31T16:31:18+00:00",
+   "RHSA-2026:123229: Important: Red Hat Ansible Automation Platform 2.4 Setup Security Update",
+   "https://access.redhat.com/errata/RHSA-2026:123229",
+   ""
+  ],
+  [
+   "2026-12-31T16:31:05+00:00",
+   "RHSA-2026:123230: Important: Red Hat Ansible Automation Platform 2.5 Setup Security Update",
+   "https://access.redhat.com/errata/RHSA-2026:123230",
+   ""
+  ],
+  [
+   "2026-12-31T16:29:28+00:00",
+   "RHSA-2026:123231: Important: Red Hat Ansible Automation Platform 2.6 Setup Security Update",
+   "https://access.redhat.com/errata/RHSA-2026:123231",
+   ""
+  ],
+  [
+   "2026-12-31T16:25:42+00:00",
+   "RHSA-2026:123232: Important: Red Hat Ansible Automation Platform 2.7 Containerized Setup Security Update",
+   "https://access.redhat.com/errata/RHSA-2026:123232",
+   ""
+  ],
   [
    "2026-12-28T19:49:55+00:00",
    "RHSA-2026:123141: Moderate: ruby security update",
@@ -3992,6 +4016,18 @@
   ]
  ],
  "usn": [
+  [
+   "2026-12-31T19:22:25+00:00",
+   "USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9944-1",
+   "CVE-2023-4133 CVE-2026-161621 CVE-2026-161627 CVE-2026-161629 CVE-2026-161631 CVE-2026-161635 CVE-2026-161636"
+  ],
+  [
+   "2026-12-31T19:22:03+00:00",
+   "USN-9940-2: Linux kernel (Raspberry Pi) vulnerabilities",
+   "https://ubuntu.com/security/notices/USN-9940-2",
+   ""
+  ],
   [
    "2026-12-31T08:21:22+00:00",
    "USN-9943-1: libbluray vulnerability",
@@ -4039,18 +4075,6 @@
    "USN-9936-1: Graphviz vulnerabilities",
    "https://ubuntu.com/security/notices/USN-9936-1",
    "CVE-2023-54428 CVE-2025-71483 CVE-2025-71484 CVE-2025-71488 CVE-2025-71490 CVE-2025-71493 CVE-2025-71496 CVE-2025-71499 CVE-2025-71500 CVE-2025-71501"
-  ],
-  [
-   "2026-12-29T17:27:40+00:00",
-   "USN-9935-1: UKUI Control Center vulnerability",
-   "https://ubuntu.com/security/notices/USN-9935-1",
-   ""
-  ],
-  [
-   "2026-12-29T16:46:40+00:00",
-   "USN-9934-1: cryptsetup vulnerabilities",
-   "https://ubuntu.com/security/notices/USN-9934-1",
-   "CVE-2026-154195 CVE-2026-154197"
   ]
  ],
  "deb": [
