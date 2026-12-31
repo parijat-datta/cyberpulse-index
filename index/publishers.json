@@ -3117,6 +3117,12 @@
  ],
  "hk2": [
   [
+   "2026-12-31T01:00:00+00:00",
+   "PaperCut Multiple Vulnerabilities",
+   "https://www.hkcert.org/security-bulletin/papercut-multiple-vulnerabilities_20261231",
+   "CVE-2026-94182"
+  ],
+  [
    "2026-12-23T02:00:00+00:00",
    "Microsoft Edge Multiple Vulnerabilities",
    "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261223",
@@ -3223,12 +3229,6 @@
    "Drupal Information Disclosure Vulnerability",
    "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217",
    "CVE-2026-154269"
-  ],
-  [
-   "2026-12-16T03:00:00+00:00",
-   "Google Chrome Multiple Vulnerabilities",
-   "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261216",
-   ""
   ],
   [
    "2026-12-16T03:00:00+00:00",
@@ -3929,64 +3929,34 @@
  ],
  "cir": [
   [
-   "2026-12-30T22:45:11.550000+00:00",
-   "CVE-2026-162415 — Tenda AC18 httpd formGetDhcpServer stack-based overflow",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162415",
-   "CVE-2026-162415"
+   "2026-12-31T02:51:20.307000+00:00",
+   "CVE-2026-162908",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162908",
+   "CVE-2026-162908"
   ],
   [
-   "2026-12-08T17:59:47.805000+00:00",
-   "CVE-2026-134144 — Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-134144",
-   "CVE-2026-134144"
+   "2026-12-31T02:48:50.545000+00:00",
+   "CVE-2026-162903 — Univer before 0.25.0 XSS via Pasted Hyperlink URL Scheme",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162903",
+   "CVE-2026-162903"
   ],
   [
-   "2026-12-08T17:59:47.368000+00:00",
-   "CVE-2026-134143 — Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-134143",
-   "CVE-2026-134143"
+   "2026-12-31T02:48:49.475000+00:00",
+   "CVE-2026-162904 — Univer before 0.25.0 Prototype Pollution via Tools.deepMerge in Document Compose",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162904",
+   "CVE-2026-162904"
   ],
   [
-   "2026-12-08T17:59:46.934000+00:00",
-   "CVE-2026-145692 — Visual Studio Information Disclosure Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145692",
-   "CVE-2026-145692"
+   "2026-12-31T02:45:11.774000+00:00",
+   "CVE-2026-162559 — doramart DoraCMS Ads Route item AdsItems cross site scripting",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162559",
+   "CVE-2026-162559"
   ],
   [
-   "2026-12-08T17:59:46.494000+00:00",
-   "CVE-2026-145691 — Visual Studio Information Disclosure Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145691",
-   "CVE-2026-145691"
-  ],
-  [
-   "2026-12-08T17:59:46.061000+00:00",
-   "CVE-2026-145342 — Visual Studio Information Disclosure Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145342",
-   "CVE-2026-145342"
-  ],
-  [
-   "2026-12-08T17:59:45.630000+00:00",
-   "CVE-2026-145341 — Visual Studio Information Disclosure Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145341",
-   "CVE-2026-145341"
-  ],
-  [
-   "2026-12-08T17:59:45.186000+00:00",
-   "CVE-2026-145340 — Visual Studio Information Disclosure Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145340",
-   "CVE-2026-145340"
-  ],
-  [
-   "2026-12-08T17:59:44.610000+00:00",
-   "CVE-2026-145339 — Visual Studio Information Disclosure Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145339",
-   "CVE-2026-145339"
-  ],
-  [
-   "2026-12-08T17:59:44.160000+00:00",
-   "CVE-2026-145338 — Visual Studio Information Disclosure Vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-145338",
-   "CVE-2026-145338"
+   "2026-12-31T02:30:17.715000+00:00",
+   "CVE-2026-162558 — doramart DoraCMS Message users.js cross site scripting",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162558",
+   "CVE-2026-162558"
   ]
  ],
  "red": [
@@ -4060,6 +4030,24 @@
   ]
  ],
  "deb": [
+  [
+   "2026-12-30T12:00:00+00:00",
+   "DSA-6742-1 activemq - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00666.html",
+   ""
+  ],
+  [
+   "2026-12-30T12:00:00+00:00",
+   "DSA-6741-1 imagemagick - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00665.html",
+   ""
+  ],
+  [
+   "2026-12-30T12:00:00+00:00",
+   "DSA-6740-1 collectd - security update",
+   "https://lists.debian.org/debian-security-announce/2026/msg00664.html",
+   ""
+  ],
   [
    "2026-12-30T12:00:00+00:00",
    "DSA-6739-1 linux - security update",
@@ -4220,24 +4208,6 @@
    "2026-12-15T12:00:00+00:00",
    "DSA-6714-1 shadow - security update",
    "https://lists.debian.org/debian-security-announce/2026/msg00637.html",
-   ""
-  ],
-  [
-   "2026-12-14T12:00:00+00:00",
-   "DSA-6713-1 gst-plugins-bad1.0 - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00636.html",
-   ""
-  ],
-  [
-   "2026-12-14T12:00:00+00:00",
-   "DSA-6712-1 network-manager-sstp - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00635.html",
-   ""
-  ],
-  [
-   "2026-12-13T12:00:00+00:00",
-   "DSA-6711-1 jcodings - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00634.html",
    ""
   ]
  ],
