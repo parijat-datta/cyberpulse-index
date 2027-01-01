@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0328",
-   "CVE-2026-0328"
-  ],
-  [
-   "2026-11-11T17:00:00+00:00",
    "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
    "https://security.paloaltonetworks.com/CVE-2026-0325",
    "CVE-2026-0325"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0324",
+   "CVE-2026-0324"
   ]
  ],
  "uk": [
@@ -3923,64 +3923,64 @@
  ],
  "cir": [
   [
-   "2027-01-01T00:00:51.703000+00:00",
-   "CVE-2026-128370",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128370",
-   "CVE-2026-128370"
+   "2027-01-01T07:30:53.747000+00:00",
+   "CVE-2026-160018 — WordPress BP Profile Search plugin < 6.2 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160018",
+   "CVE-2026-160018"
   ],
   [
-   "2027-01-01T00:00:50.609000+00:00",
-   "CVE-2026-128415",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128415",
-   "CVE-2026-128415"
+   "2027-01-01T07:30:50.109000+00:00",
+   "CVE-2027-26671 — WordPress Sastra Essential Addons for Elementor plugin < 1.0.40 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2027-26671",
+   "CVE-2027-26671"
   ],
   [
-   "2027-01-01T00:00:49.514000+00:00",
-   "CVE-2026-128414",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128414",
-   "CVE-2026-128414"
+   "2027-01-01T07:30:46.770000+00:00",
+   "CVE-2027-26669 — WordPress Creator LMS plugin < 1.2.28 - Broken Access Control vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2027-26669",
+   "CVE-2027-26669"
   ],
   [
-   "2027-01-01T00:00:48.416000+00:00",
-   "CVE-2026-128413",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128413",
-   "CVE-2026-128413"
+   "2027-01-01T07:17:02.383000+00:00",
+   "CVE-2027-26668 — WordPress DesignSetGo plugin < 2.11.5 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2027-26668",
+   "CVE-2027-26668"
   ],
   [
-   "2027-01-01T00:00:47.308000+00:00",
-   "CVE-2026-128412",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128412",
-   "CVE-2026-128412"
+   "2027-01-01T07:17:02.371000+00:00",
+   "CVE-2027-26666 — WordPress Sastra Essential Addons for Elementor plugin < 1.0.40 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2027-26666",
+   "CVE-2027-26666"
   ],
   [
-   "2027-01-01T00:00:46.180000+00:00",
-   "CVE-2026-128411",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128411",
-   "CVE-2026-128411"
+   "2027-01-01T07:16:10.968000+00:00",
+   "CVE-2027-26667 — WordPress Directorist plugin < 8.13.3 - Content Injection vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2027-26667",
+   "CVE-2027-26667"
   ],
   [
-   "2027-01-01T00:00:45.067000+00:00",
-   "CVE-2026-128410",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128410",
-   "CVE-2026-128410"
+   "2027-01-01T07:16:02.430000+00:00",
+   "CVE-2027-26665 — WordPress Stepped Content – Seamlessly organize your information into interactive steps plugin < 1.1.1 - Cross Site Scr…",
+   "https://vulnerability.circl.lu/vuln/cve-2027-26665",
+   "CVE-2027-26665"
   ],
   [
-   "2027-01-01T00:00:43.917000+00:00",
-   "CVE-2026-128409",
-   "https://vulnerability.circl.lu/vuln/cve-2026-128409",
-   "CVE-2026-128409"
+   "2026-12-23T07:14:41.671000+00:00",
+   "CVE-2026-158614",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158614",
+   "CVE-2026-158614"
   ],
   [
-   "2026-12-31T14:10:36.082000+00:00",
-   "CVE-2026-162426 — Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162426",
-   "CVE-2026-162426"
+   "2026-12-23T07:11:23.458000+00:00",
+   "CVE-2026-158573",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158573",
+   "CVE-2026-158573"
   ],
   [
-   "2026-12-31T13:57:14.771000+00:00",
-   "CVE-2026-162488 — Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fr…",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162488",
-   "CVE-2026-162488"
+   "2026-12-23T07:06:28.645000+00:00",
+   "CVE-2026-158572",
+   "https://vulnerability.circl.lu/vuln/cve-2026-158572",
+   "CVE-2026-158572"
   ]
  ],
  "red": [
@@ -4244,12 +4244,6 @@
    "2026-12-15T12:00:00+00:00",
    "DSA-6715-1 wpa - security update",
    "https://lists.debian.org/debian-security-announce/2026/msg00638.html",
-   ""
-  ],
-  [
-   "2026-12-15T12:00:00+00:00",
-   "DSA-6714-1 shadow - security update",
-   "https://lists.debian.org/debian-security-announce/2026/msg00637.html",
    ""
   ]
  ],
