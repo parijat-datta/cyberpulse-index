@@ -3923,64 +3923,64 @@
  ],
  "cir": [
   [
-   "2026-12-31T18:53:19.293000+00:00",
-   "CVE-2026-163624 — OpenHarness 0.1.7 through 0.1.9 SSRF Bypass via DNS Rebinding in web_fetch",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163624",
-   "CVE-2026-163624"
+   "2027-01-01T00:00:51.703000+00:00",
+   "CVE-2026-128370",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128370",
+   "CVE-2026-128370"
   ],
   [
-   "2026-12-31T18:53:18.203000+00:00",
-   "CVE-2026-163625 — JimuBI 2.5.0 before 2.5.6 Signature Validation Bypass via DragSignatureAspect",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163625",
-   "CVE-2026-163625"
+   "2027-01-01T00:00:50.609000+00:00",
+   "CVE-2026-128415",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128415",
+   "CVE-2026-128415"
   ],
   [
-   "2026-12-31T18:53:17.077000+00:00",
-   "CVE-2026-163626 — JimuBI 2.5.0 before 2.5.6 Missing Authorization via /drag/page/queryById",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163626",
-   "CVE-2026-163626"
+   "2027-01-01T00:00:49.514000+00:00",
+   "CVE-2026-128414",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128414",
+   "CVE-2026-128414"
   ],
   [
-   "2026-12-31T18:53:15.972000+00:00",
-   "CVE-2026-163627 — JimuBI 2.5.0 before 2.5.6 Missing Authorization via /drag/onlDragDatasetHead/queryAllById",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163627",
-   "CVE-2026-163627"
+   "2027-01-01T00:00:48.416000+00:00",
+   "CVE-2026-128413",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128413",
+   "CVE-2026-128413"
   ],
   [
-   "2026-12-31T18:53:14.806000+00:00",
-   "CVE-2026-163628 — Opik before 2.4.6 Open Redirect via path Parameter in /v1/session/redirect",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163628",
-   "CVE-2026-163628"
+   "2027-01-01T00:00:47.308000+00:00",
+   "CVE-2026-128412",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128412",
+   "CVE-2026-128412"
   ],
   [
-   "2026-12-31T18:53:13.703000+00:00",
-   "CVE-2026-163629 — Gameyfin 2.7.0 before 2.8.3 Privilege Escalation via SSO Account Linking",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163629",
-   "CVE-2026-163629"
+   "2027-01-01T00:00:46.180000+00:00",
+   "CVE-2026-128411",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128411",
+   "CVE-2026-128411"
   ],
   [
-   "2026-12-31T18:53:12.574000+00:00",
-   "CVE-2026-163630 — imagemagick-webui before 1.1.10 Authentication Bypass via Default JWT_SECRET",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163630",
-   "CVE-2026-163630"
+   "2027-01-01T00:00:45.067000+00:00",
+   "CVE-2026-128410",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128410",
+   "CVE-2026-128410"
   ],
   [
-   "2026-12-31T18:53:11.481000+00:00",
-   "CVE-2026-163631 — imagemagick-webui before 1.1.10 Arbitrary File Read/Write via Terminal Mode Format Prefix",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163631",
-   "CVE-2026-163631"
+   "2027-01-01T00:00:43.917000+00:00",
+   "CVE-2026-128409",
+   "https://vulnerability.circl.lu/vuln/cve-2026-128409",
+   "CVE-2026-128409"
   ],
   [
-   "2026-12-31T18:53:10.341000+00:00",
-   "CVE-2026-163632 — nginx-stream-upsync-module 1.0.0 before 1.4.0 Out-of-Bounds Write via ngx_stream_http_status",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163632",
-   "CVE-2026-163632"
+   "2026-12-31T14:10:36.082000+00:00",
+   "CVE-2026-162426 — Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162426",
+   "CVE-2026-162426"
   ],
   [
-   "2026-12-31T18:53:09.182000+00:00",
-   "CVE-2026-163633 — FileRise before 3.49.0 Incorrect Authorization via extractZip.php Source Archive",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163633",
-   "CVE-2026-163633"
+   "2026-12-31T13:57:14.771000+00:00",
+   "CVE-2026-162488 — Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fr…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162488",
+   "CVE-2026-162488"
   ]
  ],
  "red": [
@@ -4006,12 +4006,6 @@
    "2026-12-31T16:25:42+00:00",
    "RHSA-2026:123232: Important: Red Hat Ansible Automation Platform 2.7 Containerized Setup Security Update",
    "https://access.redhat.com/errata/RHSA-2026:123232",
-   ""
-  ],
-  [
-   "2026-12-28T19:49:55+00:00",
-   "RHSA-2026:123141: Moderate: ruby security update",
-   "https://access.redhat.com/errata/RHSA-2026:123141",
    ""
   ]
  ],
