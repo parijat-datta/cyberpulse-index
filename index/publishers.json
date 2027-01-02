@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0325",
-   "CVE-2026-0325"
+   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "CVE-2026-0328"
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
-   "https://security.paloaltonetworks.com/CVE-2026-0324",
-   "CVE-2026-0324"
+   "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "CVE-2026-0325"
   ]
  ],
  "uk": [
@@ -3923,64 +3923,64 @@
  ],
  "cir": [
   [
-   "2027-01-01T21:45:13.612000+00:00",
-   "CVE-2026-163803 — averygan ReClip Api Info/Api Playlist/Api Download app.py run_download argument injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163803",
-   "CVE-2026-163803"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52068",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52068",
+   "CVE-2026-52068"
   ],
   [
-   "2027-01-01T21:30:11.013000+00:00",
-   "CVE-2026-163802 — D-Link DCS-932L alphapd websKernalParameter os command injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163802",
-   "CVE-2026-163802"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52067",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52067",
+   "CVE-2026-52067"
   ],
   [
-   "2027-01-01T21:15:09.364000+00:00",
-   "CVE-2026-163801 — D-Link DAP-1360 CGI webproc stack-based overflow",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163801",
-   "CVE-2026-163801"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52066",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52066",
+   "CVE-2026-52066"
   ],
   [
-   "2027-01-01T21:00:13.161000+00:00",
-   "CVE-2026-163800 — D-Link DAP-1360 webupg path traversal",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163800",
-   "CVE-2026-163800"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52065",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52065",
+   "CVE-2026-52065"
   ],
   [
-   "2027-01-01T20:45:11.610000+00:00",
-   "CVE-2026-163799 — D-Link DAP-1360 webupg UPGCGI_WebShell os command injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163799",
-   "CVE-2026-163799"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52064",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52064",
+   "CVE-2026-52064"
   ],
   [
-   "2027-01-01T20:30:12.283000+00:00",
-   "CVE-2026-163798 — birdLark LarkMidTable larkmt-admin BaseQueryTool.java getDataSource code injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163798",
-   "CVE-2026-163798"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52063",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52063",
+   "CVE-2026-52063"
   ],
   [
-   "2027-01-01T20:15:17.748000+00:00",
-   "CVE-2026-163797 — mangoDataAi mango-Data Data Source Query Endpoint DataSourceServiceImpl.java executeQuery deserialization",
-   "https://vulnerability.circl.lu/vuln/cve-2026-163797",
-   "CVE-2026-163797"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52062",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52062",
+   "CVE-2026-52062"
   ],
   [
-   "2027-01-01T20:00:13.882000+00:00",
-   "CVE-2026-162597 — WordPress All-in-One Video Gallery plugin < 5.5.0 - Denial of Service Attack vulnerability",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162597",
-   "CVE-2026-162597"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52061",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52061",
+   "CVE-2026-52061"
   ],
   [
-   "2026-12-31T06:45:09.664000+00:00",
-   "CVE-2026-162641 — lrnselfreliance WROLPi Archive Microservice main.py extract_readability os command injection",
-   "https://vulnerability.circl.lu/vuln/cve-2026-162641",
-   "CVE-2026-162641"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52060",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52060",
+   "CVE-2026-52060"
   ],
   [
-   "2026-12-27T21:30:11.709000+00:00",
-   "CVE-2026-160316 — seerr-team seerr User Settings Notifications API usersettings.ts authorization",
-   "https://vulnerability.circl.lu/vuln/cve-2026-160316",
-   "CVE-2026-160316"
+   "2027-01-02T00:00:00+00:00",
+   "CVE-2026-52059",
+   "https://vulnerability.circl.lu/vuln/cve-2026-52059",
+   "CVE-2026-52059"
   ]
  ],
  "red": [
