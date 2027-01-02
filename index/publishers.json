@@ -986,15 +986,15 @@
   ],
   [
    "2026-11-11T17:00:00+00:00",
-   "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-   "https://security.paloaltonetworks.com/CVE-2026-0328",
-   "CVE-2026-0328"
-  ],
-  [
-   "2026-11-11T17:00:00+00:00",
    "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
    "https://security.paloaltonetworks.com/CVE-2026-0325",
    "CVE-2026-0325"
+  ],
+  [
+   "2026-11-11T17:00:00+00:00",
+   "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "https://security.paloaltonetworks.com/CVE-2026-0324",
+   "CVE-2026-0324"
   ]
  ],
  "uk": [
@@ -3923,64 +3923,64 @@
  ],
  "cir": [
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52068",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52068",
-   "CVE-2026-52068"
+   "2027-01-02T09:30:12.398000+00:00",
+   "CVE-2026-163822 — koala-framework Apc.php dispatchUtils deserialization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163822",
+   "CVE-2026-163822"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52067",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52067",
-   "CVE-2026-52067"
+   "2027-01-02T09:15:10.419000+00:00",
+   "CVE-2026-163821 — koala-framework Kwf_Srpc Server.php handle deserialization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163821",
+   "CVE-2026-163821"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52066",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52066",
-   "CVE-2026-52066"
+   "2027-01-02T09:09:30.421000+00:00",
+   "CVE-2026-162616 — WordPress GS Testimonial Slider plugin < 3.4.3 - Cross Site Scripting (XSS) vulnerability",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162616",
+   "CVE-2026-162616"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52065",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52065",
-   "CVE-2026-52065"
+   "2027-01-02T09:00:13.215000+00:00",
+   "CVE-2026-163820 — koala-framework Trl.php trlStaticExecute deserialization",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163820",
+   "CVE-2026-163820"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52064",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52064",
-   "CVE-2026-52064"
+   "2027-01-02T08:49:35.837000+00:00",
+   "CVE-2026-103617 — PKIXCertPathReviewer lets a delta CRL decide a certificate's revocation status, so SignedMailValidator can accept a mes…",
+   "https://vulnerability.circl.lu/vuln/cve-2026-103617",
+   "CVE-2026-103617"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52063",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52063",
-   "CVE-2026-52063"
+   "2027-01-02T08:45:12.829000+00:00",
+   "CVE-2026-163819 — projectworlds Smart Gallery Photo views.py upload unrestricted upload",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163819",
+   "CVE-2026-163819"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52062",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52062",
-   "CVE-2026-52062"
+   "2027-01-02T08:32:48.889000+00:00",
+   "CVE-2026-103608 — OpenPGP certificate merge takes time quadratic in the number of certifications",
+   "https://vulnerability.circl.lu/vuln/cve-2026-103608",
+   "CVE-2026-103608"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52061",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52061",
-   "CVE-2026-52061"
+   "2027-01-02T08:30:19.625000+00:00",
+   "CVE-2026-163818 — TRENDnet TEW-751DR fatlady.php missing authentication",
+   "https://vulnerability.circl.lu/vuln/cve-2026-163818",
+   "CVE-2026-163818"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52060",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52060",
-   "CVE-2026-52060"
+   "2026-12-31T08:45:08.421000+00:00",
+   "CVE-2026-162744",
+   "https://vulnerability.circl.lu/vuln/cve-2026-162744",
+   "CVE-2026-162744"
   ],
   [
-   "2027-01-02T00:00:00+00:00",
-   "CVE-2026-52059",
-   "https://vulnerability.circl.lu/vuln/cve-2026-52059",
-   "CVE-2026-52059"
+   "2026-12-27T21:30:11.709000+00:00",
+   "CVE-2026-160316",
+   "https://vulnerability.circl.lu/vuln/cve-2026-160316",
+   "CVE-2026-160316"
   ]
  ],
  "red": [
